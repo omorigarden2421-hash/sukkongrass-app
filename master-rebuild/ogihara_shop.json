@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-27",
+ "checked": "2026-12-01",
  "pages": {
   "1": {
    "used_by": [
@@ -2678,6 +2678,18 @@
      "Aj04",
      "species",
      "アジュガ レプタンス Ajuga reptans"
+    ],
+    [
+     "batch_19",
+     "Nw06",
+     "species",
+     "アジュガ レプタンス Ajuga reptans"
+    ],
+    [
+     "batch_19",
+     "Nw07",
+     "species",
+     "アジュガ レプタンス Ajuga reptans"
     ]
    ],
    "catalog_no": "241R",
@@ -3140,6 +3152,18 @@
     [
      "batch_12",
      "As06",
+     "species",
+     "アストランティア マヨール Astrantia major"
+    ],
+    [
+     "batch_19",
+     "Nw10",
+     "species",
+     "アストランティア マヨール Astrantia major"
+    ],
+    [
+     "batch_19",
+     "Nw11",
      "species",
      "アストランティア マヨール Astrantia major"
     ]
@@ -4168,6 +4192,12 @@
   "1043": {
    "used_by": [
     [
+     "batch_19",
+     "Nw34",
+     "cultivar",
+     "黒花フウロ (ファエウム) Geranium phaeum var. phaeum"
+    ],
+    [
      "scripts/pilot",
      "G16",
      "species",
@@ -4647,6 +4677,12 @@
     [
      "batch_06",
      "He12",
+     "species",
+     "赤花ツボサンゴ Heuchera sanguinea"
+    ],
+    [
+     "batch_19",
+     "Nw43",
      "species",
      "赤花ツボサンゴ Heuchera sanguinea"
     ]
@@ -5466,6 +5502,12 @@
      "batch_13",
      "Hk04",
      "cultivar",
+     "斑入りフウチ草 Hakonechloa macra"
+    ],
+    [
+     "batch_19",
+     "Nw41",
+     "species",
      "斑入りフウチ草 Hakonechloa macra"
     ]
    ],
@@ -9489,6 +9531,338 @@
    "on_sale_link": false,
    "url": "https://item.rakuten.co.jp/ogis/602/",
    "status": "ページなし（404）"
+  },
+  "76": {
+   "used_by": [
+    [
+     "batch_19",
+     "Nw26",
+     "species",
+     "桃葉キキョウ (カンパニュラ パーシフォリア) Campanula persicifolia"
+    ],
+    [
+     "batch_19",
+     "Nw27",
+     "species",
+     "桃葉キキョウ (カンパニュラ パーシフォリア) Campanula persicifolia"
+    ]
+   ],
+   "catalog_no": "36B",
+   "on_sale_link": false,
+   "url": "https://item.rakuten.co.jp/ogis/36b/",
+   "status": "ページなし（404）"
+  },
+  "244": {
+   "used_by": [
+    [
+     "batch_19",
+     "Nw14",
+     "species",
+     "アネモネ シルベストリス Anemone sylvestris"
+    ]
+   ],
+   "catalog_no": "97S",
+   "on_sale_link": false,
+   "url": "https://item.rakuten.co.jp/ogis/97s/",
+   "status": "ok",
+   "name": "Anemone sylvestris",
+   "heat": "普通（暖地では夏に風とおし、水はけよく）",
+   "cold": "強い（−15℃〜−25℃ ※環境差がある）",
+   "spread": "30〜50cm前後（生育後・環境差がある）",
+   "sun": "日向〜やや半日陰",
+   "sun_cool": "日向〜明るい日陰",
+   "sun_warm": "昼過ぎから半日陰が理想",
+   "moisture": "平均的な水分がよい",
+   "dry": "普 通 強乾燥に注意すればOKです",
+   "wet": "普 通 過度な水分と高温多湿に注意",
+   "pruning": "花後に花茎を切る 夏頃に葉が伸びすぎたら全体を短く カットすると新葉が出て姿良く再生します",
+   "propagation": "実生 株分け",
+   "pests": "目立った病害虫はありません"
+  },
+  "433": {
+   "used_by": [
+    [
+     "batch_19",
+     "Nw02",
+     "cultivar",
+     "オダマキ ‘ローズバロー’ Aquilegia vulgaris plena 'Rose Barlow'"
+    ]
+   ],
+   "catalog_no": "107R",
+   "on_sale_link": false,
+   "url": "https://item.rakuten.co.jp/ogis/107r/",
+   "status": "ok",
+   "name": "Aquilegia vulgaris plena 'Rose Barlow'",
+   "heat": "普通（暖地では夏に風とおし、水はけよく）",
+   "cold": "強い（−15℃〜−25℃ ※環境差がある）",
+   "spread": "40〜70cm前後（生育後・環境差がある）",
+   "sun": "やや半日陰",
+   "sun_cool": "日向〜明るい日陰",
+   "sun_warm": "昼過ぎから半日陰が理想",
+   "moisture": "平均的な水分がよい",
+   "dry": "普 通 ある程度耐えます",
+   "wet": "やや弱い ある程度耐えますが高温多湿 は嫌います",
+   "pruning": "花後に花茎を切る程度(種がこぼれてからで可)",
+   "propagation": "実生 株分け こぼれダネ",
+   "pests": "ウドンコ病になることがありますが ベンレートなど市販の殺菌剤で対処できます"
+  },
+  "826": {
+   "used_by": [
+    [
+     "batch_19",
+     "Nw12",
+     "cultivar",
+     "アストランティア ‘スターオブビューティ’® Astrantia major 'Star of Beauty'"
+    ]
+   ],
+   "catalog_no": "262SY",
+   "on_sale_link": false,
+   "url": "https://item.rakuten.co.jp/ogis/262sy/",
+   "status": "ok",
+   "name": "Astrantia major 'Star of Beauty'",
+   "heat": "普通（暖地では夏に風とおし、水はけよく）",
+   "cold": "強い（−15℃〜−25℃ ※環境差がある）",
+   "spread": "30〜40cm前後（生育後・環境差がある）",
+   "sun": "やや半日陰",
+   "sun_cool": "明るい半日陰",
+   "sun_warm": "明るい半日陰",
+   "moisture": "平均的な水分がよい",
+   "dry": "やや弱い 強乾燥を嫌います",
+   "wet": "普 通 向きますが高温多湿は嫌います",
+   "pruning": "花後に花茎を切る程度",
+   "propagation": "実生 株分け",
+   "pests": "目立った病害虫はありません"
+  },
+  "980": {
+   "used_by": [
+    [
+     "batch_19",
+     "Nw48",
+     "cultivar",
+     "八重咲きロクベンシモツケ Filipendula vulgaris ‘Plena’"
+    ]
+   ],
+   "catalog_no": "342W",
+   "on_sale_link": false,
+   "url": "https://item.rakuten.co.jp/ogis/342w/",
+   "status": "ページなし（404）"
+  },
+  "1139": {
+   "used_by": [
+    [
+     "batch_19",
+     "Nw40",
+     "cultivar",
+     "ディクタムナス パープレウス Dictamnus albus var. purpureus"
+    ]
+   ],
+   "catalog_no": "417P",
+   "on_sale_link": false,
+   "url": "https://item.rakuten.co.jp/ogis/417p/",
+   "status": "ok",
+   "name": "Dictamnus albus var. purpureus",
+   "heat": "強い",
+   "cold": "強い（−12℃〜−15℃ ※環境差がある）",
+   "spread": "50〜80cm前後（生育後・環境差がある）",
+   "sun": "日向〜やや半日陰",
+   "sun_cool": "日向",
+   "sun_warm": "日向〜明るい日陰",
+   "moisture": "平均的な水分がよい",
+   "dry": "普 通 ある程度耐えます",
+   "wet": "やや弱い 多湿が苦手です",
+   "pruning": "伸びすぎた場合は半分ほどにカット",
+   "propagation": "株分け 実生",
+   "pests": "目立った病害虫はありません"
+  },
+  "1206": {
+   "used_by": [
+    [
+     "batch_19",
+     "Nw46",
+     "cultivar",
+     "ツボサンゴ ‘チェリーズジュビリー’ Heuchera ‘Cherries Jubilee’"
+    ]
+   ],
+   "catalog_no": "434J",
+   "on_sale_link": false,
+   "url": "https://item.rakuten.co.jp/ogis/434j/",
+   "status": "ページなし（404）"
+  },
+  "1529": {
+   "used_by": [
+    [
+     "batch_19",
+     "Nw53",
+     "cultivar",
+     "ギボウシ(ホスタ) ‘ピルグリム’ Hosta ‘Pilgrim’"
+    ]
+   ],
+   "catalog_no": "589P",
+   "on_sale_link": false,
+   "url": "https://item.rakuten.co.jp/ogis/589p/",
+   "status": "ページなし（404）"
+  },
+  "1584": {
+   "used_by": [
+    [
+     "batch_19",
+     "Nw49",
+     "cultivar",
+     "フェスツカ ‘ゴールデンタッピー’ Festuca glauca 'Golden Toupee'"
+    ]
+   ],
+   "catalog_no": "608G",
+   "on_sale_link": false,
+   "url": "https://item.rakuten.co.jp/ogis/608g/",
+   "status": "ok",
+   "name": "Festuca glauca 'Golden Toupee'",
+   "heat": "強い",
+   "cold": "強い（−15℃〜−25℃ ※環境差がある）",
+   "spread": "15〜20cm前後（生育後・環境差がある）",
+   "sun": "日向",
+   "sun_cool": "日向",
+   "sun_warm": "日向",
+   "moisture": "乾きやすい土壌を好む",
+   "dry": "やや強い ある程度耐えます 根が張ればかなり耐えます",
+   "wet": "やや弱い 高温多湿を嫌い、緑がかる",
+   "pruning": "伸びすぎたり、蒸れて姿が乱れたら株元まで短く切ると、 再び芽吹き、姿が整う 寒冷地では冬に枯葉が多く混じるので春の芽吹き前に 地際でカットしておくときれいな新芽のみが茂る",
+   "propagation": "株分け",
+   "pests": "目立った病害虫はありません"
+  },
+  "1594": {
+   "used_by": [
+    [
+     "batch_19",
+     "Nw24",
+     "species",
+     "カレックス ‘ブロンズカール’ Carex comans 'Bronze Curls'"
+    ]
+   ],
+   "catalog_no": "618B",
+   "on_sale_link": false,
+   "url": "https://item.rakuten.co.jp/ogis/618b/",
+   "status": "ok",
+   "name": "Carex comans 'Bronze Curls'",
+   "heat": "強い",
+   "cold": "やや強い（−8℃〜−12℃ ※環境差がある）",
+   "spread": "30〜40cm前後（生育後・環境差がある）",
+   "sun": "日向",
+   "sun_cool": "日向",
+   "sun_warm": "日向",
+   "moisture": "乾きやすい土壌を好む",
+   "dry": "普 通 ある程度耐えますが 株が若いうちの強乾燥は厳禁です",
+   "wet": "普 通 ある程度耐えますが高温多湿が苦手です",
+   "pruning": "伸びすぎて姿が乱れたら株元まで短く切ると、 再び芽吹き、姿が整う 寒冷地では冬に枯葉が混ざるので、 春の芽吹き前に短くカットすると 春の枯葉掃除を行わずに済みます",
+   "propagation": "株分け",
+   "pests": "目立った病害虫はありません"
+  },
+  "2377": {
+   "used_by": [
+    [
+     "batch_19",
+     "Nw50",
+     "cultivar",
+     "フォプシス スティローサ Phuopsis stylosa"
+    ]
+   ],
+   "catalog_no": "23FS",
+   "on_sale_link": true,
+   "url": "https://item.rakuten.co.jp/ogis/23fs/",
+   "status": "ok",
+   "name": "Phuopsis stylosa",
+   "heat": "強い",
+   "cold": "強い（−15℃〜−25℃ ※環境差がある）",
+   "spread": "30〜80cm前後（生育後・環境差がある）",
+   "sun": "日向〜やや半日陰",
+   "sun_cool": "日向",
+   "sun_warm": "日向〜半日陰",
+   "moisture": "乾きやすい土壌を好む",
+   "dry": "普 通 ある程度耐えます",
+   "wet": "やや弱い 高温多湿を嫌います",
+   "pruning": "伸びすぎたら短くカット",
+   "propagation": "実生 株分け",
+   "pests": "目立った病害虫はありません"
+  },
+  "2538": {
+   "used_by": [
+    [
+     "batch_19",
+     "Nw52",
+     "cultivar",
+     "ヘレニウム ‘チップ トップ’ Helenium bigelovii 'Tip Top'"
+    ]
+   ],
+   "catalog_no": "72TT",
+   "on_sale_link": false,
+   "url": "https://item.rakuten.co.jp/ogis/72tt/",
+   "status": "ok",
+   "name": "Helenium bigelovii 'Tip Top'",
+   "heat": "強い",
+   "cold": "強い（−15℃〜−25℃ ※環境差がある）",
+   "spread": "40〜50cm前後（生育後・環境差がある）",
+   "sun": "日向",
+   "sun_cool": "日向",
+   "sun_warm": "日向",
+   "moisture": "平均的な水分がよい",
+   "dry": "普 通 ある程度耐えます",
+   "wet": "普 通 ある程度耐えます",
+   "pruning": "花後に花茎を地際で切ると、再び土中から芽を伸ばし 開花する",
+   "propagation": "株分け、挿し木、実生",
+   "pests": "目立った病害虫はありません"
+  },
+  "2636": {
+   "used_by": [
+    [
+     "batch_19",
+     "Nw17",
+     "cultivar",
+     "アリウム ‘ミレニアム’ Allium 'Millenium'"
+    ]
+   ],
+   "catalog_no": "460ML",
+   "on_sale_link": false,
+   "url": "https://item.rakuten.co.jp/ogis/460ml/",
+   "status": "ok",
+   "name": "Allium 'Millenium'",
+   "heat": "強い",
+   "cold": "強い（−15℃〜−25℃ ※環境差がある）",
+   "spread": "20〜40cm前後（生育後・環境差がある）",
+   "sun": "日向",
+   "sun_cool": "日向〜やや半日陰",
+   "sun_warm": "日向〜やや半日陰",
+   "moisture": "乾きやすい土壌を好む",
+   "dry": "普 通 ある程度の乾燥に耐えます",
+   "wet": "普 通 ある程度耐えますが高温多湿は苦手",
+   "pruning": "花後、休眠時に枯れた花茎、葉を切る程度",
+   "propagation": "株分け",
+   "pests": "目立った病害虫はありません"
+  },
+  "2669": {
+   "used_by": [
+    [
+     "batch_19",
+     "Nw08",
+     "cultivar",
+     "アスクレピアス チューベロサ Asclepias tuberosa"
+    ]
+   ],
+   "catalog_no": "55TU",
+   "on_sale_link": true,
+   "url": "https://item.rakuten.co.jp/ogis/55tu/",
+   "status": "ok",
+   "name": "Asclepias tuberosa",
+   "heat": "強い",
+   "cold": "やや強い（−8℃〜−12℃ ※環境差がある）",
+   "spread": "30〜40cm前後（生育後・環境差がある）",
+   "sun": "日向",
+   "sun_cool": "日向",
+   "sun_warm": "日向",
+   "moisture": "平均的な水分がよい",
+   "dry": "普 通 ある程度耐えます 根が張ればかなりの乾燥にも耐えます",
+   "wet": "やや弱い 多湿は苦手です",
+   "pruning": "花後短くカットすると繰り返し咲く",
+   "propagation": "株分け 挿し木",
+   "pests": "目立った病害虫はありません"
   }
  }
 }

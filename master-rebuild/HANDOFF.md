@@ -1124,3 +1124,12 @@ Jelitto(s11)・Gaißmayer(s17) を Chrome で読み、試作28品種の trial/ev
 - 文献値・自社の実測値・設計上の推奨値は分けて管理する
 - 価格・在庫を含むデータは公開リポジトリにコミットしない
 - 文献の本文そのもの（ページ全体）はリポジトリに入れない。短い引用だけを evidence に残す
+
+## 2026-12-01：19個目のまとまり（2027カタログに新しく載せる55品種。作業中）
+- 詳しくは batch_19/HANDOFF_batch19.md。Jelitto・Gaißmayer がまだ読めていない。コミットはまだ
+- 2026-12-01 夜（別のセッションが zip で引き継ぎ）：19個目のまとまりの Jelitto・Gaißmayer を Chrome で読み終えた。`batch_19/gaissmayer_data.py`（18品種ぶん＝商品ページ16枚。品種のページ 6、種のページ 12品種ぶん）と `batch_19/jelitto_cbg_data.py`（JELITTO 29ページ・35品種ぶん、CBG_V に 'Wildwood Twist'）を書いた
+  - 読み方：navigate で1ページずつ・1つのサイトにつき7秒おき。検索は Gaißmayer 51語・Jelitto 45語。確認画面は最初に1回と、Jelitto の最後の1枚で1回（どちらも操作せずに置いて通った）。「読む → 次へ移る」を自動にする形（sessionStorage＋eval）は権限で止められた
+  - 読んだ文は、会話の記録ファイルから取り出して `pages.json` にした（生データ：scratchpad `710342ef…/b19_raw/gj/` と `ClaudeWork/batch19_生データ控え/`）。データのファイルに書いた文と値は、pages.json と機械で照らして食い違いなし
+  - 【直したこと】引き継ぎメモの「'Wildwood Twist' は星2つ」は読み違い。シカゴ植物園 no39 の Table 1 では ★4（HHHH。★2 は次の行の A. otophorum）。報告での表記は Athyrium niponicum var. pictum 'Wildwood Twist'（マスターは Athyrium 'Wildwood Twist'）
+  - 【要確認が増えた】Jelitto は アネモネ シルベストリスの種のページに [Madonna] と流通名を書いている（Nw14 の 'Madonna' は種そのものの流通名かもしれない）。Gaißmayer の Asclepias tuberosa ssp. interior は、種と冬越しが違うと本文にあるので当てていない
+  - まだ：下書きの組み立て（assemble_pilot.py）→ 項目ごとの読み直し → 原産地・ブルーリスト → combine19.py → ユーザーに学名・耐寒性・仮番号を確かめる（`batch_19/HANDOFF_batch19.md` の2〜7）
