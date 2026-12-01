@@ -9158,5 +9158,555 @@
 "メモ": "RHS が最上位",
 "前の値": "排水必須",
 "今のマスター": "乾燥寄り"
+},
+"9001": {
+"土壌水分": "湿潤寄り",
+"段階": "品種",
+"決め手": "[stauden.de・品種] Bodenfeuchte frisch, feucht, sumpfig / WR4 (Sumpfpflanzen) / [NC State・種] consistently moist ... Use blood iris along ponds, in rain gardens",
+"食い違い": "NC State・種 Soil Drainage: Good Drainage; Moist（適湿）",
+"確かさ": "中",
+"メモ": "RHS 値なし。stauden.de は frisch もあるが sumpfig・水辺（WR）があり、NC State・種の文も consistently moist・池のほとり",
+"前の値": null,
+"今のマスター": null
+},
+"9002": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[RHS・品種] Moist but well-drained",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "MBG・種 Medium・stauden.de frisch も適湿。NC State は属なので使わない",
+"前の値": null,
+"今のマスター": null
+},
+"9003": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[RHS・品種] Moist but well-drained",
+"食い違い": "MBG・種 Dry to medium（乾燥寄り）、NC State・種 Good Drainage; Occasionally Dry; Occasionally Wet（幅広く適応）",
+"確かさ": "低",
+"メモ": "RHS・品種は適湿だが、種の文献は乾いた土向き。NC State・種は moist to wet soil can lead to root disease とも書き（排水必須の読みもある）、割れる",
+"前の値": null,
+"今のマスター": null
+},
+"9004": {
+"土壌水分": "乾燥寄り",
+"段階": "品種",
+"決め手": "[MBG・品種] Water: Dry to medium / dry to medium, well-drained, sandy or gritty soils",
+"食い違い": "NC State・種 Good Drainage; Occasionally Dry; Occasionally Wet（幅広く適応）",
+"確かさ": "中",
+"メモ": "RHS 値なし。品種の MBG を採る。NC State の項目は Occasionally Wet を含むが、同じ NC State の文は moist to wet soil can lead to root disease",
+"前の値": null,
+"今のマスター": null
+},
+"318": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[MBG・品種] Water: Medium / medium moisture, well-drained soil",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "Walters・品種 Average, Moist も適湿。NC State は属なので使わない",
+"前の値": null,
+"今のマスター": null
+},
+"9005": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[RHS・品種] Moist but well-drained or Well-drained",
+"食い違い": "NC State・種 Good Drainage; Occasionally Wet（湿潤寄り）",
+"確かさ": "高",
+"メモ": "MBG・種 Medium・Walters Average, Moist も適湿。NC State・種の文は Avoid planting in wet, heavy soils",
+"前の値": null,
+"今のマスター": null
+},
+"1638": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[stauden.de・品種] Bodenfeuchte frisch, feucht / [MBG・種] Water: Medium",
+"食い違い": "NC State・種 Good Drainage; Occasionally Wet（湿潤寄り）",
+"確かさ": "中",
+"メモ": "RHS 値なし。NC State・種の項目は Occasionally Wet だが、同じ NC State の文は Avoid planting in wet, heavy soils で、湿潤寄りにしない",
+"前の値": null,
+"今のマスター": null
+},
+"516": {
+"土壌水分": "排水必須",
+"段階": "品種",
+"決め手": "[RHS・品種] Well-drained",
+"食い違い": "MBG・種 Dry to medium・Walters Dry・stauden.de trocken（乾燥寄り）",
+"確かさ": "高",
+"メモ": "MBG・NC State（種）Crown rot ... in wet, poorly drained soils、Walters Needs well-drained sandy soil も同じ向き",
+"前の値": null,
+"今のマスター": null
+},
+"9006": {
+"土壌水分": "幅広く適応",
+"段階": "種",
+"決め手": "[NC State・種] Soil Drainage: Good Drainage; Occasionally Dry; Occasionally Wet; Very Dry / grows well in wet or dry conditions",
+"食い違い": "MBG・種 Water: Medium（適湿）",
+"確かさ": "高",
+"メモ": "RHS 値なし。NC State の項目に Dry と Wet の両方、文も wet or dry",
+"前の値": null,
+"今のマスター": null
+},
+"1472": {
+"土壌水分": "湿潤寄り",
+"段階": "種",
+"決め手": "[MBG・種] Water: Medium to wet / Soils must be kept uniformly moist ... Often thrives along moist stream banks",
+"食い違い": "stauden.de・品種 frisch, feucht（適湿）",
+"確かさ": "中",
+"メモ": "RHS 値なし。品種段階は stauden.de だけ（frisch＋feucht）。MBG・種が medium to wet・流れのほとりとはっきり書くので湿潤寄り",
+"前の値": null,
+"今のマスター": null
+},
+"1140": {
+"土壌水分": "湿潤寄り",
+"段階": "品種",
+"決め手": "[RHS・品種] Moist but well-drained or Poorly-drained",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "MBG・品種 Medium to wet も湿潤寄り",
+"前の値": null,
+"今のマスター": null
+},
+"972": {
+"土壌水分": "湿潤寄り",
+"段階": "品種",
+"決め手": "[MBG・品種] Water: Medium to wet / Soils must be kept uniformly moist and not allowed to dry out",
+"食い違い": "Walters・品種 Average, Moist（適湿）",
+"確かさ": "中",
+"メモ": "RHS 値なし。stauden.de・種 frisch, feucht",
+"前の値": null,
+"今のマスター": null
+},
+"9007": {
+"土壌水分": "排水必須",
+"段階": "種",
+"決め手": "[MBG・種] Good soil drainage is the key to growing this plant well.",
+"食い違い": "MBG・種 Water: Medium・stauden.de frisch, feucht（適湿）",
+"確かさ": "低",
+"メモ": "MBG の項目は Medium で moist を好むとも書くが、同じ MBG が水はけが決め手と書く。essential ほど強い語ではなく、適湿の読みもある",
+"前の値": null,
+"今のマスター": null
+},
+"373": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[stauden.de・品種] Bodenfeuchte trocken, frisch / [MBG・種] Water: Medium",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "RHS 値なし、NC State は属なので使わない",
+"前の値": null,
+"今のマスター": null
+},
+"1594": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[stauden.de・品種] Bodenfeuchte frisch",
+"食い違い": "MBG・種 Avoid wet, poorly-drained soils ... Plants may not survive wet overwintering conditions（排水必須）",
+"確かさ": "中",
+"メモ": "RHS 値なし。冬の過湿で枯れる文は MBG の種の段階で、品種段階の stauden.de が frisch、NC State・種も Good Drainage; Moist なので適湿（同じ形の既存の再検証に合わせた）。排水必須の読みもある",
+"前の値": null,
+"今のマスター": null
+},
+"26": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[RHS・品種] Moist but well-drained or Well-drained",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "MBG・品種 Medium も適湿（tolerates a wide range of soils ... except for wet ones）",
+"前の値": null,
+"今のマスター": null
+},
+"9008": {
+"土壌水分": "排水必須",
+"段階": "品種",
+"決め手": "[RHS・品種] Well-drained",
+"食い違い": "MBG・品種 Dry to medium・Walters・品種 Dry・stauden.de・種 trocken（乾燥寄り）",
+"確かさ": "高",
+"メモ": "MBG・品種 Bulb rot may occur in overly moist soils、NC State・品種 Bulb rot can occur in poorly drained soils も同じ向き",
+"前の値": null,
+"今のマスター": null
+},
+"40": {
+"土壌水分": "排水必須",
+"段階": "品種",
+"決め手": "[RHS・品種] Well-drained",
+"食い違い": "NC State・種 Good Drainage; Moist; Occasionally Dry・MBG・種 Medium・stauden.de frisch（適湿）",
+"確かさ": "中",
+"メモ": "RHS は Well-drained のみ。ほかの文献は適湿で、水はけが悪いと傷むという文はない",
+"前の値": null,
+"今のマスター": null
+},
+"449": {
+"土壌水分": "排水必須",
+"段階": "種",
+"決め手": "[NC State・種] Good winter drainage is essential.",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "RHS 値なし。NC State の項目は Good Drainage; Moist; Occasionally Dry だが文が優先（prefer ... dry, well-drained soil とも書く）",
+"前の値": null,
+"今のマスター": null
+},
+"820": {
+"土壌水分": "排水必須",
+"段階": "種",
+"決め手": "[NC State・種] Proper drainage is a must for this plant. / Stagnant water will damage the health of the plant.",
+"食い違い": "RHS・品種 Moist but well-drained or Well-drained（適湿）",
+"確かさ": "中",
+"メモ": "上位 RHS は適湿だが NC State・種が水はけ必須・停滞水で傷むとはっきり書く",
+"前の値": null,
+"今のマスター": null
+},
+"9009": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[stauden.de・品種] Bodenfeuchte frisch / [NC State・種] Good Drainage; Moist; Occasionally Dry",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "RHS 値なし。NC State・種の文も soil moisture is consistent, not going to extremely wet or dry",
+"前の値": null,
+"今のマスター": null
+},
+"541": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[RHS・品種] Moist but well-drained",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "NC State・種 Good Drainage; Moist・MBG・種 Medium も適湿",
+"前の値": null,
+"今のマスター": null
+},
+"818": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[RHS・品種] Moist but well-drained",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "NC State・種 Good Drainage; Moist・MBG・種 Medium も適湿",
+"前の値": null,
+"今のマスター": null
+},
+"1893": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[RHS・品種] Moist but well-drained or Well-drained",
+"食い違い": "MBG・種 Tolerant of occasional standing water / Perfect along stream margins、Walters・品種 Dry（乾燥寄り）",
+"確かさ": "低",
+"メモ": "RHS・品種を採る。MBG・種は停滞水に耐える・流れの縁向き、Walters は Dry、NC State・種は some drought に耐えると書き、幅広く適応の読みもある",
+"前の値": null,
+"今のマスター": null
+},
+"9010": {
+"土壌水分": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "中",
+"メモ": "RHS値なし、NC State は属のみで使えない",
+"前の値": null,
+"今のマスター": null
+},
+"68": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[RHS・品種] Moist but well-drained",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "NC State・種 Good Drainage; Moist・MBG・種 Medium・stauden.de trocken, frisch も適湿",
+"前の値": null,
+"今のマスター": null
+},
+"69": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[stauden.de・品種] Bodenfeuchte trocken, frisch / [NC State・種] Good Drainage; Moist",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "RHS 値なし。MBG・種 Medium も適湿",
+"前の値": null,
+"今のマスター": null
+},
+"9011": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[stauden.de・品種] Bodenfeuchte trocken, frisch / [NC State・種] Good Drainage; Moist",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "RHS 値なし。MBG・種 Medium も適湿",
+"前の値": null,
+"今のマスター": null
+},
+"1364": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[stauden.de・品種] Bodenfeuchte frisch",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "stauden.deのみ",
+"前の値": null,
+"今のマスター": null
+},
+"9012": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[stauden.de・品種] Bodenfeuchte frisch / [NC State・種] Good Drainage; Moist",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "RHS 値なし",
+"前の値": null,
+"今のマスター": null
+},
+"9013": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[stauden.de・品種] Bodenfeuchte frisch / [NC State・種] Good Drainage; Moist",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "RHS 値なし",
+"前の値": null,
+"今のマスター": null
+},
+"1839": {
+"土壌水分": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "中",
+"メモ": "RHS値なし、NC State は属のみで使えない",
+"前の値": null,
+"今のマスター": null
+},
+"538": {
+"土壌水分": "排水必須",
+"段階": "品種",
+"決め手": "[RHS・品種] Well-drained",
+"食い違い": "MBG・種 Dry to medium・NC State・種 Good Drainage; Occasionally Dry; Very Dry（乾燥寄り）、stauden.de・種 frisch（適湿）",
+"確かさ": "高",
+"メモ": "MBG・種 Root rot may occur in poorly drained soils、NC State・種 poor drainage may cause root rot も同じ向き",
+"前の値": null,
+"今のマスター": null
+},
+"134": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[RHS・品種] Moist but well-drained or Well-drained",
+"食い違い": "MBG・種 Medium to wet（湿潤寄り）",
+"確かさ": "高",
+"メモ": "stauden.de・種 frisch も適湿",
+"前の値": null,
+"今のマスター": null
+},
+"9014": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[stauden.de・品種] Bodenfeuchte frisch",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "stauden.deのみ",
+"前の値": null,
+"今のマスター": null
+},
+"9015": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[RHS・品種] Moist but well-drained",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "stauden.de trocken, frisch も適湿",
+"前の値": null,
+"今のマスター": null
+},
+"9016": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[RHS・品種] Moist but well-drained or Well-drained",
+"食い違い": "Walters・品種 Dry（乾燥寄り）",
+"確かさ": "高",
+"メモ": "Walters の文は gritty, well-drained soil but dislikes being extremely dry。stauden.de frisch も適湿",
+"前の値": null,
+"今のマスター": null
+},
+"9017": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[RHS・品種] Moist but well-drained or Well-drained",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "MBG・種 Medium・NC State・種 Good Drainage も適湿",
+"前の値": null,
+"今のマスター": null
+},
+"1894": {
+"土壌水分": "排水必須",
+"段階": "品種",
+"決め手": "[RHS・品種] Well-drained",
+"食い違い": "Gaißmayer・品種 durchlässigen, eher trockenen Böden・stauden.de trocken（乾燥寄り）",
+"確かさ": "高",
+"メモ": null,
+"前の値": null,
+"今のマスター": null
+},
+"1251": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[RHS・品種] Moist but well-drained or Well-drained",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "NC State・種 Good Drainage; Moist・MBG・種 Medium も適湿",
+"前の値": null,
+"今のマスター": null
+},
+"9018": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[RHS・品種] Moist but well-drained",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "NC State・種 Good Drainage; Moist・MBG・種 Medium・Walters Average, Moist も適湿。NC State・種は will not grow in poorly drained soil, heavy clay, or very dry soils とも書く",
+"前の値": null,
+"今のマスター": null
+},
+"9019": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[RHS・品種] Moist but well-drained or Well-drained",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "MBG・品種 Medium・Walters Average, Moist も適湿",
+"前の値": null,
+"今のマスター": null
+},
+"9020": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[RHS・品種] Moist but well-drained",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "MBG・種 Medium・NC State・種 Good Drainage も適湿",
+"前の値": null,
+"今のマスター": null
+},
+"1407": {
+"土壌水分": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "中",
+"メモ": "RHS値なし、NC State・MBGは属のみで使えない",
+"前の値": null,
+"今のマスター": null
+},
+"1742": {
+"土壌水分": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "中",
+"メモ": "RHS値なし、NC State・MBGは属のみで使えない",
+"前の値": null,
+"今のマスター": null
+},
+"1744": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[MBG・品種] Water: Medium / medium moisture, well-drained soils",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "RHS 値なし。Walters・品種 Average, Moist も適湿。NC State は属なので使わない",
+"前の値": null,
+"今のマスター": null
+},
+"1738": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[MBG・品種] Water: Medium / medium moisture, well-drained soils",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "RHS 値なし。Walters・品種 Average, Moist も適湿。NC State は属なので使わない",
+"前の値": null,
+"今のマスター": null
+},
+"782": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[RHS・品種] Moist but well-drained",
+"食い違い": "MBG・品種 Dry to medium・Gaißmayer・品種 eher trockenen Standort・stauden.de・種 trocken（乾燥寄り）",
+"確かさ": "中",
+"メモ": "RHS を採る。ほかの文献は乾いた土向き（MBG は consistently moist を好むが乾いた土に耐えるとも書く）",
+"前の値": null,
+"今のマスター": null
+},
+"208": {
+"土壌水分": "排水必須",
+"段階": "品種",
+"決め手": "[MBG・品種] Intolerant of wet, poorly-drained soils.",
+"食い違い": "RHS・品種 Moist but well-drained or Well-drained（適湿）、MBG・品種 Dry to medium・stauden.de trocken（乾燥寄り）",
+"確かさ": "中",
+"メモ": "上位 RHS は適湿だが MBG・品種と NC State・種（intolerant of wet or poorly drained soils）が過湿に耐えないとはっきり書く",
+"前の値": null,
+"今のマスター": null
+},
+"9021": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[RHS・品種] Moist but well-drained",
+"食い違い": "MBG・種 Dry to medium・Walters・品種 Dry（乾燥寄り）",
+"確かさ": "中",
+"メモ": "RHS を採る。Gaißmayer frischer bis trockener・stauden.de trocken, frisch。MBG は Best in consistently moist soils とも書く",
+"前の値": null,
+"今のマスター": null
+},
+"1320": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[RHS・品種] Moist but well-drained",
+"食い違い": "Gaißmayer・品種 sollte sie möglichst trocken stehen（乾燥寄り）",
+"確かさ": "中",
+"メモ": "NC State・種 Good Drainage; Moist・MBG・種 Medium・Walters Average, Moist も適湿",
+"前の値": null,
+"今のマスター": null
+},
+"9022": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[RHS・品種] Moist but well-drained or Well-drained",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "stauden.de frisch も適湿。NC State は属なので使わない",
+"前の値": null,
+"今のマスター": null
+},
+"9023": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[RHS・品種] Moist but well-drained",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "Walters・品種 Average, Moist も適湿。NC State は属なので使わない",
+"前の値": null,
+"今のマスター": null
+},
+"9024": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[RHS・品種] Moist but well-drained",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "stauden.de trocken, frisch も適湿",
+"前の値": null,
+"今のマスター": null
+},
+"9025": {
+"土壌水分": "適湿",
+"段階": "品種",
+"決め手": "[RHS・品種] Moist but well-drained",
+"食い違い": "Walters・品種 Average, Moist, Wet（湿潤寄り）",
+"確かさ": "高",
+"メモ": "NC State・種 Good Drainage; Moist・stauden.de frisch も適湿。NC State・種は Avoid planting in wet soils と書く",
+"前の値": null,
+"今のマスター": null
 }
 }

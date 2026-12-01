@@ -8242,5 +8242,500 @@
 "確かさ": "低",
 "メモ": "RHS半常緑と種の文（落葉）が食い違う",
 "今のマスター": "冬季落葉"
+},
+"9001": {
+"常緑性": "半常緑",
+"段階": "種",
+"決め手": "[NC State・種] The semi-evergreen foliage is grass-like and attractive.",
+"食い違い": "stauden.de（種）は sommergrün",
+"確かさ": "低",
+"メモ": "文献順で NC State の文が先。RHS は値なし。学名が仮",
+"今のマスター": null
+},
+"9002": {
+"常緑性": "落葉",
+"段階": "品種",
+"決め手": "[RHS・品種] Deciduous",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "stauden.de（cultivar）も sommergrün",
+"今のマスター": null
+},
+"9003": {
+"常緑性": "常緑",
+"段階": "品種",
+"決め手": "[RHS・品種] Evergreen",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "MBG・種も Broadleaf evergreen",
+"今のマスター": null
+},
+"9004": {
+"常緑性": "常緑",
+"段階": "品種",
+"決め手": "[MBG・品種] woody evergreen shrub",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "RHS は値なし。MBG の品種ページの文で決めた（Type の欄は Herbaceous perennial と出ているが、文は evergreen shrub）",
+"今のマスター": null
+},
+"318": {
+"常緑性": "落葉",
+"段階": "品種",
+"決め手": "[MBG・品種] It is a deciduous fern",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "Walters 品種文も Foliage is deciduous in winter",
+"今のマスター": null
+},
+"9005": {
+"常緑性": "常緑",
+"段階": "品種",
+"決め手": "[RHS・品種] Evergreen",
+"食い違い": "stauden.de（種）wintergrün、NC State・種 evergreen to semi-evergreen",
+"確かさ": "高",
+"メモ": "Walters も Evergreen（Evergreen in most regions）",
+"今のマスター": null
+},
+"1638": {
+"常緑性": "半常緑",
+"段階": "種",
+"決め手": "[NC State・種] evergreen to semi-evergreen",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "品種の値なし。stauden.de（種）wintergrün も一致",
+"今のマスター": null
+},
+"516": {
+"常緑性": "落葉",
+"段階": "種",
+"決め手": "[RHS・種] Deciduous",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "種そのもの。stauden.de も sommergrün",
+"今のマスター": null
+},
+"9006": {
+"常緑性": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "低",
+"メモ": "常緑性に関わる値・文なし（MBG・NC State は herbaceous perennial のみ）",
+"今のマスター": null
+},
+"1472": {
+"常緑性": "落葉",
+"段階": "種",
+"決め手": "[stauden.de・種] sommergrün",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "品種の値なし。種の値。学名が仮",
+"今のマスター": null
+},
+"1140": {
+"常緑性": "落葉",
+"段階": "品種",
+"決め手": "[RHS・品種] Deciduous",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "stauden.de（cultivar）も sommergrün",
+"今のマスター": null
+},
+"972": {
+"常緑性": "落葉",
+"段階": "種",
+"決め手": "[stauden.de・種] sommergrün",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "品種の値なし（RHS なし）。種の値",
+"今のマスター": null
+},
+"9007": {
+"常緑性": "落葉",
+"段階": "種",
+"決め手": "[stauden.de・種] sommergrün",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "種そのもの。RHS は値なし",
+"今のマスター": null
+},
+"373": {
+"常緑性": "落葉",
+"段階": "種",
+"決め手": "[stauden.de・種] sommergrün",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "品種の値なし。種の値",
+"今のマスター": null
+},
+"1594": {
+"常緑性": "落葉",
+"段階": "種",
+"決め手": "[stauden.de・種] sommergrün",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "品種の値なし。種の値。学名が仮",
+"今のマスター": null
+},
+"26": {
+"常緑性": "常緑",
+"段階": "品種",
+"決め手": "[RHS・品種] Evergreen",
+"食い違い": "MBG 品種文 broadleaf evergreen to semi-evergreen、NC State・種 semi-evergreen to evergreen",
+"確かさ": "高",
+"メモ": "MBG の Type は Broadleaf evergreen",
+"今のマスター": null
+},
+"9008": {
+"常緑性": "落葉",
+"段階": "品種",
+"決め手": "[RHS・品種] Deciduous",
+"食い違い": "stauden.de（species）は wintergrün",
+"確かさ": "中",
+"メモ": null,
+"今のマスター": null
+},
+"40": {
+"常緑性": "落葉",
+"段階": "種",
+"決め手": "[RHS・種] Deciduous",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "種そのもの。stauden.de も sommergrün",
+"今のマスター": null
+},
+"449": {
+"常緑性": "半常緑",
+"段階": "種",
+"決め手": "[NC State・種] evergreen in warmer winters areas",
+"食い違い": null,
+"確かさ": "低",
+"メモ": "品種の値なし。種の文で、株元の葉（basal leaves）が暖かい地域で常緑とあるだけ",
+"今のマスター": null
+},
+"820": {
+"常緑性": "常緑",
+"段階": "品種",
+"決め手": "[RHS・品種] Evergreen",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "NC State・種も evergreen shrub",
+"今のマスター": null
+},
+"9009": {
+"常緑性": "落葉",
+"段階": "品種",
+"決め手": "[stauden.de・品種] sommergrün",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "RHS は値なし",
+"今のマスター": null
+},
+"541": {
+"常緑性": "常緑",
+"段階": "品種",
+"決め手": "[RHS・品種] Evergreen",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "MBG・種も Broadleaf evergreen",
+"今のマスター": null
+},
+"818": {
+"常緑性": "常緑",
+"段階": "品種",
+"決め手": "[RHS・品種] Evergreen",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "MBG・種も Broadleaf evergreen",
+"今のマスター": null
+},
+"1893": {
+"常緑性": "常緑",
+"段階": "品種",
+"決め手": "[RHS・品種] Evergreen",
+"食い違い": "stauden.de（種）は wintergrün",
+"確かさ": "中",
+"メモ": "Walters も Evergreen（Evergreen where hardy）、MBG・種 evergreen perennial sedge。学名が仮（RHS は bronze-leaved のページ）",
+"今のマスター": null
+},
+"9010": {
+"常緑性": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "低",
+"メモ": "文献の値・文なし",
+"今のマスター": null
+},
+"68": {
+"常緑性": "常緑",
+"段階": "品種",
+"決め手": "[RHS・品種] Evergreen",
+"食い違い": "stauden.de（種）wintergrün、MBG・種 Rosettes are semi-evergreen to evergreen in warm winter climates、NC State・種 semi-evergreen to evergreen",
+"確かさ": "低",
+"メモ": "RHS のまま。ほかは半常緑寄り。学名が仮（RHS で未確定の名前）",
+"今のマスター": null
+},
+"69": {
+"常緑性": "半常緑",
+"段階": "種",
+"決め手": "[MBG・種] Rosettes are semi-evergreen to evergreen in warm winter climates.",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "品種の値なし。地域で変わる記述のため半常緑。stauden.de（種）wintergrün も一致。学名が仮",
+"今のマスター": null
+},
+"9011": {
+"常緑性": "落葉",
+"段階": "種",
+"決め手": "[stauden.de・種] sommergrün",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "品種の値なし。MBG・NC State は herbaceous perennial のみ",
+"今のマスター": null
+},
+"1364": {
+"常緑性": "落葉",
+"段階": "品種",
+"決め手": "[stauden.de・品種] sommergrün",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "RHS は値なし",
+"今のマスター": null
+},
+"9012": {
+"常緑性": "半常緑",
+"段階": "種",
+"決め手": "[stauden.de・種] wintergrün",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "品種の値なし。種の値（二年草で冬はロゼット）。学名が仮",
+"今のマスター": null
+},
+"9013": {
+"常緑性": "半常緑",
+"段階": "種",
+"決め手": "[stauden.de・種] wintergrün",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "品種の値なし。種の値（二年草で冬はロゼット）。学名が仮",
+"今のマスター": null
+},
+"1839": {
+"常緑性": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "低",
+"メモ": "常緑性に関わる値・文なし（属の文は剪定の時期だけ）",
+"今のマスター": null
+},
+"538": {
+"常緑性": "落葉",
+"段階": "品種",
+"決め手": "[RHS・品種] Deciduous",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "stauden.de（species）も sommergrün",
+"今のマスター": null
+},
+"134": {
+"常緑性": "落葉",
+"段階": "品種",
+"決め手": "[RHS・品種] Deciduous",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "stauden.de（species）も sommergrün",
+"今のマスター": null
+},
+"9014": {
+"常緑性": "落葉",
+"段階": "種",
+"決め手": "[stauden.de・種] sommergrün",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "種そのもの（var.）。RHS は値なし",
+"今のマスター": null
+},
+"9015": {
+"常緑性": "落葉",
+"段階": "種",
+"決め手": "[RHS・種] Deciduous",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "種そのもの。stauden.de も sommergrün",
+"今のマスター": null
+},
+"9016": {
+"常緑性": "半常緑",
+"段階": "品種",
+"決め手": "[RHS・品種] Semi evergreen",
+"食い違い": "Walters（品種）は Evergreen",
+"確かさ": "中",
+"メモ": "stauden.de wintergrün は半常緑で一致",
+"今のマスター": null
+},
+"9017": {
+"常緑性": "落葉",
+"段階": "品種",
+"決め手": "[RHS・品種] Deciduous",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "MBG・種も Deciduous shrub",
+"今のマスター": null
+},
+"1894": {
+"常緑性": "常緑",
+"段階": "種",
+"決め手": "[RHS・種] Evergreen",
+"食い違い": "Gaißmayer In milden Wintern ist Sesleria nitida wintergrün、stauden.de wintergrün",
+"確かさ": "中",
+"メモ": "種そのもの。RHS のまま。ほかは半常緑寄り",
+"今のマスター": null
+},
+"1251": {
+"常緑性": "落葉",
+"段階": "種",
+"決め手": "[RHS・種] Deciduous",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "種そのもの（var.）。stauden.de も sommergrün",
+"今のマスター": null
+},
+"9018": {
+"常緑性": "落葉",
+"段階": "品種",
+"決め手": "[RHS・品種] Deciduous",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "stauden.de（cultivar）も sommergrün、MBG・種 deciduous perennial grass",
+"今のマスター": null
+},
+"9019": {
+"常緑性": "半常緑",
+"段階": "品種",
+"決め手": "[RHS・品種] Evergreen, Semi evergreen",
+"食い違い": "Walters（品種）は Evergreen",
+"確かさ": "低",
+"メモ": "RHS が常緑・半常緑の併記。MBG 品種文 Foliage is essentially evergreen in warm winter climates（地域で変わる）に合わせ半常緑",
+"今のマスター": null
+},
+"9020": {
+"常緑性": "半常緑",
+"段階": "品種",
+"決め手": "[RHS・品種] Semi evergreen",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "stauden.de（種）wintergrün、MBG・種 evergreen in warm winter climates も一致",
+"今のマスター": null
+},
+"1407": {
+"常緑性": "半常緑",
+"段階": "属",
+"決め手": "[NC State・属] Depending on the climate, alumroot is an evergreen to semi-evergreen, herbaceous perennial groundcover",
+"食い違い": null,
+"確かさ": "低",
+"メモ": "属の文のみ（MBG・属 も Foliage is essentially evergreen in warm winter climates）。地域で変わる→半常緑",
+"今のマスター": null
+},
+"1742": {
+"常緑性": "半常緑",
+"段階": "属",
+"決め手": "[NC State・属] Depending on the climate, alumroot is an evergreen to semi-evergreen, herbaceous perennial groundcover",
+"食い違い": null,
+"確かさ": "低",
+"メモ": "属の文のみ（MBG・属 も Foliage is essentially evergreen in warm winter climates）。地域で変わる→半常緑。学名が仮",
+"今のマスター": null
+},
+"1744": {
+"常緑性": "半常緑",
+"段階": "品種",
+"決め手": "[MBG・品種] Foliage is essentially evergreen in warm winter climates.",
+"食い違い": "Walters（品種）は Evergreen",
+"確かさ": "中",
+"メモ": "RHS は値なし。地域で変わる記述のため半常緑（MBG の品種ページにある属の一般文）",
+"今のマスター": null
+},
+"1738": {
+"常緑性": "半常緑",
+"段階": "品種",
+"決め手": "[MBG・品種] Foliage is essentially evergreen in warm winter climates.",
+"食い違い": "Walters（品種）は Evergreen",
+"確かさ": "中",
+"メモ": "RHS は値なし。地域で変わる記述のため半常緑（MBG の品種ページにある属の一般文）",
+"今のマスター": null
+},
+"782": {
+"常緑性": "落葉",
+"段階": "品種",
+"決め手": "[RHS・品種] Deciduous",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "stauden.de（species）も sommergrün",
+"今のマスター": null
+},
+"208": {
+"常緑性": "半常緑",
+"段階": "品種",
+"決め手": "[RHS・品種] Semi evergreen",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "MBG 品種文 Foliage is semi-evergreen、stauden.de（cultivar）wintergrün も一致",
+"今のマスター": null
+},
+"9021": {
+"常緑性": "半常緑",
+"段階": "種",
+"決め手": "[RHS・種] Semi evergreen",
+"食い違い": "stauden.de は sommergrün",
+"確かさ": "中",
+"メモ": "種そのもの",
+"今のマスター": null
+},
+"1320": {
+"常緑性": "落葉",
+"段階": "種",
+"決め手": "[RHS・種] Deciduous",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "種そのもの。stauden.de も sommergrün",
+"今のマスター": null
+},
+"9022": {
+"常緑性": "落葉",
+"段階": "品種",
+"決め手": "[RHS・品種] Deciduous",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "stauden.de（cultivar）も sommergrün",
+"今のマスター": null
+},
+"9023": {
+"常緑性": "落葉",
+"段階": "品種",
+"決め手": "[RHS・品種] Deciduous",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "NC State・属 The foliage dies back in late fall or winter",
+"今のマスター": null
+},
+"9024": {
+"常緑性": "半常緑",
+"段階": "品種",
+"決め手": "[RHS・品種] Deciduous, Semi evergreen",
+"食い違い": "stauden.de（cultivar）は sommergrün",
+"確かさ": "低",
+"メモ": "RHS が落葉と半常緑を併記。ほかの品種と同じく半常緑と読んだ",
+"今のマスター": null
+},
+"9025": {
+"常緑性": "落葉",
+"段階": "品種",
+"決め手": "[RHS・品種] Deciduous",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "stauden.de（cultivar）も sommergrün。NC State・種 In milder climates, they can be nearly evergreen。学名が仮（白の八重＝'Whirlwind' は仮）",
+"今のマスター": null
 }
 }

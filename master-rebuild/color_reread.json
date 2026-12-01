@@ -10133,5 +10133,586 @@
   "食い違い": "RHS・品種は Brown, Pink（今の値 ピンク）",
   "確かさ": "中",
   "メモ": "品種名なし。グラスの穂の silbrig-braun をその他に"
+ },
+ "9001": {
+  "商品番号": 9001,
+  "花色": null,
+  "決め手": null,
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "品種の文献値なし。stauden.de purpurviolett は種の記録（品種ページなし。書き出しでは cultivar と付く）で、品種名ありのため使わない。学名が仮"
+ },
+ "9002": {
+  "商品番号": 9002,
+  "花色": [
+   "ピンク"
+  ],
+  "決め手": "[RHS・品種] Pink",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "stauden.de（cultivar）rosarot（Farbgruppe rot・rosa）"
+ },
+ "9003": {
+  "商品番号": 9003,
+  "花色": [
+   "ピンク"
+  ],
+  "決め手": "[RHS・品種] Pink",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "MBG・種の文は white-to-pink"
+ },
+ "9004": {
+  "商品番号": 9004,
+  "花色": [
+   "白",
+   "ピンク"
+  ],
+  "決め手": "[MBG・品種] urn-shaped, white-to-pink flowers（文）",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "中",
+  "メモ": "MBG の品種ページの文（種の説明と同じ文）で決めた。花色の値の欄はなし"
+ },
+ "318": {
+  "商品番号": 318,
+  "花色": null,
+  "決め手": null,
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "シダで花なし（MBG Non-flowering）"
+ },
+ "9005": {
+  "商品番号": 9005,
+  "花色": [
+   "ピンク"
+  ],
+  "決め手": "[Walters・品種] Deep Pink",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "RHS Pink も一致。stauden.de violettblau は種の記録なので使わない"
+ },
+ "1638": {
+  "商品番号": 1638,
+  "花色": null,
+  "決め手": null,
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "品種の文献値なし。stauden.de は種の記録（品種ページなし。書き出しでは cultivar と付く） violettblau、ほかも種の文のみ"
+ },
+ "516": {
+  "商品番号": 516,
+  "花色": [
+   "オレンジ・アプリコット",
+   "黄"
+  ],
+  "決め手": "[Walters・品種] Gold, Mixed, Orange",
+  "今と違う": false,
+  "食い違い": "RHS は Orange, Red, Yellow（Red も並ぶ）",
+  "確かさ": "中",
+  "メモ": "種そのもの。Mixed は数えない。Walters の文 orange or gold flowers、stauden.de orangegelb"
+ },
+ "9006": {
+  "商品番号": 9006,
+  "花色": [
+   "白"
+  ],
+  "決め手": "[MBG・種] Each flower features 15-35 white rays（文）",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "中",
+  "メモ": "種そのもの。花色の値の欄はなく MBG・種の文で決めた。中心（pale yellow disc）は数えない。NC State・種も white"
+ },
+ "1472": {
+  "商品番号": 1472,
+  "花色": null,
+  "決め手": null,
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "品種の文献値なし。stauden.de は種の記録（品種ページなし。書き出しでは cultivar と付く） weißlichrosa。学名が仮"
+ },
+ "1140": {
+  "商品番号": 1140,
+  "花色": [
+   "赤"
+  ],
+  "決め手": "[Gaißmayer・品種] dunkelrubinrot",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "RHS Purple, Red（Purple も並ぶ）・stauden.de（cultivar）tief-rot・MBG 品種文 dark red"
+ },
+ "972": {
+  "商品番号": 972,
+  "花色": [
+   "白",
+   "青・紫"
+  ],
+  "決め手": "[Walters・品種] Purple, White",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "中",
+  "メモ": "Walters の文 white flowers with magenta-purple tips から白を先にした。MBG 品種文も white and purple"
+ },
+ "9007": {
+  "商品番号": 9007,
+  "花色": [
+   "青・紫"
+  ],
+  "決め手": "[stauden.de・cultivar] hell-blau",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "種そのもの。MBG・種の文 lilac blue to pale blue"
+ },
+ "373": {
+  "商品番号": 373,
+  "花色": null,
+  "決め手": null,
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "品種の文献値なし。stauden.de は種の記録（品種ページなし。書き出しでは cultivar と付く） weiß。Gaißmayer weiß も種のページ。Jelitto は品種ページだが花色の欄は原産地の文"
+ },
+ "1594": {
+  "商品番号": 1594,
+  "花色": null,
+  "決め手": null,
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "品種の文献値なし。stauden.de は種の記録（品種ページなし。書き出しでは cultivar と付く） rosa。学名が仮"
+ },
+ "26": {
+  "商品番号": 26,
+  "花色": [
+   "その他"
+  ],
+  "決め手": "[RHS・品種] Green",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "目立たない花（MBG 品種文 Inconspicuous, greenish-white flowers）"
+ },
+ "9008": {
+  "商品番号": 9008,
+  "花色": [
+   "青・紫"
+  ],
+  "決め手": "[Walters・品種] Mauve/Lilac",
+  "今と違う": false,
+  "食い違い": "RHS Pink",
+  "確かさ": "中",
+  "メモ": "Gaißmayer（品種）rotviolett、MBG 品種文 rose purple"
+ },
+ "40": {
+  "商品番号": 40,
+  "花色": [
+   "ピンク",
+   "青・紫"
+  ],
+  "決め手": "[RHS・品種] Pink, Purple",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "種そのもの。stauden.de hell-purpur、MBG・種の文 rose-purple"
+ },
+ "449": {
+  "商品番号": 449,
+  "花色": null,
+  "決め手": null,
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "品種の文献値なし（NC State・種の文 yellow のみ）"
+ },
+ "820": {
+  "商品番号": 820,
+  "花色": [
+   "白"
+  ],
+  "決め手": "[RHS・品種] White",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "stauden.de rosa は種の記録（品種ページなし）なので使わない"
+ },
+ "9009": {
+  "商品番号": 9009,
+  "花色": [
+   "青・紫"
+  ],
+  "決め手": "[stauden.de・cultivar] violett",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "NC State・種の文も blue-violet"
+ },
+ "541": {
+  "商品番号": 541,
+  "花色": [
+   "赤"
+  ],
+  "決め手": "[RHS・品種] Red",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "MBG・種の文は rose pink to purplish pink（種）"
+ },
+ "818": {
+  "商品番号": 818,
+  "花色": [
+   "赤"
+  ],
+  "決め手": "[RHS・品種] Red",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "MBG・種の文は rose pink to purplish pink（種）"
+ },
+ "1893": {
+  "商品番号": 1893,
+  "花色": [
+   "その他"
+  ],
+  "決め手": "[Walters・品種] Brown",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "中",
+  "メモ": "グラス類の穂。RHS Brown・stauden.de bräunlich も一致。学名が仮（RHS は bronze-leaved のページ）"
+ },
+ "9010": {
+  "商品番号": 9010,
+  "花色": null,
+  "決め手": null,
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "文献値なし（種そのものだが花色の値も文もない）"
+ },
+ "68": {
+  "商品番号": 68,
+  "花色": [
+   "青・紫"
+  ],
+  "決め手": "[RHS・品種] Blue",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "中",
+  "メモ": "学名が仮（RHS で未確定の名前）。stauden.de violettblau・Gaißmayer blau は種の記録"
+ },
+ "69": {
+  "商品番号": 69,
+  "花色": null,
+  "決め手": null,
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "品種の文献値なし。stauden.de は種の記録（品種ページなし。書き出しでは cultivar と付く） violettblau、Gaißmayer blau も種のページ。学名が仮"
+ },
+ "9011": {
+  "商品番号": 9011,
+  "花色": null,
+  "決め手": null,
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "品種の文献値なし。stauden.de は種の記録（品種ページなし。書き出しでは cultivar と付く） violettblau、Gaißmayer blauviolett も種のページ。Jelitto は品種ページ（Flore Pleno Mix）だが花色の値なし"
+ },
+ "1364": {
+  "商品番号": 1364,
+  "花色": [
+   "ピンク"
+  ],
+  "決め手": "[stauden.de・cultivar] rosa",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "ほかの文献に値なし"
+ },
+ "9012": {
+  "商品番号": 9012,
+  "花色": null,
+  "決め手": null,
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "品種の文献値なし。Jelitto の品種ページ名に Pink double とあるが花色の欄は「Cultivar」で色の値でない。stauden.de は種の記録で Viele Farben。学名が仮"
+ },
+ "9013": {
+  "商品番号": 9013,
+  "花色": null,
+  "決め手": null,
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "品種の文献値なし。Jelitto の品種ページ名に Blue double とあるが花色の欄は「Cultivar」で色の値でない。stauden.de は種の記録で Viele Farben。学名が仮"
+ },
+ "1839": {
+  "商品番号": 1839,
+  "花色": null,
+  "決め手": null,
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "品種の文献値なし。Jelitto は品種ページだが花色の欄は原産地の文。ほかは属の文のみ"
+ },
+ "538": {
+  "商品番号": 538,
+  "花色": [
+   "黄"
+  ],
+  "決め手": "[RHS・品種] Yellow",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "stauden.de（species）は gelb・rot（種の値）"
+ },
+ "134": {
+  "商品番号": 134,
+  "花色": [
+   "赤"
+  ],
+  "決め手": "[RHS・品種] Red",
+  "今と違う": false,
+  "食い違い": "植物名は「黒花」。種の値は Gaißmayer braunviolett・stauden.de（species）bräunlichpurpur・MBG・種の文 deep maroon-purple",
+  "確かさ": "中",
+  "メモ": "RHS の品種値 Red をそのまま採った（RHS ではシノニム扱いの名前）"
+ },
+ "9014": {
+  "商品番号": 9014,
+  "花色": [
+   "青・紫"
+  ],
+  "決め手": "[stauden.de・cultivar] tief-blau",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "種そのもの（var.）。ほかの文献に値なし"
+ },
+ "9015": {
+  "商品番号": 9015,
+  "花色": [
+   "青・紫"
+  ],
+  "決め手": "[RHS・品種] Blue",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "種そのもの。stauden.de hell-blau も一致"
+ },
+ "9016": {
+  "商品番号": 9016,
+  "花色": [
+   "白"
+  ],
+  "決め手": "[Walters・品種] White",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "RHS White も一致"
+ },
+ "9017": {
+  "商品番号": 9017,
+  "花色": [
+   "ピンク"
+  ],
+  "決め手": "[RHS・品種] Pink",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "MBG・種の文も pink"
+ },
+ "1894": {
+  "商品番号": 1894,
+  "花色": [
+   "その他"
+  ],
+  "決め手": "[Gaißmayer・品種] hellgrün",
+  "今と違う": false,
+  "食い違い": "RHS は Black, White",
+  "確かさ": "中",
+  "メモ": "種そのもの。グラスの穂。stauden.de hell-grün も一致"
+ },
+ "1251": {
+  "商品番号": 1251,
+  "花色": [
+   "白"
+  ],
+  "決め手": "[Walters・品種] White",
+  "今と違う": false,
+  "食い違い": "学名は var. purpureus。Gaißmayer rosa・stauden.de（cultivar）weißlichrosa（Farbgruppe rosa）",
+  "確かさ": "低",
+  "メモ": "種そのもの（var.）の扱い。Walters・RHS は White（Walters の文も white flowers）で、基本種 D. albus のページを当てた疑い。文献の順のまま白とした"
+ },
+ "9018": {
+  "商品番号": 9018,
+  "花色": [
+   "その他"
+  ],
+  "決め手": "[Walters・品種] Green",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "グラスの目立たない花（Walters の文 Tiny green flowers are hidden among the leaves）。RHS Green・Gaißmayer grünlich も一致"
+ },
+ "9019": {
+  "商品番号": 9019,
+  "花色": [
+   "白"
+  ],
+  "決め手": "[Walters・品種] White",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "RHS White・MBG 品種文 small white flowers も一致"
+ },
+ "9020": {
+  "商品番号": 9020,
+  "花色": [
+   "ピンク",
+   "赤"
+  ],
+  "決め手": "[RHS・品種] Pink, Red",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "stauden.de rot は種の記録"
+ },
+ "1407": {
+  "商品番号": 1407,
+  "花色": null,
+  "決め手": null,
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "文献値なし（属の文のみ）"
+ },
+ "1742": {
+  "商品番号": 1742,
+  "花色": null,
+  "決め手": null,
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "文献値なし（属の文のみ）。学名が仮"
+ },
+ "1744": {
+  "商品番号": 1744,
+  "花色": [
+   "赤"
+  ],
+  "決め手": "[Walters・品種] Red",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "MBG 品種文 cherry-red flowers も一致"
+ },
+ "1738": {
+  "商品番号": 1738,
+  "花色": [
+   "赤"
+  ],
+  "決め手": "[Walters・品種] Red",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "stauden.de（cultivar）hell-rot も一致。MBG 品種文は orange-red"
+ },
+ "782": {
+  "商品番号": 782,
+  "花色": [
+   "白"
+  ],
+  "決め手": "[Gaißmayer・品種] weiß, gefüllt",
+  "今と違う": false,
+  "食い違い": "RHS は Cream, Pink, White（Pink も並ぶ）",
+  "確かさ": "高",
+  "メモ": "MBG 品種文 double creamy white、stauden.de（cultivar）gelblichweiß"
+ },
+ "208": {
+  "商品番号": 208,
+  "花色": [
+   "その他"
+  ],
+  "決め手": "[RHS・品種] Yellow, Green, Gold, Brown",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "中",
+  "メモ": "グラスの穂。MBG 品種文 Light green flowers ... not very showy、stauden.de（cultivar）gelblichbraun。RHS の Yellow・Gold は穂の色とみて その他 にした"
+ },
+ "9021": {
+  "商品番号": 9021,
+  "花色": [
+   "ピンク"
+  ],
+  "決め手": "[Walters・品種] Deep Pink",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "種そのもの。Gaißmayer rosa・RHS Pink・stauden.de rosa も一致"
+ },
+ "1320": {
+  "商品番号": 1320,
+  "花色": [
+   "黄"
+  ],
+  "決め手": "[Walters・品種] Gold",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "種そのもの。Gaißmayer gelb・RHS Yellow・stauden.de gelb も一致"
+ },
+ "9022": {
+  "商品番号": 9022,
+  "花色": [
+   "黄"
+  ],
+  "決め手": "[RHS・品種] Yellow, Brown",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "中",
+  "メモ": "Brown は花の中心とみて数えない（stauden.de（cultivar）は tief-gelb のみ）"
+ },
+ "9023": {
+  "商品番号": 9023,
+  "花色": [
+   "青・紫"
+  ],
+  "決め手": "[Walters・品種] Mauve/Lilac",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "高",
+  "メモ": "RHS Purple も一致。Walters の文 Lavender flowers"
+ },
+ "9024": {
+  "商品番号": 9024,
+  "花色": [
+   "赤",
+   "黄"
+  ],
+  "決め手": "[RHS・品種] Red, Yellow",
+  "今と違う": false,
+  "食い違い": "stauden.de（cultivar）は braunrot（Farbgruppe rot）のみ",
+  "確かさ": "中",
+  "メモ": null
+ },
+ "9025": {
+  "商品番号": 9025,
+  "花色": [
+   "白"
+  ],
+  "決め手": "[Walters・品種] White",
+  "今と違う": false,
+  "食い違い": null,
+  "確かさ": "中",
+  "メモ": "学名が仮（白の八重＝'Whirlwind' は仮）。Gaißmayer reinweiß, gefüllt・RHS White・stauden.de weiß も一致"
  }
 }

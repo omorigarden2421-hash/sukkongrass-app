@@ -9158,5 +9158,555 @@
 "メモ": "品種・種のページに切り花の値・文なし（2026-11-27 印の取り込み：切り花の印。前の読み直し：空欄）",
 "前の値": null,
 "今のマスター": "○"
+},
+"9001": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"9002": {
+"切り花": "○",
+"段階": "品種",
+"決め手": "[RHS・品種] Suggested planting locations and garden types: Cut flowers ／ [stauden.de・品種ページの（species）値] für Schnittzwecke, Floristik",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "RHS の品種のページに Cut flowers の印。stauden.de の Schnitt は（species）の値で種の情報。印だけなので ○（印の取り込み：切り花の印）",
+"前の値": null,
+"今のマスター": null
+},
+"9003": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"9004": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "MBG の Leaf arrangement は写真の説明文で、切り花の記述ではない",
+"前の値": null,
+"今のマスター": null
+},
+"318": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"9005": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"1638": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"516": {
+"切り花": "○",
+"段階": "種",
+"決め手": "[RHS・品種] Suggested planting locations and garden types: Cut flowers ／ [NC State・種] Good Cut; Good Dried; Long-lasting ／ [Walters・品種] Cut Flower の印 ／ [おぎはら・品種] 切り花にも向く",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "品種名なし。印・値とドライ利用の文（MBG: Seed pods are valued in dried flower arrangements、Walters: used in dried arrangements）で、生の切り花をよいと書く文がない。NC State の Long-lasting は花の値で切り花のもちとは書かないので ○。valued を強く読めば ◎ もありうる",
+"前の値": null,
+"今のマスター": null
+},
+"9006": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"1472": {
+"切り花": "○",
+"段階": "種",
+"決め手": "[MBG・種] Good Cut／Excellent for dried flower arrangements. ／ [Gaißmayer・種] Schnittgeeignet: ja ／ [stauden.de・種] für Schnittzwecke, Floristik（cultivar）",
+"食い違い": null,
+"確かさ": "低",
+"メモ": "品種のページに記述なし。種のページの記述で ○（2026-11-26 の決定「種も使う（○まで）」）。MBG の種のページは Excellent と書くが、種なので ○ まで",
+"前の値": null,
+"今のマスター": null
+},
+"1140": {
+"切り花": "◎",
+"段階": "品種",
+"決め手": "[Gaißmayer・品種] Floristen geraten ins Schwärmen ob der hervorragenden Schnittqualität ／ [MBG・品種] Excellent for dried flower arrangements.",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "Gaißmayer の品種のページが「すぐれた切り花の質」と書く。stauden.de・品種も Schnittzwecke",
+"前の値": null,
+"今のマスター": null
+},
+"972": {
+"切り花": "◎",
+"段階": "品種",
+"決め手": "[Walters・品種] Masterwort is an exceptionally good cut flower ／ [MBG・品種] Good Cut／Excellent for dried flower arrangements.",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "Walters・MBG の品種のページがそろう。Gaißmayer は種のページ、stauden.de の Schnitt は（species）で不使用",
+"前の値": null,
+"今のマスター": null
+},
+"9007": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "中",
+"メモ": "切り花の書き出しに値・文なし。Jelitto（品種）に「Cut the fragrant flowers for indoor use／suitable for cutting」があるが、Jelitto は切り花の文献の順に入っておらず、切り花の書き出しにもないので使っていない",
+"前の値": null,
+"今のマスター": null
+},
+"373": {
+"切り花": "○",
+"段階": "種",
+"決め手": "[MBG・種] Flower: Showy, Fragrant, Good Cut ／ [Gaißmayer・種] Schnittgeeignet: ja",
+"食い違い": null,
+"確かさ": "低",
+"メモ": "品種のページに記述なし。種のページの記述で ○（2026-11-26 の決定「種も使う（○まで）」）。NC State の Good Cut・cutting garden は属のページで不使用。MBG の GardenUses は写真の説明文",
+"前の値": null,
+"今のマスター": null
+},
+"1594": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "MBG の GardenUses は写真の説明文。切り花の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"26": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"9008": {
+"切り花": "○",
+"段階": "品種",
+"決め手": "[MBG・品種] Good Cut／The flowers are suitable for fresh cut arrangements. ／ [NC State・品種] Good Cut; Long-lasting ／ [Walters・品種] Cut Flower の印 ／ [Gaißmayer・品種] Schnittgeeignet: ja",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "品種のページ4つがそろうが、どれも印か suitable（使える）で、よいと書く文がない。NC State の Long-lasting は花の値で切り花のもちとは書かないので ○",
+"前の値": null,
+"今のマスター": null
+},
+"40": {
+"切り花": "○",
+"段階": "種",
+"決め手": "[RHS・品種] Suggested planting locations and garden types: Cut flowers ／ [NC State・種] Good Cut; Good Dried ／ [MBG・種] Good Cut",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "品種名なし。印・値とタグ（dried arrangements、flower arrangements）のみで ◎ の文なし",
+"前の値": null,
+"今のマスター": null
+},
+"449": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "中",
+"メモ": "切り花の書き出しに値・文なし。Jelitto（種）に「Cut flower candidate／suitable for cutting」があるが、Jelitto は切り花の文献の順に入っておらず使っていない",
+"前の値": null,
+"今のマスター": null
+},
+"820": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"9009": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "中",
+"メモ": "切り花の書き出しに値・文なし。Jelitto（品種）に「suitable for cutting」の印があるが、Jelitto は切り花の文献の順に入っておらず使っていない",
+"前の値": null,
+"今のマスター": null
+},
+"541": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"818": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"1893": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"9010": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"68": {
+"切り花": "○",
+"段階": "種",
+"決め手": "[NC State・種] The racemes of the bell-shaped flowers are showy and make good cut flowers. ／ [Gaißmayer・種] Schnittgeeignet: ja ／ [stauden.de・種] für Schnittzwecke, Floristik（cultivar）",
+"食い違い": null,
+"確かさ": "低",
+"メモ": "品種のページに記述なし。種のページの記述で ○（2026-11-26 の決定「種も使う（○まで）」）。NC State の種のページは good cut flowers と書くが、種なので ○ まで。八重咲きの品種（名前に Double）",
+"前の値": null,
+"今のマスター": null
+},
+"69": {
+"切り花": "○",
+"段階": "種",
+"決め手": "[NC State・種] The racemes of the bell-shaped flowers are showy and make good cut flowers. ／ [Gaißmayer・種] Schnittgeeignet: ja ／ [stauden.de・種] für Schnittzwecke, Floristik（cultivar）",
+"食い違い": null,
+"確かさ": "低",
+"メモ": "品種のページに記述なし。種のページの記述で ○（2026-11-26 の決定「種も使う（○まで）」）。NC State の種のページは good cut flowers と書くが、種なので ○ まで。八重咲きの品種（名前に Double）",
+"前の値": null,
+"今のマスター": null
+},
+"9011": {
+"切り花": "○",
+"段階": "種",
+"決め手": "[Gaißmayer・種] Schnittgeeignet: ja ／ [stauden.de・種] für Schnittzwecke, Floristik（cultivar）",
+"食い違い": null,
+"確かさ": "低",
+"メモ": "品種のページに記述なし。種のページの記述で ○（2026-11-26 の決定「種も使う（○まで）」）。NC State・MBG の種のページには切り花の値なし",
+"前の値": null,
+"今のマスター": null
+},
+"1364": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"9012": {
+"切り花": "○",
+"段階": "種",
+"決め手": "[NC State・種] Fragrant; Good Cut; Long-lasting; Showy／Cutting Garden ／ [stauden.de・種] für Schnittzwecke, Floristik（cultivar）",
+"食い違い": null,
+"確かさ": "低",
+"メモ": "品種のページに記述なし。種のページの記述で ○（2026-11-26 の決定「種も使う（○まで）」）。RHS のページ（'Flore Pleno'）に切り花の印なし",
+"前の値": null,
+"今のマスター": null
+},
+"9013": {
+"切り花": "○",
+"段階": "種",
+"決め手": "[NC State・種] Fragrant; Good Cut; Long-lasting; Showy／Cutting Garden ／ [stauden.de・種] für Schnittzwecke, Floristik（cultivar）",
+"食い違い": null,
+"確かさ": "低",
+"メモ": "品種のページに記述なし。種のページの記述で ○（2026-11-26 の決定「種も使う（○まで）」）。RHS のページ（'Flore Pleno'）に切り花の印なし",
+"前の値": null,
+"今のマスター": null
+},
+"1839": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "NC State の Cutting Garden は属のページで使わない",
+"前の値": null,
+"今のマスター": null
+},
+"538": {
+"切り花": "○",
+"段階": "品種",
+"決め手": "[RHS・品種] Suggested planting locations and garden types: Cut flowers",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "RHS の品種のページに Cut flowers の印。NC State（Good Cut; Long-lasting）・MBG（Good Cut、cutting gardens）は種のページ。印だけなので ○（印の取り込み：切り花の印）",
+"前の値": null,
+"今のマスター": null
+},
+"134": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"9014": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "中",
+"メモ": "切り花の書き出しに値・文なし（RHS・stauden.de とも空）。Jelitto（品種）に「Optimal cut flower with long shelf life／suitable for cutting」があるが、Jelitto は切り花の文献の順に入っておらず、切り花の書き出しにもないので使っていない。使うなら ◎ にあたる文",
+"前の値": null,
+"今のマスター": null
+},
+"9015": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"9016": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"9017": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"1894": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献の値・文なし（stauden.de は Dachbegrünung だけ）",
+"前の値": null,
+"今のマスター": null
+},
+"1251": {
+"切り花": "○",
+"段階": "種",
+"決め手": "[Walters・品種] Cut Flower の印／rather showy in effect, and worthwhile for cutting.",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "品種名なし。worthwhile for cutting は「切る値打ちがある」で、よい・すぐれるとまでは書かないので ○（◎ の読みもありうる）。Walters の文は white flowers（白花）のページで、この商品は var. purpureus",
+"前の値": null,
+"今のマスター": null
+},
+"9018": {
+"切り花": "○",
+"段階": "品種",
+"決め手": "[Walters・品種] Cut Flower の印 ／ [Gaißmayer・品種] Schnittgeeignet: ja",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "印のみで ◎ にあたる文なし",
+"前の値": null,
+"今のマスター": null
+},
+"9019": {
+"切り花": "○",
+"段階": "品種",
+"決め手": "[Walters・品種] Cut Flower の印",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "印のみで ◎ にあたる文なし。NC State の Good Cut は種のページ",
+"前の値": null,
+"今のマスター": null
+},
+"9020": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "中",
+"メモ": "NC State・MBG の種のページに切り花の値なし（MBG の Stem, flowers は写真の説明文）。Jelitto（品種）に「suitable for cutting」の印があるが、Jelitto は切り花の文献の順に入っておらず使っていない",
+"前の値": null,
+"今のマスター": null
+},
+"1407": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献の値・文なし（NC State・MBG は属のページ）",
+"前の値": null,
+"今のマスター": null
+},
+"1742": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献の値・文なし（NC State・MBG は属のページ）",
+"前の値": null,
+"今のマスター": null
+},
+"1744": {
+"切り花": "○",
+"段階": "品種",
+"決め手": "[Walters・品種] Cut Flower の印",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "印のみで ◎ にあたる文なし",
+"前の値": null,
+"今のマスター": null
+},
+"1738": {
+"切り花": "○",
+"段階": "品種",
+"決め手": "[Walters・品種] Cut Flower の印",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "印のみで ◎ にあたる文なし",
+"前の値": null,
+"今のマスター": null
+},
+"782": {
+"切り花": "◎",
+"段階": "品種",
+"決め手": "[Gaißmayer・品種] eignen sich die Blüten hervorragend zum Schnitt",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "Gaißmayer の品種のページ（'Plena' の名）が「切り花にすぐれる」と書く。stauden.de の Schnitt は（species）の値",
+"前の値": null,
+"今のマスター": null
+},
+"208": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"9021": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"1320": {
+"切り花": "◎",
+"段階": "種",
+"決め手": "[MBG・種] Good Cut ＋ Good fresh cut flower. ／ [Walters・品種] Flowers and foliage are both excellent for cutting.",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "品種名なし。MBG の印と文がそろい、Walters も excellent（葉も）。Gaißmayer も Schnittgeeignet: ja",
+"前の値": null,
+"今のマスター": null
+},
+"9022": {
+"切り花": "○",
+"段階": "品種",
+"決め手": "[RHS・品種] Suggested planting locations and garden types: Cut flowers ／ [おぎはら・品種] 切り花にも人気で放任でも育つ丈夫な宿根草",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "RHS の品種のページの印と、おぎはらの品種の文。「人気」はよい・すぐれるとまでは書かないので ○。NC State の cutting gardens は属のページで不使用",
+"前の値": null,
+"今のマスター": null
+},
+"9023": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "RHS の drying winds は乾いた風、NC State の Good Cut は属のページで、切り花の根拠でない",
+"前の値": null,
+"今のマスター": null
+},
+"9024": {
+"切り花": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"9025": {
+"切り花": "◎",
+"段階": "品種",
+"決め手": "[Walters・品種] The branching stems of poppy-like flowers are superb for cutting. ／ [Gaißmayer・品種] Die Blüten sind sehr haltbar, deshalb ist diese Sorte für den Schnitt besonders empfehlenswert.",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "Walters が superb、Gaißmayer の品種のページも「花もちがよく切り花に特にすすめる」。stauden.de・品種も Schnittzwecke",
+"前の値": null,
+"今のマスター": null
 }
 }

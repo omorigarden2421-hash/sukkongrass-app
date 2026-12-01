@@ -7435,5 +7435,445 @@
 "メモ": "RHS に Gold・Yellow も並ぶ（先頭は Gold）が品種の文・stauden なし",
 "今のマスター": "② ゴールド／ライム系",
 "読み直し2": "2026-11-25"
+},
+"9001": {
+"葉色": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "低",
+"メモ": "品種の値・文なし。stauden.de grün は種の記録（品種ページなし。書き出しでは cultivar と付く）、ほかは種の文のみ。学名が仮",
+"今のマスター": null
+},
+"9002": {
+"葉色": "グリーン系",
+"決め手": "[RHS・品種] Green",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "stauden.de（cultivar）tief-grün",
+"今のマスター": null
+},
+"9003": {
+"葉色": "グリーン系",
+"決め手": "[RHS・品種] Green, Red",
+"食い違い": null,
+"確かさ": "低",
+"メモ": "RHS に Red も並ぶ。種の文では冬に bronze（紅葉）",
+"今のマスター": null
+},
+"9004": {
+"葉色": "グリーン系",
+"決め手": "[MBG・品種] evergreen dark green leaves",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "MBG の品種ページの文で決めた。紅葉：Leaves turn bronze in winter",
+"今のマスター": null
+},
+"318": {
+"葉色": "シルバー系",
+"決め手": "[Walters・品種] Grey Green, Light Green, Variegated ／ [Walters・品種] silvery-grey fronds, with highlights of mint green",
+"食い違い": "Walters の値に Variegated、MBG 品種文に variegated fronds の語",
+"確かさ": "中",
+"メモ": "MBG 品種文 soft grayish-green with an overlay of silvery hues・dark maroon midribs。Variegated は銀の重なりと中肋の模様（縁取り斑ではない）と読みシルバー系（ほかのニシキシダと同じ読み）。暑くなると緑寄り",
+"今のマスター": null
+},
+"9005": {
+"葉色": "斑入り",
+"決め手": "[Walters・品種] Light Green, Variegated, White",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "Walters の文 mint green shade with creamy-white edging。RHS Green, Cream, Variegated。stauden.de grün は種の記録",
+"今のマスター": null
+},
+"1638": {
+"葉色": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "低",
+"メモ": "品種の値・文なし。stauden.de grün は種の記録（品種ページなし）、MBG・NC State も種の文のみ",
+"今のマスター": null
+},
+"516": {
+"葉色": "グリーン系",
+"決め手": "[Walters・品種] Light Green",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "種そのもの。RHS Green・stauden.de grün も一致",
+"今のマスター": null
+},
+"9006": {
+"葉色": "グリーン系",
+"決め手": "[NC State・種] Alternate with a smooth margin green above gray below",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "種そのもの。値の欄はなく種の文で決めた（裏は gray）",
+"今のマスター": null
+},
+"1472": {
+"葉色": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "低",
+"メモ": "品種の値・文なし。stauden.de grün は種の記録（品種ページなし）、MBG も種の文のみ。学名が仮",
+"今のマスター": null
+},
+"1140": {
+"葉色": "グリーン系",
+"決め手": "[RHS・品種] Green",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "stauden.de（cultivar）grün、MBG 品種文 Medium green leaves",
+"今のマスター": null
+},
+"972": {
+"葉色": "グリーン系",
+"決め手": "[Walters・品種] Deep Green",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "stauden.de（cultivar）dunkel-grün、MBG 品種文 Medium green leaves",
+"今のマスター": null
+},
+"9007": {
+"葉色": "グリーン系",
+"決め手": "[stauden.de・cultivar] Blattfarbe tief-grün",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "種そのもの。MBG・種の文 medium green",
+"今のマスター": null
+},
+"373": {
+"葉色": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "低",
+"メモ": "品種の値・文なし。stauden.de tief-grün は種の記録（品種ページなし）、MBG も種の文のみ",
+"今のマスター": null
+},
+"1594": {
+"葉色": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "低",
+"メモ": "品種の値・文なし。stauden.de tief-grün は種の記録（品種ページなし）、MBG・NC State も種の文のみ。学名が仮",
+"今のマスター": null
+},
+"26": {
+"葉色": "斑入り",
+"決め手": "[RHS・品種] Green, Variegated, Yellow, Pink",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "MBG 品種文 dark green leaves which are edged with gold。紅葉：Leaves turn pinkish-red in fall and winter",
+"今のマスター": null
+},
+"9008": {
+"葉色": "グリーン系",
+"決め手": "[Walters・品種] Deep Green",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "RHS Green、MBG 品種文 glossy deep green leaves",
+"今のマスター": null
+},
+"40": {
+"葉色": "グリーン系",
+"決め手": "[RHS・品種] Green",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "種そのもの。stauden.de dunkel-grün",
+"今のマスター": null
+},
+"449": {
+"葉色": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "低",
+"メモ": "品種の値・文なし。種の文のみ。RHS で当てた名前 'Frühlingsgold' には (v) が付く（名前だけの登録。RHS に 'Spring Gold' の名前はない）ので、(v) の扱いは要確認",
+"今のマスター": null
+},
+"820": {
+"葉色": "グリーン系",
+"決め手": "[RHS・品種] Green",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "stauden.de grün は種の記録",
+"今のマスター": null
+},
+"9009": {
+"葉色": "グリーン系",
+"決め手": "[stauden.de・cultivar] Blattfarbe dunkel-grün",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "NC State・種の文は Green-grey",
+"今のマスター": null
+},
+"541": {
+"葉色": "グリーン系",
+"決め手": "[RHS・品種] Green, Red",
+"食い違い": null,
+"確かさ": "低",
+"メモ": "RHS に Red も並ぶ。種の文では秋冬に bronze to purple（紅葉）",
+"今のマスター": null
+},
+"818": {
+"葉色": "グリーン系",
+"決め手": "[RHS・品種] Green",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "種の文では秋冬に bronze to purple（紅葉）",
+"今のマスター": null
+},
+"1893": {
+"葉色": "ブロンズ・レッド系",
+"決め手": "[Walters・品種] Bronze",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "Walters の文 bronzy-brown shade。RHS Brown, Red・stauden.de braun。学名が仮（RHS は bronze-leaved のページ）",
+"今のマスター": null
+},
+"9010": {
+"葉色": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "低",
+"メモ": "文献の値・文なし（属の文のみ）",
+"今のマスター": null
+},
+"68": {
+"葉色": "グリーン系",
+"決め手": "[RHS・品種] Green",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "学名が仮（RHS で未確定の名前）。stauden.de grün は種の記録",
+"今のマスター": null
+},
+"69": {
+"葉色": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "低",
+"メモ": "品種の値・文なし。stauden.de grün は種の記録（品種ページなし）、MBG・NC State も種の文のみ。学名が仮",
+"今のマスター": null
+},
+"9011": {
+"葉色": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "低",
+"メモ": "品種の値・文なし。stauden.de tief-grün は種の記録（品種ページなし）、MBG・NC State も種の文のみ",
+"今のマスター": null
+},
+"1364": {
+"葉色": "グリーン系",
+"決め手": "[stauden.de・cultivar] Blattfarbe tief-grün",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "ほかの文献に値・文なし",
+"今のマスター": null
+},
+"9012": {
+"葉色": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "低",
+"メモ": "品種の値・文なし。stauden.de grün は種の記録（品種ページなし）、NC State も種の文のみ。学名が仮",
+"今のマスター": null
+},
+"9013": {
+"葉色": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "低",
+"メモ": "品種の値・文なし。stauden.de grün は種の記録（品種ページなし）、NC State も種の文のみ。学名が仮",
+"今のマスター": null
+},
+"1839": {
+"葉色": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "低",
+"メモ": "品種の値・文なし（属の文のみ）",
+"今のマスター": null
+},
+"538": {
+"葉色": "グリーン系",
+"決め手": "[RHS・品種] Green",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "種の文は gray-green（MBG・NC State）、stauden.de（species）tief-grün",
+"今のマスター": null
+},
+"134": {
+"葉色": "グリーン系",
+"決め手": "[RHS・品種] Green",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "stauden.de（species）grün。MBG・種の文に blotched with maroon at the base（種の文）",
+"今のマスター": null
+},
+"9014": {
+"葉色": "グリーン系",
+"決め手": "[stauden.de・cultivar] Blattfarbe grün",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "種そのもの（var.）。ほかの文献に値・文なし",
+"今のマスター": null
+},
+"9015": {
+"葉色": "グリーン系",
+"決め手": "[RHS・品種] Green, Grey, Silver",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "種そのもの。RHS に Grey, Silver も並ぶ。stauden.de は grün だけなのでグリーン系",
+"今のマスター": null
+},
+"9016": {
+"葉色": "グリーン系",
+"決め手": "[Walters・品種] Deep Green",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "RHS Green も一致。Walters の文 deep green leaves",
+"今のマスター": null
+},
+"9017": {
+"葉色": "ゴールド・ライム系",
+"決め手": "[RHS・品種] Yellow, Red",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "RHS に Green がなく Yellow と Red。Red は新芽か紅葉の色とみた（書き出しの品種の文では確かめられない）",
+"今のマスター": null
+},
+"1894": {
+"葉色": "シルバー系",
+"決め手": "[RHS・品種] Green, Blue, Grey, Silver",
+"食い違い": "RHS に Blue も並ぶ",
+"確かさ": "中",
+"メモ": "種そのもの。stauden.de Blattfarbe graugrün（Farbgruppe grau・grün）で灰緑とわかるのでシルバー系",
+"今のマスター": null
+},
+"1251": {
+"葉色": "グリーン系",
+"決め手": "[Walters・品種] Deep Green",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "種そのもの（var.）。RHS Green・stauden.de dunkel-grün も一致",
+"今のマスター": null
+},
+"9018": {
+"葉色": "斑入り",
+"決め手": "[Walters・品種] Deep Green, Variegated, White",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "stauden.de（cultivar）grün・weiß、Blattschmuck mehrfarbig。RHS Green, Cream, White, Red, Brown（Red・Brown は紅葉とみる）",
+"今のマスター": null
+},
+"9019": {
+"葉色": "パープル・ブラック系",
+"決め手": "[Walters・品種] Bronze, Purple Black",
+"食い違い": "Walters に Bronze も並ぶ",
+"確かさ": "中",
+"メモ": "MBG 品種文 mature to a dark maroon red by summer、RHS Purple, Red からパープル・ブラック系。新芽は bright crimson（MBG）。stauden.de grün は種の記録",
+"今のマスター": null
+},
+"9020": {
+"葉色": "グリーン系",
+"決め手": "[RHS・品種] Green",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "stauden.de grün は種の記録",
+"今のマスター": null
+},
+"1407": {
+"葉色": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "低",
+"メモ": "品種の値・文なし（属の文のみ）",
+"今のマスター": null
+},
+"1742": {
+"葉色": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "低",
+"メモ": "品種の値・文なし（属の文のみ）。学名が仮",
+"今のマスター": null
+},
+"1744": {
+"葉色": "ブロンズ・レッド系",
+"決め手": "[Walters・品種] Bronze, Deep Green",
+"食い違い": "Walters に Deep Green も並ぶ",
+"確かさ": "中",
+"メモ": "Walters の文 ruffled brownish-green leaves、MBG 品種文 warm brownish leaves からブロンズ・レッド系",
+"今のマスター": null
+},
+"1738": {
+"葉色": "パープル・ブラック系",
+"決め手": "[Walters・品種] Purple Black, Red",
+"食い違い": "stauden.de（cultivar）braunrot（Farbgruppe braun・rot）",
+"確かさ": "中",
+"メモ": "Walters の文 rich purple-red leaves、MBG 品種文 deep purple leaves with a light silver overlay（銀の重なりは模様で、地の色は紫）",
+"今のマスター": null
+},
+"782": {
+"葉色": "グリーン系",
+"決め手": "[RHS・品種] Green",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "MBG 品種文 dark green leaves、stauden.de（cultivar）grün",
+"今のマスター": null
+},
+"208": {
+"葉色": "ゴールド・ライム系",
+"決め手": "[RHS・品種] Yellow, Green",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "stauden.de（cultivar）gelb、MBG 品種文 bright chartreuse leaves で生育期の色とわかる",
+"今のマスター": null
+},
+"9021": {
+"葉色": "グリーン系",
+"決め手": "[Walters・品種] Deep Green",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "種そのもの。RHS Green・stauden.de grün も一致",
+"今のマスター": null
+},
+"1320": {
+"葉色": "グリーン系",
+"決め手": "[Walters・品種] Deep Green",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "種そのもの。RHS Green・stauden.de tief-grün も一致",
+"今のマスター": null
+},
+"9022": {
+"葉色": "グリーン系",
+"決め手": "[RHS・品種] Green",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "stauden.de（cultivar）tief-grün",
+"今のマスター": null
+},
+"9023": {
+"葉色": "斑入り",
+"決め手": "[Walters・品種] Grey Green, Variegated, White, Yellow",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "RHS Green, Cream, Yellow。RHS の品種名に (v)",
+"今のマスター": null
+},
+"9024": {
+"葉色": "グリーン系",
+"決め手": "[RHS・品種] Green",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "stauden.de（cultivar）grün",
+"今のマスター": null
+},
+"9025": {
+"葉色": "グリーン系",
+"決め手": "[Walters・品種] Deep Green",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "学名が仮（白の八重＝'Whirlwind' は仮）。RHS Green・stauden.de tief-grün も一致",
+"今のマスター": null
 }
 }

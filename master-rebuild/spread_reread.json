@@ -9158,5 +9158,555 @@
   "混植の決め手": null,
   "確かさ": "高",
   "メモ": "低木。NC State の spread は株の幅の話"
+ },
+ "9001": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": "普通（混植可）",
+  "混植の決め手": "[stauden.de・cultivar] horstig, lockerhorstig, horstbildend／[NC State・種] Divide clumps as needed to propagate",
+  "確かさ": "中",
+  "メモ": "NC State・種 は rhizomatous と It is not considered invasive だけで、広がる記述がないので地下茎は null"
+ },
+ "9002": {
+  "こぼれ種": 1,
+  "こぼれ種の決め手": "[RHS・品種] To encourage more flowers (and prevent self-seeding) deadhead regularly",
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": "普通（混植可）",
+  "混植の決め手": "[RHS・品種] Habit: Clump forming",
+  "確かさ": "低",
+  "メモ": "MBG・種 は will self seed in the garden and will naturalize in the garden over time（量の形容なし）。stauden.de は mäßig versamend（cultivar、1）と oft Selbstaussaat（species、2）。同じ種の既存の品種は 1 と 2 に割れている。MBG・種 に北米で野生化の記述（地域の話）。NC State は属の記述で使わない"
+ },
+ "9003": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": 1,
+  "地下茎の決め手": "[NC State・種] The plant forms a low, creeping, mat-like cover to the soil and grows slowly",
+  "混植": "普通（混植可）",
+  "混植の決め手": "地下茎1（[MBG・種] creeping, slow-growing, prostrate ... spreads over time by flexible branching (roots at the nodes)）",
+  "確かさ": "中",
+  "メモ": "低木。地下茎ではなく、枝が節から根を下ろしてゆっくり広がる。這ってゆっくり広がる記述で 1"
+ },
+ "9004": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": 1,
+  "地下茎の決め手": "[NC State・種] The plant forms a low, creeping, mat-like cover to the soil and grows slowly",
+  "混植": "普通（混植可）",
+  "混植の決め手": "地下茎1（[MBG・品種] creeping, slow-growing, prostrate ... spreads over time by flexible branching (roots at the nodes)）",
+  "確かさ": "中",
+  "メモ": "低木。地下茎ではなく、枝が節から根を下ろしてゆっくり広がる。這ってゆっくり広がる記述で 1"
+ },
+ "318": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": 2,
+  "地下茎の決め手": "[MBG・品種] Naturalizes well by short, branching rhizomes and can form dense colonies in optimum growing conditions",
+  "混植": "強い（周囲を圧迫、配置注意）",
+  "混植の決め手": "地下茎2（[MBG・品種] can form dense colonies in optimum growing conditions）",
+  "確かさ": "低",
+  "メモ": "同じ MBG・品種 に slowly spreading clump／short ... rhizomes（1相当）もある。同じ文献の中の大きい方の決まりで 2 にしたが、1 の読みもあり得る。NC State は属の記述で使わない"
+ },
+ "9005": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": 3,
+  "地下茎の決め手": "[NC State・種] its spreading nature could pose removal problems／[NC State・種] its quick growth and aggressive spread",
+  "混植": "侵略的（隔離推奨）",
+  "混植の決め手": "[NC State・種] avoid planting near perennial beds or lawns where its spreading nature could pose removal problems",
+  "確かさ": "中",
+  "メモ": "NC State・種 の listed as invasive in other parts of the country は指定の話でメモのみ。MBG・種 rapidly spreading／spread in the garden by stolons、Walters・品種 Vigorous habit／make runners that root into the ground、stauden.de ausläufertreibend・Wuchsstärke stark とも合う。同じ種の既存の品種と同じ読み"
+ },
+ "1638": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": 3,
+  "地下茎の決め手": "[NC State・種] its spreading nature could pose removal problems／[NC State・種] its quick growth and aggressive spread",
+  "混植": "侵略的（隔離推奨）",
+  "混植の決め手": "[NC State・種] avoid planting near perennial beds or lawns where its spreading nature could pose removal problems",
+  "確かさ": "中",
+  "メモ": "NC State・種 の listed as invasive in other parts of the country は指定の話でメモのみ。MBG・種 rapidly spreading／spread in the garden by stolons、stauden.de ausläufertreibend・Wuchsstärke stark とも合う。同じ種の既存の品種と同じ読み"
+ },
+ "516": {
+  "こぼれ種": 2,
+  "こぼれ種の決め手": "[NC State・種] Mature plants may freely self-seed in the landscape if seed pods (follicles) are not removed before they split open",
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": "普通（混植可）",
+  "混植の決め手": "[stauden.de・cultivar] horstig, lockerhorstig, horstbildend／[NC State・種] typically growing in clumps",
+  "確かさ": "中",
+  "メモ": "MBG・種 も may freely self-seed。stauden.de は versamend（無印）。雑草化・群落の記述がないので混植は普通"
+ },
+ "9006": {
+  "こぼれ種": 3,
+  "こぼれ種の決め手": "[MBG・種] Plants can spread aggressively by self-seeding",
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": "侵略的（隔離推奨）",
+  "混植の決め手": "[MBG・種] Plants can spread aggressively by self-seeding",
+  "確かさ": "高",
+  "メモ": "NC State・種 は It is considered weedy in most of the eastern U.S.（どう広がるかは書いていない）ので、こぼれ種の決め手は MBG・種。MBG・種 に種が風で運ばれる記述"
+ },
+ "1472": {
+  "こぼれ種": 1,
+  "こぼれ種の決め手": "[MBG・種] Deadhead flowerheads after bloom if self-seeding is unwanted",
+  "地下茎": 2,
+  "地下茎の決め手": "[MBG・種] plants will spread by stolons and/or self-seeding in a non-invasive manner to form colonies／[MBG・種] May form colonies over time",
+  "混植": "強い（周囲を圧迫、配置注意）",
+  "混植の決め手": "地下茎2（[MBG・種] will spread by stolons ... to form colonies）",
+  "確かさ": "中",
+  "メモ": "MBG・種 は not considered invasive と明記なので 3 ではない（広がるがはびこらない＝1 の読みもあり得る）。Gaißmayer は versamt sich。stauden.de は horstig。同じ種の既存の品種の多くと同じ読み"
+ },
+ "1140": {
+  "こぼれ種": 1,
+  "こぼれ種の決め手": "[RHS・品種] deadhead before seed is ripe to prevent self-seeding",
+  "地下茎": 2,
+  "地下茎の決め手": "[MBG・品種] plants will spread by stolons and/or self-seeding in a non-invasive manner to form colonies／[MBG・品種] May form colonies over time",
+  "混植": "強い（周囲を圧迫、配置注意）",
+  "混植の決め手": "地下茎2（[MBG・品種] will spread by stolons ... to form colonies）",
+  "確かさ": "中",
+  "メモ": "MBG・品種 は not considered invasive と明記なので 3 ではない（1 の読みもあり得る）。Gaißmayer は 'Claret' ist nicht ganz so starkwüchsig（ほかの品種ほど強くない）。stauden.de は horstig"
+ },
+ "972": {
+  "こぼれ種": 1,
+  "こぼれ種の決め手": "[MBG・品種] plants may spread to form large clumps by both stolons and self-seeding",
+  "地下茎": 2,
+  "地下茎の決め手": "[MBG・品種] In optimum growing conditions, plants may spread to form large clumps by both stolons and self-seeding",
+  "混植": "強い（周囲を圧迫、配置注意）",
+  "混植の決め手": "地下茎2（[MBG・品種] may spread to form large clumps by both stolons and self-seeding）",
+  "確かさ": "低",
+  "メモ": "stolons で広がる記述で 2 にしたが、「大きな株になる」という書き方で群落とは書いていない（1 の読みもあり得る）。Walters・品種 は discourage self seeding all over（2寄り）。MBG を先に採った。stauden.de（species）は horstig"
+ },
+ "9007": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": 1,
+  "地下茎の決め手": "[MBG・種] Spreads very slowly by runners",
+  "混植": "普通（混植可）",
+  "混植の決め手": "[stauden.de・cultivar] horstig, lockerhorstig, horstbildend",
+  "確かさ": "高",
+  "メモ": ""
+ },
+ "373": {
+  "こぼれ種": 3,
+  "こぼれ種の決め手": "[stauden.de・cultivar] stark versamend",
+  "地下茎": 3,
+  "地下茎の決め手": "[MBG・種] Can be very aggressive in loose soils, but spreads less in clay soils／[MBG・種] It is a rhizomatous plant that forms spreading patches",
+  "混植": "侵略的（隔離推奨）",
+  "混植の決め手": "[MBG・種] Can spread aggressively",
+  "確かさ": "中",
+  "メモ": "こぼれ種は NC State・MBG・Walters に記述がなく、stauden.de の MS-Generativer Ausbreitungsdrang: stark versamend（starke Selbstaussaat 相当）を 3 と読んだ。Gaißmayer は Ausläufer treibende Anemone。stauden.de の Wuchsverhalten は horstig で MBG と食い違う"
+ },
+ "1594": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": 2,
+  "地下茎の決め手": "[NC State・種] it will naturalize in the landscape by fibrous suckering roots to form colonies",
+  "混植": "強い（周囲を圧迫、配置注意）",
+  "混植の決め手": "地下茎2（form colonies）",
+  "確かさ": "高",
+  "メモ": "MBG・種 も同じ記述。MBG・種 に日本で野生化の記述（地域の話）。stauden.de は horstig"
+ },
+ "26": {
+  "こぼれ種": 3,
+  "こぼれ種の決め手": "[NC State・種] The berries are eaten by some birds, which is how the plant is spread and often how it becomes more invasive",
+  "地下茎": 3,
+  "地下茎の決め手": "[MBG・品種] Can spread invasively into lawns or adjacent garden areas or can climb adjacent structures",
+  "混植": "侵略的（隔離推奨）",
+  "混植の決め手": "[MBG・品種] Can spread invasively into lawns or adjacent garden areas",
+  "確かさ": "低",
+  "メモ": "こぼれ種は種の記述（鳥が実を運ぶ）で、この品種が実をつけるかは分からない（MBG・品種 は low-growing ... shrubby form、つる状に登ると花と実がつきやすいと書く）。スピレア 'Goldflame' の決定（種の記述だけなら空欄）に当たるかもしれない。NC State・MBG の州の侵略的指定・highly invasive in much of the eastern United States は地域の話でメモのみ"
+ },
+ "9008": {
+  "こぼれ種": 1,
+  "こぼれ種の決め手": "[NC State・品種] deadhead spent flowers to prevent unwanted self-seeding, although this particular allium doesn't reseed too readily",
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": "普通（混植可）",
+  "混植の決め手": "[MBG・品種] this hybrid is a clump-former／[RHS・品種] Habit: Clump forming",
+  "確かさ": "中",
+  "メモ": "Gaißmayer は Diese Sorte sät sich nicht selber aus、stauden.de（species）は nicht versamend（どちらも 0 相当）と食い違う。文献の順で NC State・品種 を採った。MBG・品種 は reduced fertility（小花の 50%-70% に稔る種ができる）／If self-sowing is not wanted, dead-head"
+ },
+ "40": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": "弱い（埋もれやすい）",
+  "混植の決め手": "[MBG・種] it may be crowded out due to its less vigorous growth habit",
+  "確かさ": "中",
+  "メモ": "ほかのエキナセアと植えると負ける、という記述。RHS・品種 は Clump forming、stauden.de は horstig"
+ },
+ "449": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": 2,
+  "地下茎の決め手": "[NC State・種] It can spread quickly in ideal situations but isn't terribly aggressive",
+  "混植": "強い（周囲を圧迫、配置注意）",
+  "混植の決め手": "[NC State・種] It can spread quickly in ideal situations but isn't terribly aggressive",
+  "確かさ": "低",
+  "メモ": "文献の文はこの1文だけ。何で広がるか（地下茎か種か）は書いていない。速く広がる＝2 と読んだが、isn't terribly aggressive とあり 1・普通 の読みもあり得る"
+ },
+ "820": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": null,
+  "混植の決め手": null,
+  "確かさ": "中",
+  "メモ": "低木。NC State・種 forms a dense mat over time と RHS・品種 Habit: Matforming だけで、広がる程度の記述なし（同じ種の既存の品種と同じ読み）"
+ },
+ "9009": {
+  "こぼれ種": 1,
+  "こぼれ種の決め手": "[NC State・種] Self seeding allows this plant to spread as well as by its rhizomes",
+  "地下茎": 2,
+  "地下茎の決め手": "[NC State・種] Self seeding allows this plant to spread as well as by its rhizomes／[NC State・種] Colonizing will occur as this long-lived plant spreads",
+  "混植": "強い（周囲を圧迫、配置注意）",
+  "混植の決め手": "地下茎2（[NC State・種] Colonizing will occur as this long-lived plant spreads）",
+  "確かさ": "中",
+  "メモ": "種で広がる（程度の語なし）を 1 とした。同じ NC State・種 に clump forming、stauden.de は horstig で、地下茎の程度ははっきりしない"
+ },
+ "541": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": null,
+  "混植の決め手": null,
+  "確かさ": "中",
+  "メモ": "低木。thick mats の記述と北米で野生化（naturalized）の記述のみ。RHS・品種 Habit: Spreading branched は枝ぶりの話"
+ },
+ "818": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": null,
+  "混植の決め手": null,
+  "確かさ": "中",
+  "メモ": "低木。thick mats の記述と北米で野生化（naturalized）の記述のみ。RHS・品種 Habit: Spreading branched は枝ぶりの話"
+ },
+ "1893": {
+  "こぼれ種": 2,
+  "こぼれ種の決め手": "[NC State・種] It self-seeds and naturalizes easily",
+  "地下茎": 1,
+  "地下茎の決め手": "[MBG・種] Plants slowly naturalize by rhizomes and self-seeding in optimum growing conditions",
+  "混植": "普通（混植可）",
+  "混植の決め手": "[NC State・種] It grows in a weeping clump／[stauden.de・cultivar] horstig, lockerhorstig, horstbildend",
+  "確かさ": "中",
+  "メモ": "Walters・品種 は plants may also self seed and come true。MBG・種 の common pasture weed はニュージーランドの自生地の話で、雑草化の記述としては採らない（同じ種の既存の品種と同じ読み）"
+ },
+ "9010": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": null,
+  "混植の決め手": null,
+  "確かさ": "高",
+  "メモ": "属の記述のみ"
+ },
+ "68": {
+  "こぼれ種": 1,
+  "こぼれ種の決め手": "[NC State・種] Bellflowers will self-seed in optimal conditions, but are not invasive",
+  "地下茎": 1,
+  "地下茎の決め手": "[MBG・種] In optimum growing conditions, plants will spread both by self-seeding and offsets",
+  "混植": "普通（混植可）",
+  "混植の決め手": "[NC State・種] are not invasive／[RHS・品種] Habit: Clump forming",
+  "確かさ": "低",
+  "メモ": "地下茎は MBG・種 の offsets（子株）を 1 と読んだ。stauden.de は ausläufertreibend（2相当）と horstig の両方。Gaißmayer は sät sich ... aus, ohne lästig zu werden。北米で野生化の記述あり（地域の話）。八重咲きの品種で種ができるかは未確認"
+ },
+ "69": {
+  "こぼれ種": 1,
+  "こぼれ種の決め手": "[NC State・種] Bellflowers will self-seed in optimal conditions, but are not invasive",
+  "地下茎": 1,
+  "地下茎の決め手": "[MBG・種] In optimum growing conditions, plants will spread both by self-seeding and offsets",
+  "混植": "普通（混植可）",
+  "混植の決め手": "[NC State・種] are not invasive",
+  "確かさ": "低",
+  "メモ": "地下茎は MBG・種 の offsets（子株）を 1 と読んだ。stauden.de は ausläufertreibend（2相当）と horstig の両方。Gaißmayer は sät sich ... aus, ohne lästig zu werden。北米で野生化の記述あり（地域の話）。八重咲きの品種で種ができるかは未確認"
+ },
+ "9011": {
+  "こぼれ種": 1,
+  "こぼれ種の決め手": "[NC State・種] The plants spread by self-seeding",
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": "普通（混植可）",
+  "混植の決め手": "[stauden.de・cultivar] horstig, lockerhorstig, horstbildend",
+  "確かさ": "低",
+  "メモ": "種で広がる（程度の語なし）を 1 とした。MBG・種 は Plants will easily remain in a garden and spread by self-seeding、Gaißmayer は sich stark über Selbstaussaat verbreitet／Gegen kräftiges Versamen（3相当）と食い違う。北米で野生化の記述あり（地域の話）。八重咲きの品種で種ができるかは未確認。stauden.de Wuchsstärke stark"
+ },
+ "1364": {
+  "こぼれ種": 1,
+  "こぼれ種の決め手": "[stauden.de・cultivar] Rückschnitt vor der Samenreife um Selbstaussaat zu vermeiden",
+  "地下茎": 2,
+  "地下茎の決め手": "[stauden.de・cultivar] ausläufertreibend",
+  "混植": "強い（周囲を圧迫、配置注意）",
+  "混植の決め手": "地下茎2（stauden.de ausläufertreibend）",
+  "確かさ": "中",
+  "メモ": "文献は stauden.de の値だけ（文なし）"
+ },
+ "9012": {
+  "こぼれ種": 1,
+  "こぼれ種の決め手": "[NC State・種] allow some of the flower seed pods to mature and reseed the flower bed",
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": "普通（混植可）",
+  "混植の決め手": "[stauden.de・cultivar] horstig, lockerhorstig, horstbildend",
+  "確かさ": "中",
+  "メモ": "二年草。種を残せばこぼれ種で続く、という記述を 1 と読んだ。stauden.de も Einige Samenstände ... zum Versamen und zur Arterhaltung stehen lassen。八重咲きの品種で種ができるかは未確認"
+ },
+ "9013": {
+  "こぼれ種": 1,
+  "こぼれ種の決め手": "[NC State・種] allow some of the flower seed pods to mature and reseed the flower bed",
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": "普通（混植可）",
+  "混植の決め手": "[stauden.de・cultivar] horstig, lockerhorstig, horstbildend",
+  "確かさ": "中",
+  "メモ": "二年草。種を残せばこぼれ種で続く、という記述を 1 と読んだ。stauden.de も Einige Samenstände ... zum Versamen und zur Arterhaltung stehen lassen。八重咲きの品種で種ができるかは未確認"
+ },
+ "1839": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": null,
+  "混植の決め手": null,
+  "確かさ": "高",
+  "メモ": "属の記述のみ"
+ },
+ "538": {
+  "こぼれ種": 3,
+  "こぼれ種の決め手": "[NC State・種] Beware that the blanketflower easily re-seeds and can become weedy",
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": "侵略的（隔離推奨）",
+  "混植の決め手": "こぼれ種3（[NC State・種] easily re-seeds and can become weedy）",
+  "確かさ": "中",
+  "メモ": "種の記述。easily re-seeds だけなら 2 だが can become weedy（雑草化）とあるので 3。RHS・品種 は Bushy, Clump forming、stauden.de（species）は horstig"
+ },
+ "134": {
+  "こぼれ種": 1,
+  "こぼれ種の決め手": "[MBG・種] If not deadheaded, some self-seeding may occur in ideal growing conditions",
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": "普通（混植可）",
+  "混植の決め手": "[RHS・品種] Habit: Clump forming, Columnar upright／[MBG・種] rhizomatous, clump-forming",
+  "確かさ": "中",
+  "メモ": "Gaißmayer は Durch reichliche Selbstaussaat ... zur Verwilderung gut geeignet（2相当）と食い違う。MBG を先に採った。rhizomatous／rhizombildend は根茎を持つという意味で広がる記述ではないので地下茎は null。stauden.de（species）Wuchsstärke stark"
+ },
+ "9014": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": "普通（混植可）",
+  "混植の決め手": "[stauden.de・cultivar] horstig, lockerhorstig, horstbildend",
+  "確かさ": "中",
+  "メモ": "文献は stauden.de の値だけ。株立ちの記述のみ"
+ },
+ "9015": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": "普通（混植可）",
+  "混植の決め手": "[stauden.de・cultivar] horstig, lockerhorstig, horstbildend",
+  "確かさ": "中",
+  "メモ": "株立ちの記述のみ"
+ },
+ "9016": {
+  "こぼれ種": 1,
+  "こぼれ種の決め手": "[stauden.de・cultivar] Einige Samenstände, teils kurzlebiger Pflanzen, zum Versamen und zur Arterhaltung stehen lassen",
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": "普通（混植可）",
+  "混植の決め手": "[RHS・品種] Habit: Clump forming, Matforming／[stauden.de・cultivar] horstig, lockerhorstig, horstbildend",
+  "確かさ": "低",
+  "メモ": "種を残せば少しこぼれ種で更新する、と読んで 1（量の記述ではない）"
+ },
+ "9017": {
+  "こぼれ種": 3,
+  "こぼれ種の決め手": "[NC State・種] It is a rapid grower and can be an aggressive self-seeder",
+  "地下茎": 2,
+  "地下茎の決め手": "[NC State・種] It also reproduces by stem cuttings or suckering, creating a dense thicket of thin wiry stems that will displace other plants",
+  "混植": "侵略的（隔離推奨）",
+  "混植の決め手": "こぼれ種3（[NC State・種] can be an aggressive self-seeder）",
+  "確かさ": "中",
+  "メモ": "低木。種の記述だけで、この品種がこぼれ種で増えるかは分からない（スピレア 'Goldflame' の決定では、種の記述だけのこぼれ種 3 は空欄にしている）。州の侵略的指定（NC Invasive Plant Council など）はメモのみ。MBG・種 も aggressive self-seeders／spread in the garden by suckering"
+ },
+ "1894": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": "普通（混植可）",
+  "混植の決め手": "[stauden.de・cultivar] horstig, lockerhorstig, horstbildend",
+  "確かさ": "中",
+  "メモ": "株立ちの記述のみ"
+ },
+ "1251": {
+  "こぼれ種": 1,
+  "こぼれ種の決め手": "[stauden.de・cultivar] versamend",
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": "普通（混植可）",
+  "混植の決め手": "[MBG・種] an upright, clump-forming, woody-based, herbaceous perennial／[NC State・種] an upright, clumping form",
+  "確かさ": "低",
+  "メモ": "stauden.de の無印 versamend を 1 と読んだ（mäßig より上の段とみれば 2）。NC State・MBG にこぼれ種の記述なし"
+ },
+ "9018": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": 1,
+  "地下茎の決め手": "[NC State・種] spreads by rhizomes and stolons but it is not considered to be invasive",
+  "混植": "普通（混植可）",
+  "混植の決め手": "[Walters・品種] Not invasive, but in the right conditions can grow into its neighbours／[RHS・品種] Habit: Clump forming",
+  "確かさ": "中",
+  "メモ": "「地下茎で広がるが侵略的ではない」を「広がるがはびこらない」の 1 と読んだ（同じ種の既存の品種と同じ）。stauden.de は ausläufertreibend・Ausbreitung ... eingrenzen（2相当）で食い違う。Walters・品種 は Clumps are slow to grow"
+ },
+ "9019": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": "普通（混植可）",
+  "混植の決め手": "[RHS・品種] Habit: Clump forming／[stauden.de・cultivar] horstig, lockerhorstig, horstbildend",
+  "確かさ": "中",
+  "メモ": "株立ちの記述のみ。MBG・品種 の文は交配種全体の説明"
+ },
+ "9020": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": "普通（混植可）",
+  "混植の決め手": "[MBG・種] an herbaceous, clump-forming perennial／[RHS・品種] Habit: Clump forming",
+  "確かさ": "高",
+  "メモ": ""
+ },
+ "1407": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": null,
+  "混植の決め手": null,
+  "確かさ": "高",
+  "メモ": "属の記述のみ"
+ },
+ "1742": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": null,
+  "混植の決め手": null,
+  "確かさ": "高",
+  "メモ": "属の記述のみ"
+ },
+ "1744": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": "普通（混植可）",
+  "混植の決め手": "[MBG・品種] It is a clump-forming perennial",
+  "確かさ": "中",
+  "メモ": "NC State は属の記述で使わない"
+ },
+ "1738": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": "普通（混植可）",
+  "混植の決め手": "[MBG・品種] ‘Vesuvius’ is a clump-forming coral bells hybrid cultivar",
+  "確かさ": "中",
+  "メモ": "NC State は属の記述で使わない"
+ },
+ "782": {
+  "こぼれ種": 2,
+  "こぼれ種の決め手": "[MBG・品種] Plants will freely self-seed",
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": "普通（混植可）",
+  "混植の決め手": "[RHS・品種] Habit: Clump forming／[MBG・品種] an upright, clump-forming perennial",
+  "確かさ": "低",
+  "メモ": "MBG・品種 のページの文だが、種（Filipendula vulgaris）の一般の説明とみられ、八重咲きのこの品種で種ができるかは未確認。stauden.de（species）は Aufkeimende Selbstaussaat beachten und kontrollieren（1相当）。MBG・品種 の tuberous spreading rootstocks は広がる程度の記述ではないので地下茎は null。雑草化の記述がないので混植は普通"
+ },
+ "208": {
+  "こぼれ種": 1,
+  "こぼれ種の決め手": "[stauden.de・cultivar] Rückschnitt vor der Samenreife um Selbstaussaat zu vermeiden",
+  "地下茎": 0,
+  "地下茎の決め手": "[MBG・品種] clumps do not spread outward very much",
+  "混植": "普通（混植可）",
+  "混植の決め手": "[NC State・種] Blue fescue is a semi-evergreen, clumping, low-growing, short-lived, cool-season, perennial, ornamental grass",
+  "確かさ": "中",
+  "メモ": "同じ種の既存の品種と同じ読み"
+ },
+ "9021": {
+  "こぼれ種": 1,
+  "こぼれ種の決め手": "[MBG・種] Will reseed in the garden",
+  "地下茎": 1,
+  "地下茎の決め手": "[MBG・種] rapid-growing, mat-forming, herbaceous perennial that typically rises to only 6-8” tall but spreads to 12-24” wide",
+  "混植": "普通（混植可）",
+  "混植の決め手": "[MBG・種] mat-forming ... spreads to 12-24” wide",
+  "確かさ": "低",
+  "メモ": "地下茎ではなく、這う茎が節から根づいてマットになる広がり（Gaißmayer: Triebe, die hier und da an den Blattknoten wurzeln）。範囲が限られるので 1 と読んだが、MBG rapid-growing・Gaißmayer stark wachsende・Walters・品種 It spreads to form a dense mat から 2 の読みもあり得る。stauden.de は mäßig versamend（1）で合う"
+ },
+ "1320": {
+  "こぼれ種": 1,
+  "こぼれ種の決め手": "[NC State・種] The plant will spread by creeping rhizomes and seeds",
+  "地下茎": 2,
+  "地下茎の決め手": "[NC State・種] The plant will spread by creeping rhizomes and seeds／[MBG・種] Spreads over time by creeping rhizomes to form dense colonies",
+  "混植": "強い（周囲を圧迫、配置注意）",
+  "混植の決め手": "地下茎2（[MBG・種] Spreads over time by creeping rhizomes to form dense colonies）",
+  "確かさ": "中",
+  "メモ": "種で広がる（程度の語なし）を 1 とした。MBG・種 Divide every 3-4 years to control spread。stauden.de は horstig・Wuchsstärke stark"
+ },
+ "9022": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": "普通（混植可）",
+  "混植の決め手": "[RHS・品種] Habit: Clump forming／[stauden.de・cultivar] horstig, lockerhorstig, horstbildend",
+  "確かさ": "中",
+  "メモ": "NC State は属の記述で使わない。株立ちの記述のみ"
+ },
+ "9023": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": "普通（混植可）",
+  "混植の決め手": "[RHS・品種] Habit: Clump forming",
+  "確かさ": "低",
+  "メモ": "NC State は属の記述のみ。RHS Habit の株立ちで普通"
+ },
+ "9024": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": null,
+  "地下茎の決め手": null,
+  "混植": "普通（混植可）",
+  "混植の決め手": "[RHS・品種] Habit: Clump forming／[stauden.de・cultivar] horstig, lockerhorstig, horstbildend",
+  "確かさ": "中",
+  "メモ": "株立ちの記述のみ"
+ },
+ "9025": {
+  "こぼれ種": null,
+  "こぼれ種の決め手": null,
+  "地下茎": 2,
+  "地下茎の決め手": "[RHS・品種] Can spread rapidly once established and has the potential to become a nuisance",
+  "混植": "強い（周囲を圧迫、配置注意）",
+  "混植の決め手": "[RHS・品種] Can spread rapidly once established",
+  "確かさ": "低",
+  "メモ": "RHS の potential to become a nuisance は「はびこる可能性」の言い方で、侵略的・攻撃的の明記ではないので 2（読み方で 3 もあり得る。既存の同じ文は 2 と 3 に割れている）。NC State・種 spread by rhizomes、Walters・品種 spreading to form a large patch とも 2 で合う。stauden.de は horstig・Wuchsstärke stark"
  }
 }

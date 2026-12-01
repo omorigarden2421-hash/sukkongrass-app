@@ -11811,5 +11811,706 @@
 "メモ": null,
 "前の値": "株分け、実生（RHS）",
 "今のマスター": "実生・株分け"
+},
+"9001": {
+"繁殖": [
+"株分け"
+],
+"段階": "種",
+"決め手": "[NC State・種] Divide clumps as needed to propagate／[NC State・種] Division／[stauden.de・種] Teilung nach der Blüte",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "品種のページに繁殖の記述なし。種のページは実生も挙げる（品種なので入れない）（stauden.de・種 Aussaat）",
+"前の値": null,
+"今のマスター": null
+},
+"9002": {
+"繁殖": [
+"株分け",
+"実生"
+],
+"段階": "品種",
+"決め手": "[RHS・品種] Propagate by seed ... Established plants can also be propagated by division in spring／[stauden.de・品種] Aussaat im Winter bis Vorfrühling（cultivar）／[Jelitto・品種]",
+"食い違い": "[RHS・品種] they dislike root disturbance and will be slow to recover（株分けはできるとも書く）／[RHS・品種] home-saved seed may not come true",
+"確かさ": "中",
+"メモ": "株分けは勧めないとまでは言っていないので入れた（同じ種の既存の品種と同じ読み）。NC State は属のページで使わない",
+"前の値": null,
+"今のマスター": null
+},
+"9003": {
+"繁殖": [
+"挿し木",
+"その他（取り木）"
+],
+"段階": "品種",
+"決め手": "[RHS・品種] Propagate by semi-ripe cuttings in summer or layering in autumn",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "NC State・種／MBG・種 も stem cuttings・layering。種のページは実生も挙げる（品種なので入れない）（MBG・種 は species plants by seed と書く）。MBG・種 may be difficult to divide and transplant",
+"前の値": null,
+"今のマスター": null
+},
+"9004": {
+"繁殖": [
+"挿し木",
+"その他（取り木）"
+],
+"段階": "品種と種",
+"決め手": "[MBG・品種] Propagate by cuttings from the current season’s growth, by layering, or species plants by seed／[NC State・種] Layering; Seed; Stem Cutting",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "MBG・品種 は実生を species plants（原種）に限って書くので、品種には入れない。MBG・品種 may be difficult to divide and transplant（株分けを挙げる文献はない）",
+"前の値": null,
+"今のマスター": null
+},
+"318": {
+"繁殖": [
+"株分け"
+],
+"段階": "品種",
+"決め手": "[MBG・品種] Divide clumps in early spring／[Walters・品種] Plants are easily divided in spring",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "NC State は属のページで使わない（胞子の記述も属）",
+"前の値": null,
+"今のマスター": null
+},
+"9005": {
+"繁殖": [
+"株分け",
+"根挿し"
+],
+"段階": "品種と種",
+"決め手": "[RHS・品種] Propagate by division , separating rooted stems／[Walters・品種] Easily divided in spring or fall／[おぎはら・種] 株分け 根伏せ",
+"食い違い": "Walters: USPP#22255: unlicensed propagation prohibited（栄養系の登録品種）",
+"確かさ": "中",
+"メモ": "根挿しは おぎはら（種のページ）の「根伏せ」だけ。種のページは実生も挙げる（品種なので入れない）（NC State・種 propagate by seed、stauden.de・種 Aussaat、Jelitto 種）。stolons・runners は広がり方の説明なので入れない",
+"前の値": null,
+"今のマスター": null
+},
+"1638": {
+"繁殖": [
+"株分け",
+"根挿し"
+],
+"段階": "種",
+"決め手": "[NC State・種] Divide these plants when they grow too crowded in the spring or fall／[MBG・種] Divide plants if they become overcrowded／[おぎはら・種] 株分け 根伏せ",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "品種のページなし。根挿しは おぎはら（種のページ）の「根伏せ」だけ。種のページは実生も挙げる（品種なので入れない）（NC State・種、stauden.de・種、Jelitto 種）",
+"前の値": null,
+"今のマスター": null
+},
+"516": {
+"繁殖": [
+"株分け",
+"挿し木",
+"根挿し",
+"実生"
+],
+"段階": "種",
+"決め手": "[RHS] Propagate by seed, propagate by division or root basal cuttings in spring／[NC State・種] Root Cutting; Seed／[MBG・種] Plants are easily grown from seed／[stauden.de・種] Aussaat im Frühling／[Jelitto・品種]／[おぎはら・品種] 株分け 挿し木",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "品種名なし。RHS の root basal cuttings は基部の挿し木と読んだ（既存と同じ）。根挿しは NC State の Root Cutting。広がり方の書き出しには NC State・MBG の does not transplant well due to its deep taproot ... best left undisturbed があり、株分けは向かない可能性があるが、RHS とおぎはらが挙げるので入れた",
+"前の値": null,
+"今のマスター": null
+},
+"9006": {
+"繁殖": [
+"実生"
+],
+"段階": "種",
+"決め手": "[NC State・種] Seed（Recommended Propagation Strategy の値）",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "品種名なし。方法を挙げるのは NC State の値だけ",
+"前の値": null,
+"今のマスター": null
+},
+"1472": {
+"繁殖": [
+"株分け"
+],
+"段階": "種",
+"決め手": "[おぎはら・種] 実生 株分け",
+"食い違い": null,
+"確かさ": "低",
+"メモ": "品種のページなし。株分けは おぎはら（種のページ）だけ。種のページは実生も挙げる（品種なので入れない）（stauden.de・種 Aussaat、Jelitto 種、おぎはら 種）。MBG・種 の spread by stolons and/or self-seeding は広がり方の説明",
+"前の値": null,
+"今のマスター": null
+},
+"1140": {
+"繁殖": [
+"株分け",
+"実生"
+],
+"段階": "品種",
+"決め手": "[RHS・品種] Propagate by seed sown in pots in a cold frame as soon as seed is ripe or propagate by division in spring／[stauden.de・品種] Teilung im Frühling（cultivar）",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "RHS 品種ページが seed を挙げるので実生を入れた",
+"前の値": null,
+"今のマスター": null
+},
+"972": {
+"繁殖": [
+"株分け"
+],
+"段階": "品種",
+"決め手": "[おぎはら・品種] 実生 株分け",
+"食い違い": "[MBG・品種] 'Star of Beauty' reportedly does not come true from seed（おぎはら・品種 は実生も挙げる）／Walters: USPPP: unlicensed propagation prohibited（栄養系の登録品種）",
+"確かさ": "低",
+"メモ": "株分けは おぎはら（品種のページ）だけ。実生は MBG・品種 が種から親と同じにならないと書くので入れない（おぎはらだけが根拠の実生は入れない決まりとも合う）",
+"前の値": null,
+"今のマスター": null
+},
+"9007": {
+"繁殖": [
+"実生"
+],
+"段階": "種",
+"決め手": "[MBG・種] May be grown from seed／[stauden.de・種] Aussaat im Winter bis Vorfrühling／[Jelitto・品種]",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "品種名なし。MBG・種 は rather difficult to divide and/or move（株分けを挙げる文献はない）。Spreads very slowly by runners は広がり方の説明",
+"前の値": null,
+"今のマスター": null
+},
+"373": {
+"繁殖": [
+"株分け",
+"実生"
+],
+"段階": "品種と種",
+"決め手": "[stauden.de・種] Teilung im Frühling／[おぎはら・種] 実生 株分け／[Jelitto・品種]",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "株分けは種のページ、実生は Jelitto（品種）が根拠。NC State は属のページで使わない",
+"前の値": null,
+"今のマスター": null
+},
+"1594": {
+"繁殖": [
+"株分け",
+"根挿し"
+],
+"段階": "種",
+"決め手": "[NC State・種] Division; Root Cutting／[MBG・種] Propagate by division or root cuttings／[stauden.de・種] Wurzelschnittlinge im Winter bis Frühling",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "品種のページなし。種のページは実生も挙げる（品種なので入れない）（stauden.de・種 Aussaat）",
+"前の値": null,
+"今のマスター": null
+},
+"26": {
+"繁殖": [
+"挿し木"
+],
+"段階": "品種",
+"決め手": "[RHS・品種] Propagate by semi- hardwood cuttings／[MBG・品種] May be propagated by rooted stem cuttings",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "種のページは実生も挙げる（品種なので入れない）（NC State・種 Seed; Stem Cutting）",
+"前の値": null,
+"今のマスター": null
+},
+"9008": {
+"繁殖": [
+"株分け",
+"その他（子株）"
+],
+"段階": "品種",
+"決め手": "[RHS・品種] Propagate by division or propagate by offsets which can be carefully detached by lifting the bulb／[NC State・品種] Divide bulbs as needed in spring or fall／[MBG・品種] it forms a clump which can be lifted and divided in either spring or fall／[おぎはら・品種] 株分け",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "offsets は球根の子球。決め方のメモの語（offsets＝子株）に合わせて その他（子株）と書いた。MBG・品種 は稔る種ができると書くが、種で増やすとは書いていない。stauden.de の Aussaat・Brutzwiebeln は species の印",
+"前の値": null,
+"今のマスター": null
+},
+"40": {
+"繁殖": [
+"株分け",
+"根挿し",
+"実生"
+],
+"段階": "種",
+"決め手": "[RHS] Propagate by seed sown at 13C in late Winter-Spring; by division in Spring or Autumn or by root cuttings from late Autumn to early Winter／[NC State・種] Seed（Recommended Propagation Strategy の値）／[stauden.de・種] Aussaat im Winter bis Vorfrühling",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "品種名なし。RHS は Take care when propagating by divison or root cuttings as they resent a lot of disturbance と注意を書く（勧めないとは書いていない）",
+"前の値": null,
+"今のマスター": null
+},
+"449": {
+"繁殖": [
+"株分け",
+"挿し木"
+],
+"段階": "種",
+"決め手": "[NC State・種] Division; Seed; Stem Cutting",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "品種のページなし。種のページは実生も挙げる（品種なので入れない）（Jelitto も種の段階）",
+"前の値": null,
+"今のマスター": null
+},
+"820": {
+"繁殖": [
+"株分け",
+"挿し木"
+],
+"段階": "品種と種",
+"決め手": "[RHS・品種] Propagate by semi- hardwood cuttings／[NC State・種] Division; Stem Cutting",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "株分けは NC State・種 の値だけ（同じ種の既存の品種と同じ読み）",
+"前の値": null,
+"今のマスター": null
+},
+"9009": {
+"繁殖": [
+"株分け",
+"実生"
+],
+"段階": "品種と種",
+"決め手": "[NC State・種] Division（Recommended Propagation Strategy の値）／[stauden.de・品種] Aussaat im Frühling（cultivar）／[Jelitto・品種]",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "株分けは種のページ、実生は stauden.de（cultivar）と Jelitto（品種）が根拠。NC State・種 も Collection of seed is a method of reproduction",
+"前の値": null,
+"今のマスター": null
+},
+"541": {
+"繁殖": [
+"株分け",
+"挿し木"
+],
+"段階": "品種と種",
+"決め手": "[RHS・品種] Propagate by semi- hardwood cuttings／[NC State・種] Division; Seed",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "株分けは NC State・種 の値だけ。種のページは実生も挙げる（品種なので入れない）",
+"前の値": null,
+"今のマスター": null
+},
+"818": {
+"繁殖": [
+"株分け",
+"挿し木"
+],
+"段階": "品種と種",
+"決め手": "[RHS・品種] Propagate by semi- hardwood cuttings／[NC State・種] Division; Seed",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "株分けは NC State・種 の値だけ。種のページは実生も挙げる（品種なので入れない）",
+"前の値": null,
+"今のマスター": null
+},
+"1893": {
+"繁殖": [
+"株分け",
+"実生"
+],
+"段階": "品種",
+"決め手": "[RHS・品種] Propagate by seed, sown in containers in a cold frame in spring or by division in early summer／[Walters・品種] Clumps may be easily divided in spring, but plants may also self seed and come true／[Jelitto・品種]",
+"食い違い": null,
+"確かさ": "高",
+"メモ": null,
+"前の値": null,
+"今のマスター": null
+},
+"9010": {
+"繁殖": [
+"実生"
+],
+"段階": "種",
+"決め手": "[Jelitto・品種]",
+"食い違い": null,
+"確かさ": "低",
+"メモ": "品種名なし。NC State は属のページで使わない。根拠は Jelitto（種子を売っている）の印だけ",
+"前の値": null,
+"今のマスター": null
+},
+"68": {
+"繁殖": [
+"株分け",
+"挿し木"
+],
+"段階": "品種",
+"決め手": "[RHS・品種] Propagate by division in spring or autumn and by basal cuttings in spring",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "種のページは実生も挙げる（品種なので入れない）（NC State・種 Division; Seed; Stem Cutting、MBG・種 Propagate by seed, cuttings or division、Jelitto 種）",
+"前の値": null,
+"今のマスター": null
+},
+"69": {
+"繁殖": [
+"株分け",
+"挿し木"
+],
+"段階": "種",
+"決め手": "[NC State・種] Division; Seed; Stem Cutting／[MBG・種] Propagate by seed, cuttings or division",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "品種のページなし。種のページは実生も挙げる（品種なので入れない）",
+"前の値": null,
+"今のマスター": null
+},
+"9011": {
+"繁殖": [
+"株分け",
+"実生"
+],
+"段階": "品種と種",
+"決め手": "[NC State・種] They may also be divided in the spring or fall／[NC State・種] Division; Seed／[Jelitto・品種]",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "株分けは種のページ、実生は Jelitto（品種）が根拠。Gaißmayer・stauden.de の Selbstaussaat はこぼれ種の話で繁殖方法ではない",
+"前の値": null,
+"今のマスター": null
+},
+"1364": {
+"繁殖": [
+"株分け"
+],
+"段階": "品種",
+"決め手": "[stauden.de・品種] Teilung nach der Blüte（cultivar）",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "文献は stauden.de だけ。Aussaat は species の印なので入れない",
+"前の値": null,
+"今のマスター": null
+},
+"9012": {
+"繁殖": [
+"株分け",
+"実生"
+],
+"段階": "品種と種",
+"決め手": "[NC State・種] Canterbury bells may be propagated by seeds in late spring or early summer／[NC State・種] They may also be propagated by division in the spring／[Jelitto・品種]",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "株分けは NC State・種 だけ（二年草で、株分けが実際に向くかは疑問）。実生は Jelitto（品種）が根拠",
+"前の値": null,
+"今のマスター": null
+},
+"9013": {
+"繁殖": [
+"株分け",
+"実生"
+],
+"段階": "品種と種",
+"決め手": "[NC State・種] Canterbury bells may be propagated by seeds in late spring or early summer／[NC State・種] They may also be propagated by division in the spring／[Jelitto・品種]",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "株分けは NC State・種 だけ（二年草で、株分けが実際に向くかは疑問）。実生は Jelitto（品種）が根拠",
+"前の値": null,
+"今のマスター": null
+},
+"1839": {
+"繁殖": [
+"実生"
+],
+"段階": "品種",
+"決め手": "[Jelitto・品種]",
+"食い違い": null,
+"確かさ": "低",
+"メモ": "RHS・品種 に Propagation の記述なし。NC State は属のページで使わない。根拠は Jelitto（品種。種子系の品種）の印だけ",
+"前の値": null,
+"今のマスター": null
+},
+"538": {
+"繁殖": [
+"株分け",
+"根挿し",
+"実生"
+],
+"段階": "品種",
+"決め手": "[RHS・品種] Propagate by seed, or by division in spring or root cuttings in winter／[Jelitto・品種]",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "RHS の root cuttings は根挿し（書き出しの今の値は挿し木と読んでいる）",
+"前の値": null,
+"今のマスター": null
+},
+"134": {
+"繁殖": [
+"株分け",
+"挿し木"
+],
+"段階": "品種",
+"決め手": "[RHS・品種] Propagate by division or by basal softwood cuttings in spring",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "実生は おぎはら（品種のページ）だけが挙げるので入れない（2026-11-26 のそろえ直しの決まり）。種のページは実生も挙げる（品種なので入れない）（stauden.de の Aussaat は species の印、Jelitto 種）",
+"前の値": null,
+"今のマスター": null
+},
+"9014": {
+"繁殖": [
+"実生"
+],
+"段階": "種",
+"決め手": "[stauden.de・種] Aussaat sofort nach der Samenreife／[Jelitto・品種]",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "品種名なし。文献は stauden.de と Jelitto だけ",
+"前の値": null,
+"今のマスター": null
+},
+"9015": {
+"繁殖": [
+"実生"
+],
+"段階": "種",
+"決め手": "[RHS] Propagate by seed sown in containers in a cold frame in autumn／[stauden.de・種] Aussaat im Frühling／[Jelitto・品種]",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "品種名なし",
+"前の値": null,
+"今のマスター": null
+},
+"9016": {
+"繁殖": [
+"株分け",
+"挿し木",
+"実生"
+],
+"段階": "品種と種",
+"決め手": "[RHS・品種] Propagate by seed or by division／[stauden.de・種] Teilung im Frühling／[stauden.de・種] Risslinge im Frühling",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "挿し木は stauden.de（種のページ）の Risslinge だけ。実生は RHS 品種ページが seed を挙げるため",
+"前の値": null,
+"今のマスター": null
+},
+"9017": {
+"繁殖": [
+"挿し木"
+],
+"段階": "品種",
+"決め手": "[RHS・品種] Propagate by softwood or semi-ripe cuttings in spring to late summer or hardwood cuttings in winter",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "種のページは実生も挙げる（品種なので入れない）（NC State・種 Seed; Stem Cutting）。suckering は広がり方の説明",
+"前の値": null,
+"今のマスター": null
+},
+"1894": {
+"繁殖": [
+"株分け",
+"実生"
+],
+"段階": "種",
+"決め手": "[RHS] Propagate by seed, or by division after flowering in spring／[stauden.de・種] Teilung im Frühling／[Jelitto・品種]",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "品種名なし",
+"前の値": null,
+"今のマスター": null
+},
+"1251": {
+"繁殖": [
+"実生"
+],
+"段階": "種",
+"決め手": "[RHS] Propagate by seed sown in pots in a cold frame as soon as ripe or in early spring／[NC State・種] You can start new plants from seed sown outdoors in the fall／[MBG・種] Can be grown from seed",
+"食い違い": "[NC State・種] Dittany does not transplant well, and once established should not be divided in the garden／[MBG・種] Difficult to divide and is best left undisturbed（おぎはら・品種 は株分けも挙げる）",
+"確かさ": "高",
+"メモ": "品種名なし。NC State・MBG が株分けを勧めないと書くので、株分けは入れない",
+"前の値": null,
+"今のマスター": null
+},
+"9018": {
+"繁殖": [
+"株分け"
+],
+"段階": "品種",
+"決め手": "[RHS・品種] Propagate by division in mid-spring／[Walters・品種] Mature clumps may be divided in early spring／[stauden.de・品種] Teilung im Frühling（cultivar）",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "MBG・種 は Species plants (not cultivars thereof) may be grown by seed と書く（品種は実生にしない）",
+"前の値": null,
+"今のマスター": null
+},
+"9019": {
+"繁殖": [
+"株分け",
+"実生"
+],
+"段階": "品種",
+"決め手": "[RHS・品種] Propagate by division in spring every three to four years／[MBG・品種] ‘Melting Fire’ is a seed variety of heuchera／[Walters・品種] The first ruffled-edge strain to be offered from seed／[Jelitto・品種]",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "種子系の品種（seed variety／strain）と品種のページが書くので実生を入れた",
+"前の値": null,
+"今のマスター": null
+},
+"9020": {
+"繁殖": [
+"株分け",
+"実生"
+],
+"段階": "品種",
+"決め手": "[RHS・品種] Propagate by division in autumn／[Jelitto・品種]",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "実生は Jelitto（品種）の印だけが根拠。MBG・種 は Straight species plants may be grown from seed（原種に限る書き方）",
+"前の値": null,
+"今のマスター": null
+},
+"1407": {
+"繁殖": null,
+"段階": null,
+"決め手": "[NC State・MBG] 属のページのみ",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "使える文献なし（属のページは使わない）",
+"前の値": null,
+"今のマスター": null
+},
+"1742": {
+"繁殖": null,
+"段階": null,
+"決め手": "[NC State・MBG] 属のページのみ",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "使える文献なし（属のページは使わない）",
+"前の値": null,
+"今のマスター": null
+},
+"1744": {
+"繁殖": [
+"株分け"
+],
+"段階": "品種",
+"決め手": "[MBG・品種] Divide clumps in spring every 3-4 years",
+"食い違い": "[MBG・品種] Vegetative propagation prohibited／Walters: USPP #11377: unlicensed propagation prohibited（栄養系の登録品種）",
+"確かさ": "中",
+"メモ": "MBG・品種 の文は交配種全体の説明（hybrids are usually divided in the garden）。NC State は属のページで使わない",
+"前の値": null,
+"今のマスター": null
+},
+"1738": {
+"繁殖": [
+"株分け"
+],
+"段階": "品種",
+"決め手": "[MBG・品種] Divide clumps in spring every 3-4 years／[stauden.de・品種] Teilung im Frühling（cultivar）",
+"食い違い": "Walters: USPP#13215: unlicensed propagation prohibited（栄養系の登録品種）",
+"確かさ": "高",
+"メモ": "NC State は属のページで使わない",
+"前の値": null,
+"今のマスター": null
+},
+"782": {
+"繁殖": [
+"株分け",
+"挿し木",
+"根挿し",
+"実生"
+],
+"段階": "品種と種",
+"決め手": "[RHS・品種] Propagate by seed in spring, or by division in spring or autumn; take root cuttings from late winter to early spring／[MBG・品種] Propagate by dividing clumps in spring／[stauden.de・種] Risslinge im Frühling（species）",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "挿し木は stauden.de の species の印の Risslinge だけ。実生は RHS 品種ページが seed を挙げるため入れたが、八重咲きの品種で種から親と同じになるかは未確認（Jelitto は種の段階）。おぎはら（品種）は値なし",
+"前の値": null,
+"今のマスター": null
+},
+"208": {
+"繁殖": [
+"株分け"
+],
+"段階": "品種",
+"決め手": "[RHS・品種] Propagate by seed sown in pots in a cold frame in spring or by division in spring／[MBG・品種] need to be divided and replanted or replaced every 2-3 years／[stauden.de・品種] Teilung im Frühling（cultivar）／[おぎはら・品種] 株分け",
+"食い違い": "RHS・品種 は seed も挙げるが [MBG・品種] May be grown from seed, but variations in foliage color often occur／[NC State・種] The best method of propagation is by division",
+"確かさ": "中",
+"メモ": "RHS（品種）は実生を挙げるが、MBG（品種）が葉色がばらつくと書くので実生を入れない（同じ種の既存の品種と同じ読み）。書き出しの今の値は 株分け、実生",
+"前の値": null,
+"今のマスター": null
+},
+"9021": {
+"繁殖": [
+"株分け",
+"挿し木",
+"実生"
+],
+"段階": "種",
+"決め手": "[RHS] Propagate by seed or stem tip cuttings／[MBG・種] Propagate from seed, division (spring) or cuttings (summer)／[Walters・品種] Easily divided in early spring／[stauden.de・種] Kopfstecklinge im Frühling bis Sommer",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "品種名なし",
+"前の値": null,
+"今のマスター": null
+},
+"1320": {
+"繁殖": [
+"株分け",
+"挿し木",
+"実生"
+],
+"段階": "種",
+"決め手": "[RHS] Propagate by seed or division／[NC State・種] Clumps can be divided every 2 to 4 years as needed／[Walters・品種] Clumps may be easily divided in early spring／[stauden.de・種] Risslinge im Frühling",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "品種名なし。挿し木は stauden.de の Risslinge だけ。NC State の spread by creeping rhizomes and seeds は広がり方の説明",
+"前の値": null,
+"今のマスター": null
+},
+"9022": {
+"繁殖": [
+"株分け",
+"挿し木",
+"実生"
+],
+"段階": "品種",
+"決め手": "[RHS・品種] Propagate by division in autumn or spring. Basal cuttings in spring／[stauden.de・品種] Aussaat im Frühling（cultivar）／[おぎはら・品種] 株分け、挿し木、実生",
+"食い違い": null,
+"確かさ": "低",
+"メモ": "実生は stauden.de（cultivar の印）とおぎはら（品種）が根拠で、RHS・品種 は挙げない。同じ属の既存の品種（'Moerheim Beauty' など）は 株分け・挿し木 だけ。NC State は属のページで使わない",
+"前の値": null,
+"今のマスター": null
+},
+"9023": {
+"繁殖": [
+"株分け"
+],
+"段階": "品種",
+"決め手": "[RHS・品種] Propagate by division in early spring or late summer／[Walters・品種] Clumps may be easily divided in the spring or fall",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "NC State は属のページで使わない",
+"前の値": null,
+"今のマスター": null
+},
+"9024": {
+"繁殖": [
+"株分け",
+"挿し木",
+"実生"
+],
+"段階": "品種",
+"決め手": "[RHS・品種] Propagate by seed and semi- hardwood cuttings／[stauden.de・品種] Teilung im Winter bis Frühling（cultivar）／[stauden.de・品種] Risslinge im Frühling（cultivar）",
+"食い違い": null,
+"確かさ": "低",
+"メモ": "RHS・品種 の seed and semi-hardwood cuttings は、草本の交配品種には合わない書き方（低木のポテンチラ向けの文の疑い）。決め方どおり RHS 品種ページの seed で実生を入れたが、要確認。同じ属の既存の 'Arc-en-ciel' は 株分け だけ",
+"前の値": null,
+"今のマスター": null
+},
+"9025": {
+"繁殖": [
+"株分け",
+"根挿し"
+],
+"段階": "品種",
+"決め手": "[RHS・品種] Propagate by division in early spring or autumn, or propagate by root cuttings／[Walters・品種] Easily divided in early spring／[stauden.de・品種] Wurzelschnittlinge im Winter bis Frühling（cultivar）",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "RHS の root cuttings は根挿し（書き出しの今の値は挿し木と読んでいる）。NC State・種 は seeds do not usually form",
+"前の値": null,
+"今のマスター": null
 }
 }

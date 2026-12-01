@@ -15633,5 +15633,973 @@
  "1301": {
   "学名": "Coreopsis 'Mercury Rising' (Big Bang Series)",
   "照合": null
+ },
+ "9001": {
+  "学名": "Iris sanguinea 'Alba'",
+  "照合": "Iris sanguinea",
+  "状態": "Accepted",
+  "正名": "Iris sanguinea Hornem.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "S. Siberia to Japan",
+  "交配式": "",
+  "地域コード": [
+   "30",
+   "31",
+   "36",
+   "37",
+   "38"
+  ],
+  "東アジアの国": [
+   "JAP",
+   "KOR"
+  ],
+  "原産地": "シベリア、ロシア極東、中国、モンゴル、日本・朝鮮半島"
+ },
+ "9002": {
+  "学名": "Aquilegia vulgaris var. stellata 'Rose Barlow' (Barlow Series)",
+  "照合": "Aquilegia vulgaris var. stellata",
+  "状態": "Illegitimate",
+  "正名": "Aquilegia vulgaris L.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "Europe",
+  "交配式": "",
+  "地域コード": [
+   "10",
+   "11",
+   "12",
+   "13",
+   "14"
+  ],
+  "東アジアの国": [],
+  "原産地": "ヨーロッパ全域"
+ },
+ "9003": {
+  "学名": "Arctostaphylos uva-ursi 'Vancouver Jade'",
+  "照合": "Arctostaphylos uva-ursi",
+  "状態": "Accepted",
+  "正名": "Arctostaphylos uva-ursi (L.) Spreng.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "Subarctic to N., W. & C. U.S.A.",
+  "交配式": "",
+  "地域コード": [
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "30",
+   "31",
+   "37",
+   "70",
+   "71",
+   "72",
+   "73",
+   "74",
+   "75",
+   "76",
+   "77",
+   "78"
+  ],
+  "東アジアの国": [],
+  "原産地": "ヨーロッパ全域、シベリア、ロシア極東、モンゴル、北米の亜寒帯（アラスカ・カナダ北部・グリーンランド）、カナダ南部、アメリカ合衆国の全域"
+ },
+ "9004": {
+  "学名": "Arctostaphylos uva-ursi 'Massachusetts'",
+  "照合": "Arctostaphylos uva-ursi",
+  "状態": "Accepted",
+  "正名": "Arctostaphylos uva-ursi (L.) Spreng.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "Subarctic to N., W. & C. U.S.A.",
+  "交配式": "",
+  "地域コード": [
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "30",
+   "31",
+   "37",
+   "70",
+   "71",
+   "72",
+   "73",
+   "74",
+   "75",
+   "76",
+   "77",
+   "78"
+  ],
+  "東アジアの国": [],
+  "原産地": "ヨーロッパ全域、シベリア、ロシア極東、モンゴル、北米の亜寒帯（アラスカ・カナダ北部・グリーンランド）、カナダ南部、アメリカ合衆国の全域"
+ },
+ "318": {
+  "学名": "Athyrium niponicum var. pictum 'Wildwood Twist'",
+  "照合": "Athyrium niponicum var. pictum",
+  "状態": "Synonym",
+  "正名": "Athyrium niponicum (Mett.) Hance",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "E. Himalaya to S. Russian Far East and N. Indo-China, Temp. E. Asia",
+  "交配式": "",
+  "地域コード": [
+   "31",
+   "36",
+   "38",
+   "40",
+   "41"
+  ],
+  "東アジアの国": [
+   "JAP",
+   "KOR",
+   "TAI"
+  ],
+  "原産地": "ロシア極東、中国、日本・朝鮮半島・台湾、インド亜大陸、インドシナ"
+ },
+ "9005": {
+  "学名": "Ajuga 'Pink Lightning'",
+  "照合": null
+ },
+ "1638": {
+  "学名": "Ajuga reptans 'Lime Glow'",
+  "照合": "Ajuga reptans",
+  "状態": "Accepted",
+  "正名": "Ajuga reptans L.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "Europe to N. Iran, NW. Africa",
+  "交配式": "",
+  "地域コード": [
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "20",
+   "33",
+   "34"
+  ],
+  "東アジアの国": [],
+  "原産地": "ヨーロッパ全域、北アフリカ、コーカサス、西アジア"
+ },
+ "516": {
+  "学名": "Asclepias tuberosa",
+  "照合": "Asclepias tuberosa",
+  "状態": "Accepted",
+  "正名": "Asclepias tuberosa L.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "SE. Canada to N. Mexico",
+  "交配式": "",
+  "地域コード": [
+   "72",
+   "73",
+   "74",
+   "75",
+   "76",
+   "77",
+   "78",
+   "79"
+  ],
+  "東アジアの国": [],
+  "原産地": "カナダ東部、アメリカ合衆国の全域、メキシコ"
+ },
+ "9006": {
+  "学名": "Symphyotrichum pilosum",
+  "照合": "Symphyotrichum pilosum",
+  "状態": "Accepted",
+  "正名": "Symphyotrichum pilosum (Willd.) G.L.Nesom",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "E. Canada to NC. & E. U.S.A.",
+  "交配式": "",
+  "地域コード": [
+   "72",
+   "74",
+   "75",
+   "78"
+  ],
+  "東アジアの国": [],
+  "原産地": "カナダ東部、アメリカ中北部、アメリカ北東部、アメリカ南東部"
+ },
+ "1472": {
+  "学名": "Astrantia major 'Yellow Marble'",
+  "照合": "Astrantia major",
+  "状態": "Accepted",
+  "正名": "Astrantia major L.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "C. & S. Europe to N. Caucasus",
+  "交配式": "",
+  "地域コード": [
+   "11",
+   "12",
+   "13",
+   "14",
+   "33"
+  ],
+  "東アジアの国": [],
+  "原産地": "中央ヨーロッパ、南西ヨーロッパ、南東ヨーロッパ、東ヨーロッパ、コーカサス"
+ },
+ "1140": {
+  "学名": "Astrantia major 'Claret'",
+  "照合": "Astrantia major",
+  "状態": "Accepted",
+  "正名": "Astrantia major L.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "C. & S. Europe to N. Caucasus",
+  "交配式": "",
+  "地域コード": [
+   "11",
+   "12",
+   "13",
+   "14",
+   "33"
+  ],
+  "東アジアの国": [],
+  "原産地": "中央ヨーロッパ、南西ヨーロッパ、南東ヨーロッパ、東ヨーロッパ、コーカサス"
+ },
+ "972": {
+  "学名": "Astrantia major 'Star of Beauty'",
+  "照合": "Astrantia major",
+  "状態": "Accepted",
+  "正名": "Astrantia major L.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "C. & S. Europe to N. Caucasus",
+  "交配式": "",
+  "地域コード": [
+   "11",
+   "12",
+   "13",
+   "14",
+   "33"
+  ],
+  "東アジアの国": [],
+  "原産地": "中央ヨーロッパ、南西ヨーロッパ、南東ヨーロッパ、東ヨーロッパ、コーカサス"
+ },
+ "9007": {
+  "学名": "Adenophora liliifolia",
+  "照合": "Adenophora liliifolia",
+  "状態": "Accepted",
+  "正名": "Adenophora liliifolia (L.) A.DC.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "C. Europe to Mongolia",
+  "交配式": "",
+  "地域コード": [
+   "11",
+   "13",
+   "14",
+   "30",
+   "32",
+   "36",
+   "37"
+  ],
+  "東アジアの国": [],
+  "原産地": "中央ヨーロッパ、南東ヨーロッパ、東ヨーロッパ、シベリア、中央アジア、中国、モンゴル"
+ },
+ "373": {
+  "学名": "Anemone sylvestris 'Madonna'",
+  "照合": "Anemone sylvestris",
+  "状態": "Accepted",
+  "正名": "Anemone sylvestris L.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "Temp. Eurasia",
+  "交配式": "",
+  "地域コード": [
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "30",
+   "31",
+   "32",
+   "33",
+   "36",
+   "37"
+  ],
+  "東アジアの国": [],
+  "原産地": "ヨーロッパ全域、シベリア、ロシア極東、中央アジア、コーカサス、中国、モンゴル"
+ },
+ "1594": {
+  "学名": "Anemone hupehensis 'Diana'",
+  "照合": "Anemone hupehensis",
+  "状態": "Synonym",
+  "正名": "Eriocapitella hupehensis (É.Lemoine) Christenh. & Byng",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "Nepal to Taiwan",
+  "交配式": "",
+  "地域コード": [
+   "36",
+   "38",
+   "40",
+   "41"
+  ],
+  "東アジアの国": [
+   "TAI"
+  ],
+  "原産地": "中国、台湾、インド亜大陸、インドシナ"
+ },
+ "26": {
+  "学名": "Euonymus fortunei 'Emerald 'n' Gold'",
+  "照合": "Euonymus fortunei",
+  "状態": "Accepted",
+  "正名": "Euonymus fortunei (Turcz.) Hand.-Mazz.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "E. Himalaya to Temp. E. Asia and W. & C. Malesia",
+  "交配式": "",
+  "地域コード": [
+   "36",
+   "38",
+   "40",
+   "41",
+   "42"
+  ],
+  "東アジアの国": [
+   "JAP",
+   "KOR",
+   "NNS",
+   "TAI"
+  ],
+  "原産地": "中国、日本・朝鮮半島・台湾・南西諸島、インド亜大陸、インドシナ、マレーシア地域"
+ },
+ "9008": {
+  "学名": "Allium 'Millenium'",
+  "照合": null
+ },
+ "40": {
+  "学名": "Echinacea tennesseensis",
+  "照合": "Echinacea tennesseensis",
+  "状態": "Accepted",
+  "正名": "Echinacea tennesseensis (Beadle) Small",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "Tennessee",
+  "交配式": "",
+  "地域コード": [
+   "78"
+  ],
+  "東アジアの国": [],
+  "原産地": "アメリカ南東部"
+ },
+ "449": {
+  "学名": "Oenothera fruticosa 'Spring Gold'",
+  "照合": "Oenothera fruticosa",
+  "状態": "Accepted",
+  "正名": "Oenothera fruticosa L.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "EC. & E. U.S.A.",
+  "交配式": "",
+  "地域コード": [
+   "74",
+   "75",
+   "78"
+  ],
+  "東アジアの国": [],
+  "原産地": "アメリカ中北部、アメリカ北東部、アメリカ南東部"
+ },
+ "820": {
+  "学名": "Erica carnea f. alba 'Snow Queen'",
+  "照合": "Erica carnea f. alba",
+  "状態": "Synonym",
+  "正名": "Erica carnea L.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "C. & EC. Europe",
+  "交配式": "",
+  "地域コード": [
+   "11",
+   "12",
+   "13"
+  ],
+  "東アジアの国": [],
+  "原産地": "中央ヨーロッパ、南西ヨーロッパ、南東ヨーロッパ"
+ },
+ "9009": {
+  "学名": "Erigeron speciosus 'Grandiflorus'",
+  "照合": "Erigeron speciosus",
+  "状態": "Accepted",
+  "正名": "Erigeron speciosus (Lindl.) DC.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "W. Canada to NW. Mexico",
+  "交配式": "",
+  "地域コード": [
+   "71",
+   "73",
+   "74",
+   "76",
+   "77",
+   "79"
+  ],
+  "東アジアの国": [],
+  "原産地": "カナダ西部、アメリカ北西部、アメリカ中北部、アメリカ南西部、アメリカ中南部、メキシコ"
+ },
+ "541": {
+  "学名": "Calluna vulgaris 'Marlies'",
+  "照合": "Calluna vulgaris",
+  "状態": "Accepted",
+  "正名": "Calluna vulgaris (L.) Hull",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "Macaronesia, Europe to C. Siberia, N. Morocco",
+  "交配式": "",
+  "地域コード": [
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "20",
+   "21",
+   "30",
+   "32",
+   "34"
+  ],
+  "東アジアの国": [],
+  "原産地": "ヨーロッパ全域、北アフリカ、マカロネシア（カナリア諸島など）、シベリア、中央アジア、西アジア"
+ },
+ "818": {
+  "学名": "Calluna vulgaris 'Red Favorit'",
+  "照合": "Calluna vulgaris",
+  "状態": "Accepted",
+  "正名": "Calluna vulgaris (L.) Hull",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "Macaronesia, Europe to C. Siberia, N. Morocco",
+  "交配式": "",
+  "地域コード": [
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "20",
+   "21",
+   "30",
+   "32",
+   "34"
+  ],
+  "東アジアの国": [],
+  "原産地": "ヨーロッパ全域、北アフリカ、マカロネシア（カナリア諸島など）、シベリア、中央アジア、西アジア"
+ },
+ "1893": {
+  "学名": "Carex comans 'Bronze Form'",
+  "照合": "Carex comans",
+  "状態": "Accepted",
+  "正名": "Carex comans Berggr.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "New Zealand",
+  "交配式": "",
+  "地域コード": [
+   "51"
+  ],
+  "東アジアの国": [],
+  "原産地": "ニュージーランド"
+ },
+ "9010": {
+  "学名": "Carex rosea",
+  "照合": "Carex rosea",
+  "状態": "Accepted",
+  "正名": "Carex rosea Willd.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "Canada to C. & E. U.S.A.",
+  "交配式": "",
+  "地域コード": [
+   "71",
+   "72",
+   "73",
+   "74",
+   "75",
+   "77",
+   "78"
+  ],
+  "東アジアの国": [],
+  "原産地": "カナダ南部、アメリカ北西部、アメリカ中北部、アメリカ北東部、アメリカ中南部、アメリカ南東部"
+ },
+ "68": {
+  "学名": "Campanula persicifolia 'Double Blue'",
+  "照合": "Campanula persicifolia",
+  "状態": "Accepted",
+  "正名": "Campanula persicifolia L.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "Europe to W. Siberia, Türkiye to N. Caucasus",
+  "交配式": "",
+  "地域コード": [
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "30",
+   "32",
+   "33",
+   "34"
+  ],
+  "東アジアの国": [],
+  "原産地": "ヨーロッパ全域、シベリア、中央アジア、コーカサス、西アジア"
+ },
+ "69": {
+  "学名": "Campanula persicifolia 'Double White'",
+  "照合": "Campanula persicifolia",
+  "状態": "Accepted",
+  "正名": "Campanula persicifolia L.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "Europe to W. Siberia, Türkiye to N. Caucasus",
+  "交配式": "",
+  "地域コード": [
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "30",
+   "32",
+   "33",
+   "34"
+  ],
+  "東アジアの国": [],
+  "原産地": "ヨーロッパ全域、シベリア、中央アジア、コーカサス、西アジア"
+ },
+ "9011": {
+  "学名": "Campanula trachelium 'Flore Pleno'",
+  "照合": "Campanula trachelium",
+  "状態": "Accepted",
+  "正名": "Campanula trachelium L.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "Europe to C. Asia, Medit to Iran",
+  "交配式": "",
+  "地域コード": [
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "20",
+   "30",
+   "32",
+   "34"
+  ],
+  "東アジアの国": [],
+  "原産地": "ヨーロッパ全域、北アフリカ、シベリア、中央アジア、西アジア"
+ },
+ "1364": {
+  "学名": "Campanula 'Plum Wine'",
+  "照合": null
+ },
+ "9012": {
+  "学名": "Campanula medium 'Flore Pleno'",
+  "照合": "Campanula medium",
+  "状態": "Accepted",
+  "正名": "Campanula medium L.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "SE. France to N. & C. Italy",
+  "交配式": "",
+  "地域コード": [
+   "12",
+   "13"
+  ],
+  "東アジアの国": [],
+  "原産地": "南西ヨーロッパ、南東ヨーロッパ"
+ },
+ "9013": {
+  "学名": "Campanula medium 'Flore Pleno'",
+  "照合": "Campanula medium",
+  "状態": "Accepted",
+  "正名": "Campanula medium L.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "SE. France to N. & C. Italy",
+  "交配式": "",
+  "地域コード": [
+   "12",
+   "13"
+  ],
+  "東アジアの国": [],
+  "原産地": "南西ヨーロッパ、南東ヨーロッパ"
+ },
+ "1839": {
+  "学名": "Clematis hexapetala 'Mongolian Snowflakes'",
+  "照合": "Clematis hexapetala",
+  "状態": "Accepted",
+  "正名": "Clematis hexapetala Pall.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "Siberia to N. Korea",
+  "交配式": "",
+  "地域コード": [
+   "30",
+   "31",
+   "36",
+   "37",
+   "38"
+  ],
+  "東アジアの国": [
+   "KOR"
+  ],
+  "原産地": "シベリア、ロシア極東、中国、モンゴル、朝鮮半島"
+ },
+ "538": {
+  "学名": "Gaillardia aristata 'Maxima Aurea'",
+  "照合": "Gaillardia aristata",
+  "状態": "Accepted",
+  "正名": "Gaillardia aristata Pursh",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "Subarctic America to N. U.S.A.",
+  "交配式": "",
+  "地域コード": [
+   "70",
+   "71",
+   "73",
+   "74",
+   "75",
+   "76"
+  ],
+  "東アジアの国": [],
+  "原産地": "北米の亜寒帯（アラスカ・カナダ北部・グリーンランド）、カナダ西部、アメリカ北西部、アメリカ中北部、アメリカ北東部、アメリカ南西部"
+ },
+ "134": {
+  "学名": "Geranium phaeum 'Mourning Widow'",
+  "照合": "Geranium phaeum",
+  "状態": "Accepted",
+  "正名": "Geranium phaeum L.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "Europe",
+  "交配式": "",
+  "地域コード": [
+   "11",
+   "12",
+   "13",
+   "14"
+  ],
+  "東アジアの国": [],
+  "原産地": "中央ヨーロッパ、南西ヨーロッパ、南東ヨーロッパ、東ヨーロッパ"
+ },
+ "9014": {
+  "学名": "Gentiana triflora subsp. japonica",
+  "照合": "Gentiana triflora subsp. japonica",
+  "状態": "Accepted",
+  "正名": "Gentiana triflora subsp. japonica (Kusn.) Vorosch.",
+  "単位": "infra",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "Sakhalin to N. & C. Japan, Korea",
+  "交配式": "",
+  "地域コード": [
+   "31",
+   "38"
+  ],
+  "東アジアの国": [
+   "JAP",
+   "KOR"
+  ],
+  "原産地": "ロシア極東、日本・朝鮮半島"
+ },
+ "9015": {
+  "学名": "Codonopsis clematidea",
+  "照合": "Codonopsis clematidea",
+  "状態": "Accepted",
+  "正名": "Codonopsis clematidea (Schrenk) C.B.Clarke",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "E. Afghanistan to W. Mongolia and W. Himalaya",
+  "交配式": "",
+  "地域コード": [
+   "32",
+   "34",
+   "36",
+   "37",
+   "40"
+  ],
+  "東アジアの国": [],
+  "原産地": "中央アジア、西アジア、中国、モンゴル、インド亜大陸"
+ },
+ "9016": {
+  "学名": "Heliosperma alpestre 'Starry Dreams'",
+  "照合": "Heliosperma alpestre",
+  "状態": "Accepted",
+  "正名": "Heliosperma alpestre (Jacq.) Griseb.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "E. Alps to Croatia, Ukraine (Dnestr river gorge)",
+  "交配式": "",
+  "地域コード": [
+   "11",
+   "13",
+   "14"
+  ],
+  "東アジアの国": [],
+  "原産地": "中央ヨーロッパ、南東ヨーロッパ、東ヨーロッパ"
+ },
+ "9017": {
+  "学名": "Spiraea japonica 'Candlelight'",
+  "照合": "Spiraea japonica",
+  "状態": "Accepted",
+  "正名": "Spiraea japonica L.f.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "China to N. Myanmar, C. & S. Japan, Taiwan",
+  "交配式": "",
+  "地域コード": [
+   "36",
+   "38",
+   "41"
+  ],
+  "東アジアの国": [
+   "JAP",
+   "TAI"
+  ],
+  "原産地": "中国、日本・台湾、インドシナ"
+ },
+ "1894": {
+  "学名": "Sesleria nitida",
+  "照合": "Sesleria nitida",
+  "状態": "Accepted",
+  "正名": "Sesleria nitida Ten.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "Italy to Sicilia",
+  "交配式": "",
+  "地域コード": [
+   "13"
+  ],
+  "東アジアの国": [],
+  "原産地": "南東ヨーロッパ"
+ },
+ "1251": {
+  "学名": "Dictamnus albus var. purpureus",
+  "照合": "Dictamnus albus",
+  "状態": "Accepted",
+  "正名": "Dictamnus albus L.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": true,
+  "英語の分布": "Europe to SW. Siberia and W. Himalaya",
+  "交配式": "",
+  "地域コード": [
+   "11",
+   "12",
+   "13",
+   "14",
+   "30",
+   "32",
+   "33",
+   "34",
+   "40"
+  ],
+  "東アジアの国": [],
+  "原産地": "中央ヨーロッパ、南西ヨーロッパ、南東ヨーロッパ、東ヨーロッパ、シベリア、中央アジア、コーカサス、西アジア、インド亜大陸"
+ },
+ "9018": {
+  "学名": "Hakonechloa macra 'Albostriata'",
+  "照合": "Hakonechloa macra",
+  "状態": "Accepted",
+  "正名": "Hakonechloa macra (Munro) Honda",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "Japan (S. Honshu)",
+  "交配式": "",
+  "地域コード": [
+   "38"
+  ],
+  "東アジアの国": [
+   "JAP"
+  ],
+  "原産地": "日本"
+ },
+ "9019": {
+  "学名": "Heuchera 'Melting Fire'",
+  "照合": null
+ },
+ "9020": {
+  "学名": "Heuchera sanguinea 'Coral Petite'",
+  "照合": "Heuchera sanguinea",
+  "状態": "Accepted",
+  "正名": "Heuchera sanguinea Engelm.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "Arizona to New Mexico and Mexico (Sonora, Chihuahua, Nuevo León)",
+  "交配式": "",
+  "地域コード": [
+   "76",
+   "77",
+   "79"
+  ],
+  "東アジアの国": [],
+  "原産地": "アメリカ南西部、アメリカ中南部、メキシコ"
+ },
+ "1407": {
+  "学名": "Heuchera 'Chinook'",
+  "照合": null
+ },
+ "1742": {
+  "学名": "Heuchera 'Susanna'",
+  "照合": null
+ },
+ "1744": {
+  "学名": "Heuchera 'Cherries Jubilee'",
+  "照合": null
+ },
+ "1738": {
+  "学名": "Heuchera 'Vesuvius'",
+  "照合": null
+ },
+ "782": {
+  "学名": "Filipendula vulgaris 'Multiplex'",
+  "照合": "Filipendula vulgaris",
+  "状態": "Accepted",
+  "正名": "Filipendula vulgaris Moench",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "Azores, NW. Africa, Europe to S. Siberia and Iran",
+  "交配式": "",
+  "地域コード": [
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "20",
+   "21",
+   "30",
+   "32",
+   "33",
+   "34"
+  ],
+  "東アジアの国": [],
+  "原産地": "ヨーロッパ全域、北アフリカ、マカロネシア（カナリア諸島など）、シベリア、中央アジア、コーカサス、西アジア"
+ },
+ "208": {
+  "学名": "Festuca glauca 'Golden Toupee'",
+  "照合": "Festuca glauca",
+  "状態": "Accepted",
+  "正名": "Festuca glauca Vill.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "NE. Spain to NW. Italy",
+  "交配式": "",
+  "地域コード": [
+   "11",
+   "12",
+   "13"
+  ],
+  "東アジアの国": [],
+  "原産地": "中央ヨーロッパ、南西ヨーロッパ、南東ヨーロッパ"
+ },
+ "9021": {
+  "学名": "Phuopsis stylosa",
+  "照合": "Phuopsis stylosa",
+  "状態": "Accepted",
+  "正名": "Phuopsis stylosa (Trin.) G.Nicholson",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "Caucasus to NW. Iran",
+  "交配式": "",
+  "地域コード": [
+   "33",
+   "34"
+  ],
+  "東アジアの国": [],
+  "原産地": "コーカサス、西アジア"
+ },
+ "1320": {
+  "学名": "Helianthus salicifolius",
+  "照合": "Helianthus salicifolius",
+  "状態": "Accepted",
+  "正名": "Helianthus salicifolius A.Dietr.",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "C. U.S.A.",
+  "交配式": "",
+  "地域コード": [
+   "74",
+   "77"
+  ],
+  "東アジアの国": [],
+  "原産地": "アメリカ中北部、アメリカ中南部"
+ },
+ "9022": {
+  "学名": "Helenium 'Tip Top'",
+  "照合": null
+ },
+ "9023": {
+  "学名": "Hosta 'Pilgrim'",
+  "照合": null
+ },
+ "9024": {
+  "学名": "Potentilla 'Emilie'",
+  "照合": null
+ },
+ "9025": {
+  "学名": "Anemone × hybrida 'Whirlwind'",
+  "照合": "Anemone × hybrida",
+  "状態": "Synonym",
+  "正名": "Eriocapitella × hybrida (Paxton) Christenh. & Byng",
+  "単位": "species",
+  "決め方": "",
+  "途中まで": false,
+  "英語の分布": "",
+  "交配式": "E. japonica × E. vitifolia",
+  "原産地": "交配種（交配親：E. japonica × E. vitifolia）"
  }
 }

@@ -10990,5 +10990,665 @@
   ],
   "確かさ": "中",
   "メモ": "記述なし"
+ },
+ "9001": {
+  "欧米耐暑": null,
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": null,
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   null,
+   null
+  ],
+  "確かさ": "高",
+  "メモ": "暑さ・蒸れの文なし"
+ },
+ "9002": {
+  "欧米耐暑": null,
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": null,
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "中",
+   "弱"
+  ],
+  "確かさ": "中",
+  "メモ": "MBG の Foliage usually declines by mid-summer は暑さの明記ではない。最終は図鑑 中（品種）、蒸れは楽天（やや弱い・高温多湿は嫌います）で弱"
+ },
+ "9003": {
+  "欧米耐暑": "弱",
+  "欧米蒸れ": "弱",
+  "欧米耐暑の決め手": "[MBG・種] Grows poorly in hot and humid summer climates / climates hotter than preferred",
+  "欧米蒸れの決め手": "[NC State・種] It does not do well in the eastern US because of wet, humid summer weather",
+  "読み直しの最終（参考）": [
+   "弱",
+   "弱"
+  ],
+  "確かさ": "高",
+  "メモ": "種の記述（品種の文は RHS の土のみ）"
+ },
+ "9004": {
+  "欧米耐暑": "弱",
+  "欧米蒸れ": "弱",
+  "欧米耐暑の決め手": "[MBG・品種] Grows poorly in hot and humid summer climates / climates hotter than preferred",
+  "欧米蒸れの決め手": "[NC State・種] It does not do well in the eastern US because of wet, humid summer weather",
+  "読み直しの最終（参考）": [
+   "弱",
+   "弱"
+  ],
+  "確かさ": "高",
+  "メモ": ""
+ },
+ "318": {
+  "欧米耐暑": null,
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": null,
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   null,
+   null
+  ],
+  "確かさ": "中",
+  "メモ": "MBG の fronds becoming greener as hot temperatures arrive は葉色の話。属の tattered by mid summer も暑さの明記ではない"
+ },
+ "9005": {
+  "欧米耐暑": null,
+  "欧米蒸れ": "中",
+  "欧米耐暑の決め手": null,
+  "欧米蒸れの決め手": "[MBG・種] Provide good air circulation in hot and humid areas where crown rot is a problem",
+  "読み直しの最終（参考）": [
+   "強",
+   "中"
+  ],
+  "確かさ": "中",
+  "メモ": "RHS の scorch in full sun は日差しで暑さの根拠にしない。最終は図鑑 強（種）・楽天 強い"
+ },
+ "1638": {
+  "欧米耐暑": null,
+  "欧米蒸れ": "中",
+  "欧米耐暑の決め手": null,
+  "欧米蒸れの決め手": "[MBG・種] Provide good air circulation in hot and humid areas where crown rot is a problem",
+  "読み直しの最終（参考）": [
+   "強",
+   "中"
+  ],
+  "確かさ": "中",
+  "メモ": "最終は図鑑 強（種）・楽天 強い"
+ },
+ "516": {
+  "欧米耐暑": null,
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": null,
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "強",
+   null
+  ],
+  "確かさ": "高",
+  "メモ": "暑さ・蒸れの文なし。最終は図鑑 強（品種）・楽天 強い。楽天の 多湿は苦手 は土の湿りで使わない"
+ },
+ "9006": {
+  "欧米耐暑": "中",
+  "欧米蒸れ": "中",
+  "欧米耐暑の決め手": "[MBG・種] appreciates some part shade in climates where summer temperatures consistently exceed 90 degrees F",
+  "欧米蒸れの決め手": "[NC State・種] some susceptibility to powdery mildew ... poor air circulation can contribute to this",
+  "読み直しの最終（参考）": [
+   "中",
+   "中"
+  ],
+  "確かさ": "中",
+  "メモ": "暑い地域では日陰を好む→中。うどんこ病と風通しの記述→蒸れ 中"
+ },
+ "1472": {
+  "欧米耐暑": "弱",
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": "[MBG・種] Best performance occurs in cool summer climates ... Louis summer where this plant often labors",
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "中",
+   "中"
+  ],
+  "確かさ": "高",
+  "メモ": "最終は図鑑 中（種）。蒸れは楽天（普通・高温多湿は嫌います）で中"
+ },
+ "1140": {
+  "欧米耐暑": "弱",
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": "[MBG・品種] Best performance occurs in cool summer climates ... Louis summer where this plant often labors",
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "中",
+   "中"
+  ],
+  "確かさ": "高",
+  "メモ": "最終は図鑑 中（種）。蒸れは楽天（普通・高温多湿は嫌います）で中"
+ },
+ "972": {
+  "欧米耐暑": "弱",
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": "[MBG・品種] Best performance occurs in cool summer climates / Louis area summer where the plant often labors",
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "中",
+   "中"
+  ],
+  "確かさ": "高",
+  "メモ": "最終は図鑑 中（品種）。蒸れは楽天（普通・高温多湿は嫌います）で中"
+ },
+ "9007": {
+  "欧米耐暑": null,
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": null,
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   null,
+   null
+  ],
+  "確かさ": "高",
+  "メモ": "暑さ・蒸れの文なし"
+ },
+ "373": {
+  "欧米耐暑": null,
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": null,
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "中",
+   "中"
+  ],
+  "確かさ": "中",
+  "メモ": "種の文に暑さ・蒸れの明記なし（属の hot dry environments は属全体の生育地で使わない）。最終は図鑑 中（種）。蒸れは楽天の 暖地では夏に風とおし、水はけよく・高温多湿に注意 で中"
+ },
+ "1594": {
+  "欧米耐暑": "中",
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": "[MBG・種] Foliage tends to burn in hot, dry, sunny summer conditions / [NC State・種] Foliage can burn in hot, dry conditions",
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "中",
+   null
+  ],
+  "確かさ": "中",
+  "メモ": "暑く乾いた日なたで葉が焼ける→条件つきで中"
+ },
+ "26": {
+  "欧米耐暑": null,
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": null,
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   null,
+   null
+  ],
+  "確かさ": "中",
+  "メモ": "書き出しの文に暑さ・蒸れの明記なし（土と日照の文だけ）"
+ },
+ "9008": {
+  "欧米耐暑": "中",
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": "[MBG・品種] appreciates some light afternoon shade in hot summer climates",
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "強",
+   "中"
+  ],
+  "確かさ": "高",
+  "メモ": "最終は図鑑 強（品種）・楽天 強い。蒸れは楽天（普通・高温多湿は苦手）で中"
+ },
+ "40": {
+  "欧米耐暑": null,
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": null,
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   null,
+   null
+  ],
+  "確かさ": "高",
+  "メモ": "暑さ・蒸れの文なし"
+ },
+ "449": {
+  "欧米耐暑": "強",
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": "[NC State・種] Use this plant in hot dry places",
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "強",
+   null
+  ],
+  "確かさ": "低",
+  "メモ": "暑く乾いた場所に使えるという用途の文のみで強（弱い根拠）。種の記述"
+ },
+ "820": {
+  "欧米耐暑": "弱",
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": "[NC State・種] Plants prefer cool summer temperatures, so they are a challenge in the south / intolerant of hot, dry conditions",
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "弱",
+   null
+  ],
+  "確かさ": "高",
+  "メモ": "種の記述"
+ },
+ "9009": {
+  "欧米耐暑": null,
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": null,
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   null,
+   null
+  ],
+  "確かさ": "高",
+  "メモ": "暑さ・蒸れの文なし"
+ },
+ "541": {
+  "欧米耐暑": "弱",
+  "欧米蒸れ": "弱",
+  "欧米耐暑の決め手": "[NC State・種] Heather is intolerant of heat and humidity / [MBG・種] generally dislikes the high heat/humidity of the Midwest and deep South",
+  "欧米蒸れの決め手": "[NC State・種] Stem rot occurs during hot, humid summers / intolerant of heat and humidity",
+  "読み直しの最終（参考）": [
+   "弱",
+   "弱"
+  ],
+  "確かさ": "高",
+  "メモ": "種の記述"
+ },
+ "818": {
+  "欧米耐暑": "弱",
+  "欧米蒸れ": "弱",
+  "欧米耐暑の決め手": "[NC State・種] Heather is intolerant of heat and humidity / [MBG・種] generally dislikes the high heat/humidity of the Midwest and deep South",
+  "欧米蒸れの決め手": "[NC State・種] Stem rot occurs during hot, humid summers / intolerant of heat and humidity",
+  "読み直しの最終（参考）": [
+   "弱",
+   "弱"
+  ],
+  "確かさ": "高",
+  "メモ": "種の記述"
+ },
+ "1893": {
+  "欧米耐暑": null,
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": null,
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "強",
+   "中"
+  ],
+  "確かさ": "中",
+  "メモ": "暑さ・蒸れの明記なし（Walters の mild-winter climate は冬の話）。最終は図鑑 強（種）・楽天 強い。蒸れは楽天（普通・高温多湿が苦手）で中。楽天のページは別品種 'Bronze Curls'（種の扱い）"
+ },
+ "9010": {
+  "欧米耐暑": null,
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": null,
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   null,
+   null
+  ],
+  "確かさ": "高",
+  "メモ": "属の文だけで暑さ・蒸れの記述なし"
+ },
+ "68": {
+  "欧米耐暑": "弱",
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": "[MBG・種] Plants prefer cool summer climates / generally intolerant of the extreme heat of the deep South",
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "中",
+   null
+  ],
+  "確かさ": "高",
+  "メモ": "最終は図鑑 中（種）。楽天はページなし"
+ },
+ "69": {
+  "欧米耐暑": "弱",
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": "[MBG・種] Plants prefer cool summer climates / generally intolerant of the extreme heat of the deep South",
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "中",
+   null
+  ],
+  "確かさ": "高",
+  "メモ": "最終は図鑑 中（種）。楽天はページなし"
+ },
+ "9011": {
+  "欧米耐暑": "弱",
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": "[NC State・種] The plants thrive best in cool summer climates / [MBG・種] Plants prefer cool summer climates",
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "弱",
+   null
+  ],
+  "確かさ": "中",
+  "メモ": "冷涼な夏を好むの明記で弱。暑い地域では午後の日陰が要る（中 相当）記述もあるが控えめな側"
+ },
+ "1364": {
+  "欧米耐暑": null,
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": null,
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   null,
+   null
+  ],
+  "確かさ": "高",
+  "メモ": "文献の文なし"
+ },
+ "9012": {
+  "欧米耐暑": "弱",
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": "[NC State・種] intolerant of temperatures over 80 degrees Fahrenheit / intolerant of the hot summer climate of the South",
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "弱",
+   null
+  ],
+  "確かさ": "高",
+  "メモ": "種の記述"
+ },
+ "9013": {
+  "欧米耐暑": "弱",
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": "[NC State・種] intolerant of temperatures over 80 degrees Fahrenheit / intolerant of the hot summer climate of the South",
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "弱",
+   null
+  ],
+  "確かさ": "高",
+  "メモ": "種の記述"
+ },
+ "1839": {
+  "欧米耐暑": "中",
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": "[NC State・属] They prefer full sun, with afternoon shade in areas with hot summers",
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "中",
+   null
+  ],
+  "確かさ": "低",
+  "メモ": "属の記述のみ（クレマチス全般）"
+ },
+ "538": {
+  "欧米耐暑": "強",
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": "[NC State・種] grows well in hot, dry sites in full sun",
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "強",
+   null
+  ],
+  "確かさ": "中",
+  "メモ": "MBG の root rot ... heavy summer rains は土の湿りで蒸れに使わない"
+ },
+ "134": {
+  "欧米耐暑": "弱",
+  "欧米蒸れ": "弱",
+  "欧米耐暑の決め手": "[MBG・種] Intolerant of the heat and humidity of the deep South",
+  "欧米蒸れの決め手": "[MBG・種] Intolerant of the heat and humidity of the deep South",
+  "読み直しの最終（参考）": [
+   "中",
+   "弱"
+  ],
+  "確かさ": "高",
+  "メモ": "最終の耐暑性は図鑑 強（品種）だが欧米 弱＋楽天の 高温多湿は嫌います・暖地は昼過ぎから半日陰 で中。蒸れは欧米 弱（楽天は中 相当）の控えめな側"
+ },
+ "9014": {
+  "欧米耐暑": null,
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": null,
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   null,
+   null
+  ],
+  "確かさ": "高",
+  "メモ": "文献の文なし"
+ },
+ "9015": {
+  "欧米耐暑": null,
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": null,
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   null,
+   null
+  ],
+  "確かさ": "高",
+  "メモ": "暑さ・蒸れの文なし"
+ },
+ "9016": {
+  "欧米耐暑": null,
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": null,
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   null,
+   null
+  ],
+  "確かさ": "高",
+  "メモ": "暑さ・蒸れの文なし（dislikes being extremely dry は土の乾き）"
+ },
+ "9017": {
+  "欧米耐暑": null,
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": null,
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   null,
+   null
+  ],
+  "確かさ": "中",
+  "メモ": "病気の列挙（powdery mildew など）は湿気との関係の明記がなく蒸れに使わない"
+ },
+ "1894": {
+  "欧米耐暑": null,
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": null,
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   null,
+   null
+  ],
+  "確かさ": "高",
+  "メモ": "暑さ・蒸れの文なし"
+ },
+ "1251": {
+  "欧米耐暑": "弱",
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": "[MBG・種] Does best in northern climates where the nights are cool / [NC State・種] does best in climates with cooler summer nights",
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "強",
+   null
+  ],
+  "確かさ": "低",
+  "メモ": "涼しい夜の気候でいちばん育つ＝冷涼を好むと読み弱（枯れる・弱る明記はない）。最終は図鑑 強（品種）・楽天 強い。楽天に高温多湿・暖地の日陰の注意がないので強のまま"
+ },
+ "9018": {
+  "欧米耐暑": "弱",
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": "[NC State・種] may not tolerate the hot summers of the southern United States / [MBG・種] Best growth occurs in climates with cool summer temperatures",
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "中",
+   null
+  ],
+  "確かさ": "高",
+  "メモ": "最終は図鑑 強（種）だが欧米 弱＋楽天の暖地の日照が 明るい半日陰〜半日陰 で中"
+ },
+ "9019": {
+  "欧米耐暑": "中",
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": "[MBG・品種] generally prefer some shade in the heat of the afternoon in southern locations / [Walters・品種] May need protection from afternoon sun in regions with hot and humid summers",
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "中",
+   null
+  ],
+  "確かさ": "高",
+  "メモ": "Walters の hot and humid は午後の日差しの話で蒸れの根拠にしない"
+ },
+ "9020": {
+  "欧米耐暑": "中",
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": "[MBG・種] prefers some part afternoon shade in hot southern climates",
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "中",
+   null
+  ],
+  "確かさ": "高",
+  "メモ": "最終は図鑑 中（種）。楽天はページなし"
+ },
+ "1407": {
+  "欧米耐暑": "中",
+  "欧米蒸れ": "中",
+  "欧米耐暑の決め手": "[MBG・属] generally prefer some shade in the heat of the afternoon in southern locations",
+  "欧米蒸れの決め手": "[NC State・属] Most plants in this genus prefer relatively dry air",
+  "読み直しの最終（参考）": [
+   "中",
+   "中"
+  ],
+  "確かさ": "中",
+  "メモ": "属の記述のみ"
+ },
+ "1742": {
+  "欧米耐暑": "中",
+  "欧米蒸れ": "中",
+  "欧米耐暑の決め手": "[MBG・属] generally prefer some shade in the heat of the afternoon in southern locations",
+  "欧米蒸れの決め手": "[NC State・属] Most plants in this genus prefer relatively dry air",
+  "読み直しの最終（参考）": [
+   "中",
+   "中"
+  ],
+  "確かさ": "中",
+  "メモ": "属の記述のみ"
+ },
+ "1744": {
+  "欧米耐暑": "中",
+  "欧米蒸れ": "中",
+  "欧米耐暑の決め手": "[MBG・品種] generally prefer some shade in the heat of the afternoon in southern locations",
+  "欧米蒸れの決め手": "[NC State・属] Most plants in this genus prefer relatively dry air",
+  "読み直しの最終（参考）": [
+   "中",
+   "中"
+  ],
+  "確かさ": "中",
+  "メモ": "蒸れは属の記述。最終は図鑑 中（品種）。楽天はページなし"
+ },
+ "1738": {
+  "欧米耐暑": "中",
+  "欧米蒸れ": "中",
+  "欧米耐暑の決め手": "[MBG・品種] generally prefer some shade in the heat of the afternoon in southern locations",
+  "欧米蒸れの決め手": "[NC State・属] Most plants in this genus prefer relatively dry air",
+  "読み直しの最終（参考）": [
+   "中",
+   "中"
+  ],
+  "確かさ": "中",
+  "メモ": "蒸れは属の記述"
+ },
+ "782": {
+  "欧米耐暑": "中",
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": "[MBG・品種] Often appreciates some part afternoon shade in hot summer climates",
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "中",
+   null
+  ],
+  "確かさ": "高",
+  "メモ": "最終は図鑑 中（品種）。楽天はページなし"
+ },
+ "208": {
+  "欧米耐暑": "弱",
+  "欧米蒸れ": "弱",
+  "欧米耐暑の決め手": "[NC State・種] Short-lived ornamental grass that does not tolerate hot or humid conditions",
+  "欧米蒸れの決め手": "[NC State・種] does not tolerate hot or humid conditions / [MBG・品種] Plant foliage may decline considerably in hot, humid summers",
+  "読み直しの最終（参考）": [
+   "中",
+   "弱"
+  ],
+  "確かさ": "中",
+  "メモ": "MBG・品種は高温多湿で弱るが刈り込みで維持（中 相当）、NC State・種は耐えないの明記で控えめな側。最終の耐暑性は図鑑 強（品種）だが欧米 弱＋楽天の 高温多湿を嫌い で中。蒸れは楽天（やや弱い・高温多湿を嫌い）も弱"
+ },
+ "9021": {
+  "欧米耐暑": "弱",
+  "欧米蒸れ": "弱",
+  "欧米耐暑の決め手": "[MBG・種] Performs best in cool summer climates / tend to burn out in the hot and humid summers of the deep South",
+  "欧米蒸れの決め手": "[MBG・種] tend to burn out in the hot and humid summers of the deep South",
+  "読み直しの最終（参考）": [
+   "中",
+   "弱"
+  ],
+  "確かさ": "中",
+  "メモ": "Walters・品種は Tolerates poor soils and hot sites（強 相当）で割れるが、順位が上の MBG の控えめな側。最終の耐暑性は図鑑 強（品種）だが欧米 弱＋楽天の 高温多湿を嫌います で中。蒸れは楽天（やや弱い・高温多湿を嫌います）も弱"
+ },
+ "1320": {
+  "欧米耐暑": null,
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": null,
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   null,
+   null
+  ],
+  "確かさ": "高",
+  "メモ": "暑さ・蒸れの文なし"
+ },
+ "9022": {
+  "欧米耐暑": null,
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": null,
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "強",
+   null
+  ],
+  "確かさ": "高",
+  "メモ": "暑さ・蒸れの文なし。最終は図鑑 強（品種）・楽天 強い。楽天の学名は Helenium bigelovii 'Tip Top'"
+ },
+ "9023": {
+  "欧米耐暑": "中",
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": "[NC State・属] In the south it is best to plant hosta in full shade or dappled shade ... won't develop leaf burn",
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "強",
+   null
+  ],
+  "確かさ": "中",
+  "メモ": "属の記述のみ。最終は図鑑 強（品種）。楽天はページなし"
+ },
+ "9024": {
+  "欧米耐暑": null,
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": null,
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   null,
+   null
+  ],
+  "確かさ": "高",
+  "メモ": "暑さ・蒸れの文なし"
+ },
+ "9025": {
+  "欧米耐暑": "中",
+  "欧米蒸れ": null,
+  "欧米耐暑の決め手": "[NC State・種] In the south, they will do best in part shade to prevent burning the foliage and drying out",
+  "欧米蒸れの決め手": null,
+  "読み直しの最終（参考）": [
+   "中",
+   null
+  ],
+  "確かさ": "中",
+  "メモ": "南部では半日陰がよい→条件つきで中。NC State の段階は種（× hybrida）"
  }
 }

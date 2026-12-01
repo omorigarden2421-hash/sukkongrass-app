@@ -9158,5 +9158,555 @@
 "メモ": "バッタ・ヨコバイの食害と鳥の記述のみ",
 "前の値": null,
 "今のマスター": "—"
+},
+"9001": {
+"蜜源": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "NC State の種のページは害虫とシカ・ウサギだけ。花に来る虫の記述なし",
+"前の値": null,
+"今のマスター": null
+},
+"9002": {
+"蜜源": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "中",
+"メモ": "NC State は属のページ（使わない）。MBG の種のページは Hummingbirds だけ。Jelitto（品種）は Flower: double と書くが、蜜・花粉がないという文はない",
+"前の値": null,
+"今のマスター": null
+},
+"9003": {
+"蜜源": "○",
+"段階": "種",
+"決め手": "[NC State・種] Butterflies and hummingbirds are attracted to the flowers. / Attracts: Bees; Butterflies; Hummingbirds; Pollinators; Small Mammals; Songbirds",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "品種のページに虫の記述なし。種のページで ○",
+"前の値": null,
+"今のマスター": null
+},
+"9004": {
+"蜜源": "○",
+"段階": "種",
+"決め手": "[NC State・種] Butterflies and hummingbirds are attracted to the flowers. / Attracts: Bees; Butterflies; Hummingbirds; Pollinators; Small Mammals; Songbirds",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "MBG の品種のページに虫の記述なし。種のページで ○",
+"前の値": null,
+"今のマスター": null
+},
+"318": {
+"蜜源": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "シダ。NC State は属のページで、花に来る虫の記述なし",
+"前の値": null,
+"今のマスター": null
+},
+"9005": {
+"蜜源": "◎",
+"段階": "種",
+"決め手": "[Gaißmayer・種] Die Blüten des Günsels halten reichlich Pollen uns sehr viel Nektar bereit.",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "sehr viel Nektar を excellent nectar source 相当と読んだ。NC State・種（Attracts bumblebees）、stauden.de・種（Insektennährpflanze）、Jelitto・種（honey-bee food plant）は ○",
+"前の値": null,
+"今のマスター": null
+},
+"1638": {
+"蜜源": "◎",
+"段階": "種",
+"決め手": "[Gaißmayer・種] Die Blüten des Günsels halten reichlich Pollen uns sehr viel Nektar bereit.",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "sehr viel Nektar を excellent nectar source 相当と読んだ。NC State・種（Attracts bumblebees）、stauden.de・種（Insektennährpflanze）、Jelitto・種（honey-bee food plant）は ○",
+"前の値": null,
+"今のマスター": null
+},
+"516": {
+"蜜源": "◎",
+"段階": "種",
+"決め手": "[MBG・種] Flower nectar is consumed by adult butterflies as a valuable food source. / The common name butterfly weed refers to how attractive this plant is to butterflies.",
+"食い違い": null,
+"確かさ": "低",
+"メモ": "品種名なし。valuable food source を high-value nectar（excellent nectar source 相当）と同じに読んで ◎。○ の読みもある（RHS: Attractive to bees、NC State: nectar source for many butterflies and insect pollinators、Walters: Attracts Butterflies はどれも ○ 相当。RHS に Plants for Pollinators の印はない）",
+"前の値": null,
+"今のマスター": null
+},
+"9006": {
+"蜜源": "○",
+"段階": "種",
+"決め手": "[NC State・種] Flowers are attractive to bees and butterflies. / [MBG・種] Attracts: Butterflies",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "品種名なし",
+"前の値": null,
+"今のマスター": null
+},
+"1472": {
+"蜜源": "○",
+"段階": "種",
+"決め手": "[stauden.de・種] Insektennährpflanze（cultivar） / [Jelitto・種] honey-bee food plant",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "品種のページなし。種のページの値だけで文はない",
+"前の値": null,
+"今のマスター": null
+},
+"1140": {
+"蜜源": "◎",
+"段階": "品種",
+"決め手": "[RHS・品種] For Biodiversity: Plants for Pollinators",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "stauden.de・品種は Insektennährpflanze、Jelitto・種は honey-bee food plant（印の取り込み：RHS の品種のページに Plants for Pollinators の印。印を除く読み：○）",
+"前の値": null,
+"今のマスター": null
+},
+"972": {
+"蜜源": "○",
+"段階": "種",
+"決め手": "[stauden.de・種] Insektennährpflanze（species） / [Jelitto・種] honey-bee food plant",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "MBG・Walters の品種のページに虫の記述なし。stauden.de は品種のページの（species）の値",
+"前の値": null,
+"今のマスター": null
+},
+"9007": {
+"蜜源": "○",
+"段階": "種",
+"決め手": "[stauden.de・種] Insektennährpflanze（cultivar）",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "品種名なし。値だけで文はない",
+"前の値": null,
+"今のマスター": null
+},
+"373": {
+"蜜源": "○",
+"段階": "品種",
+"決め手": "[Jelitto・品種] honey-bee food plant / [stauden.de・種] Insektennährpflanze（cultivar）",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "NC State は属のページ（使わない）。値・印だけで文はない",
+"前の値": null,
+"今のマスター": null
+},
+"1594": {
+"蜜源": "○",
+"段階": "種",
+"決め手": "[stauden.de・種] Insektennährpflanze（cultivar）",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "NC State・MBG の種のページに虫の記述なし。値だけで文はない",
+"前の値": null,
+"今のマスター": null
+},
+"26": {
+"蜜源": "○",
+"段階": "種",
+"決め手": "[NC State・種] Attracts: Bees; Songbirds",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "NC State の値だけで文はない（attract bees の文は別の品種 'Silver Queen' の説明で使わない）。MBG の品種のページに虫の記述なし",
+"前の値": null,
+"今のマスター": null
+},
+"9008": {
+"蜜源": "◎",
+"段階": "品種",
+"決め手": "[RHS・品種] For Biodiversity: Plants for Pollinators",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "Gaißmayer・品種も「Die Blüten werden begeistert von Bienen und Schmetterlingen besucht」、NC State・品種 Attracts: Bees、MBG・Walters・品種 Butterflies（印の取り込み：RHS の品種のページに Plants for Pollinators の印。印を除く読み：◎）",
+"前の値": null,
+"今のマスター": null
+},
+"40": {
+"蜜源": "○",
+"段階": "種",
+"決め手": "[NC State・種] Pollinators will visit the flowers / Flowers attract birds and butterflies. / [MBG・種] Attracts: Birds, Butterflies",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "品種名なし。RHS の attractive to butterflies は [Genus]（属）の文で使わない",
+"前の値": null,
+"今のマスター": null
+},
+"449": {
+"蜜源": "○",
+"段階": "種",
+"決め手": "[NC State・種] Attracts: Hummingbirds; Pollinators; Songbirds; Specialized Bees / Play Value: Attracts Pollinators",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "文はハチドリ（Hummingbirds nectar at the flowers）と属の specialized bees だけで、この種の花にハチ・チョウが来ると書く文はない。値の Pollinators・Specialized Bees で ○",
+"前の値": null,
+"今のマスター": null
+},
+"820": {
+"蜜源": "◎",
+"段階": "品種",
+"決め手": "[RHS・品種] For Biodiversity: Plants for Pollinators",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "NC State・種は Bees are attracted to the flowers.（印の取り込み：RHS の品種のページに Plants for Pollinators の印。印を除く読み：○）",
+"前の値": null,
+"今のマスター": null
+},
+"9009": {
+"蜜源": "○",
+"段階": "種",
+"決め手": "[NC State・種] Bees, butterflies and other pollinators are attracted to the flowers.",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "品種のページに虫の記述なし。stauden.de も Insektennährpflanze（species）",
+"前の値": null,
+"今のマスター": null
+},
+"541": {
+"蜜源": "◎",
+"段階": "品種",
+"決め手": "[RHS・品種] For Biodiversity: Plants for Pollinators",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "NC State・種は Flowers produce high-value nectar attracting a variety of bees（印の取り込み：RHS の品種のページに Plants for Pollinators の印。印を除く読み：◎）",
+"前の値": null,
+"今のマスター": null
+},
+"818": {
+"蜜源": "◎",
+"段階": "品種",
+"決め手": "[RHS・品種] For Biodiversity: Plants for Pollinators",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "NC State・種は Flowers produce high-value nectar attracting a variety of bees。RHS の名前は (d)（八重）だが、印は品種のページのもの（印の取り込み：RHS の品種のページに Plants for Pollinators の印。印を除く読み：◎）",
+"前の値": null,
+"今のマスター": null
+},
+"1893": {
+"蜜源": null,
+"段階": null,
+"決め手": null,
+"食い違い": "もとの値：[NC State・種] Attracts: Butterflies; Pollinators",
+"確かさ": "中",
+"メモ": "イネ科・カヤツリグサ科で、Attracts の項目・Walters の印・Play Value だけ（幼虫の食草の意味が多く、花の蜜の記述がない）は使わない（そろえ直し 2026-11-26 の決まり）。NC State は Satyr larvae（幼虫の食草）で、Jelitto・品種は Flower: inconspicuous",
+"前の値": null,
+"今のマスター": null
+},
+"9010": {
+"蜜源": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "中",
+"メモ": "NC State は属のページのみ（使わない。中身も幼虫の食草）",
+"前の値": null,
+"今のマスター": null
+},
+"68": {
+"蜜源": "○",
+"段階": "種",
+"決め手": "[NC State・種] Attracts hummingbirds, bees, and butterflies.",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "八重咲きの品種だが、品種のページに蜜・花粉がないという文はないので種のページで ○（名前に Double）",
+"前の値": null,
+"今のマスター": null
+},
+"69": {
+"蜜源": "○",
+"段階": "種",
+"決め手": "[NC State・種] Attracts hummingbirds, bees, and butterflies.",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "八重咲きの品種だが、品種のページに蜜・花粉がないという文はないので種のページで ○（名前に Double）",
+"前の値": null,
+"今のマスター": null
+},
+"9011": {
+"蜜源": "○",
+"段階": "種",
+"決め手": "[NC State・種] Attracts: Bees; Butterflies; Hummingbirds; Pollinators; Songbirds / [stauden.de・種] Insektennährpflanze（cultivar）",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "八重咲きの品種だが、品種のページに蜜・花粉がないという文はないので種のページで ○（名前に Flore Pleno、Jelitto・品種は Flower: semi-double）。値だけで文はない",
+"前の値": null,
+"今のマスター": null
+},
+"1364": {
+"蜜源": "○",
+"段階": "種",
+"決め手": "[stauden.de・種] Insektennährpflanze（species）",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "stauden.de は品種のページの（species）の値。ほかに文献なし",
+"前の値": null,
+"今のマスター": null
+},
+"9012": {
+"蜜源": "○",
+"段階": "種",
+"決め手": "[NC State・種] Attracts bees and butterflies.",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "八重咲きの品種だが、品種のページに蜜・花粉がないという文はないので種のページで ○（名前に Flore Pleno、Jelitto・品種は Flower: double）",
+"前の値": null,
+"今のマスター": null
+},
+"9013": {
+"蜜源": "○",
+"段階": "種",
+"決め手": "[NC State・種] Attracts bees and butterflies.",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "八重咲きの品種だが、品種のページに蜜・花粉がないという文はないので種のページで ○（名前に Flore Pleno、Jelitto・品種は Flower: double）",
+"前の値": null,
+"今のマスター": null
+},
+"1839": {
+"蜜源": "○",
+"段階": "品種",
+"決め手": "[Jelitto・品種] honey-bee food plant",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "NC State は属のページ（使わない）。Jelitto の品種の印だけ",
+"前の値": null,
+"今のマスター": null
+},
+"538": {
+"蜜源": "○",
+"段階": "品種",
+"決め手": "[Jelitto・品種] Attractive for butterflies and other pollinators. / [NC State・種] The flowers attract pollinators like bees and butterflies",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "MBG・種も Flowers are attractive to butterflies and other insect pollinators",
+"前の値": null,
+"今のマスター": null
+},
+"134": {
+"蜜源": "◎",
+"段階": "品種",
+"決め手": "[RHS・品種] For Biodiversity: Plants for Pollinators",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "MBG・種は Attracts: Butterflies（印の取り込み：RHS の品種のページに Plants for Pollinators の印。印を除く読み：○）",
+"前の値": null,
+"今のマスター": null
+},
+"9014": {
+"蜜源": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献に虫の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"9015": {
+"蜜源": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献に虫の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"9016": {
+"蜜源": "◎",
+"段階": "品種",
+"決め手": "[RHS・品種] For Biodiversity: Plants for Pollinators",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "ほかの文献に虫の値・文なし。RHS のページの名前は Heliosperma alpestre 'Starry Dreams'（印の取り込み：RHS の品種のページに Plants for Pollinators の印。印を除く読み：空欄）",
+"前の値": null,
+"今のマスター": null
+},
+"9017": {
+"蜜源": "◎",
+"段階": "品種",
+"決め手": "[RHS・品種] For Biodiversity: Plants for Pollinators",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "NC State・MBG の種のページは attracts butterflies（印の取り込み：RHS の品種のページに Plants for Pollinators の印。印を除く読み：○）",
+"前の値": null,
+"今のマスター": null
+},
+"1894": {
+"蜜源": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献に虫の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"1251": {
+"蜜源": "◎",
+"段階": "品種",
+"決め手": "[RHS・品種] For Biodiversity: Plants for Pollinators",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "品種名なし。NC State・種 Attracts butterflies、Walters Attracts Butterflies、Gaißmayer・種 Honigbienen und Hummeln bestäuben die Blüten、Jelitto Attracts honey bees（印の取り込み：RHS の品種のページに Plants for Pollinators の印。印を除く読み：○）",
+"前の値": null,
+"今のマスター": null
+},
+"9018": {
+"蜜源": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献に虫の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"9019": {
+"蜜源": "○",
+"段階": "品種",
+"決め手": "[Walters・品種] Attracts Butterflies / [NC State・種] Bees and other pollinating insects enjoy the nectar from the flowers.",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "MBG の品種のページに虫の記述なし",
+"前の値": null,
+"今のマスター": null
+},
+"9020": {
+"蜜源": "○",
+"段階": "種",
+"決め手": "[NC State・種] The flowers are a nectar source for bees and hummingbirds.",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "ハチドリの記述は除いて判断。MBG・種は Hummingbirds だけ",
+"前の値": null,
+"今のマスター": null
+},
+"1407": {
+"蜜源": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "中",
+"メモ": "NC State・MBG は属のページのみ（使わない）",
+"前の値": null,
+"今のマスター": null
+},
+"1742": {
+"蜜源": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "中",
+"メモ": "NC State・MBG は属のページのみ（使わない）",
+"前の値": null,
+"今のマスター": null
+},
+"1744": {
+"蜜源": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "中",
+"メモ": "NC State は属のページ。Walters・品種はハチドリの印・文だけ（Attracts Hummingbirds）",
+"前の値": null,
+"今のマスター": null
+},
+"1738": {
+"蜜源": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "中",
+"メモ": "NC State は属のページ。MBG・品種と Walters・品種は Hummingbirds だけ",
+"前の値": null,
+"今のマスター": null
+},
+"782": {
+"蜜源": "○",
+"段階": "種",
+"決め手": "[stauden.de・種] Insektennährpflanze（species）",
+"食い違い": null,
+"確かさ": "中",
+"メモ": "八重咲きの品種だが、品種のページに蜜・花粉がないという文はないので種のページで ○（名前に Multiplex・流通名フローレプレノ）。stauden.de は品種のページの（species）の値。MBG・Gaißmayer の品種のページに虫の記述なし",
+"前の値": null,
+"今のマスター": null
+},
+"208": {
+"蜜源": null,
+"段階": null,
+"決め手": null,
+"食い違い": "もとの値：[NC State・種] Attracts: Butterflies",
+"確かさ": "中",
+"メモ": "イネ科・カヤツリグサ科で、Attracts の項目・Walters の印・Play Value だけ（幼虫の食草の意味が多く、花の蜜の記述がない）は使わない（そろえ直し 2026-11-26 の決まり）。NC State の文は Seed heads attract small birds だけ",
+"前の値": null,
+"今のマスター": null
+},
+"9021": {
+"蜜源": "◎",
+"段階": "品種",
+"決め手": "[RHS・品種] For Biodiversity: Plants for Pollinators",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "品種名なし。MBG・種 Attracts: Butterflies、stauden.de・種 Insektennährpflanze、Jelitto honey-bee food plant（印の取り込み：RHS の品種のページに Plants for Pollinators の印。印を除く読み：○）",
+"前の値": null,
+"今のマスター": null
+},
+"1320": {
+"蜜源": "◎",
+"段階": "品種",
+"決め手": "[RHS・品種] For Biodiversity: Plants for Pollinators",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "品種名なし。NC State・種 disc flowers that are attractive to pollinators、MBG・種 Attractive to butterflies and other insect pollinators、Walters Attracts Butterflies（印の取り込み：RHS の品種のページに Plants for Pollinators の印。印を除く読み：○）",
+"前の値": null,
+"今のマスター": null
+},
+"9022": {
+"蜜源": "◎",
+"段階": "品種",
+"決め手": "[RHS・品種] For Biodiversity: Plants for Pollinators",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "stauden.de・品種は Insektennährpflanze（cultivar）。NC State は属のページ（印の取り込み：RHS の品種のページに Plants for Pollinators の印。印を除く読み：○）",
+"前の値": null,
+"今のマスター": null
+},
+"9023": {
+"蜜源": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "中",
+"メモ": "NC State は属のページのみ（使わない）。品種のページに虫の記述なし",
+"前の値": null,
+"今のマスター": null
+},
+"9024": {
+"蜜源": null,
+"段階": null,
+"決め手": null,
+"食い違い": null,
+"確かさ": "高",
+"メモ": "文献に虫の値・文なし",
+"前の値": null,
+"今のマスター": null
+},
+"9025": {
+"蜜源": "○",
+"段階": "品種",
+"決め手": "[stauden.de・品種] Insektennährpflanze（cultivar）",
+"食い違い": null,
+"確かさ": "高",
+"メモ": "八重咲き（商品名）だが、品種のページの値で、蜜・花粉がないという文はない",
+"前の値": null,
+"今のマスター": null
 }
 }
