@@ -23,25 +23,36 @@ const MAX_PART = 8000;   // カバー単品・ギア付き（相場 3,000〜7,00
 const MAX_BODY = 12000;  // 部品取り本体（相場 5,000〜10,000円）
 
 const norm = (s) => (s || '').normalize('NFKC');
-const PART_NO = /1121\s*-?\s*640\s*-?\s*1700|11216401700/;
-const GEAR_NO = /1135\s*-?\s*660\s*-?\s*3000|11356603000/;
-const TENSIONER = /クイック\s*(?:チェ-?ン|チェーン)?\s*テンショナ|クイックチェ.?ンアジャスタ|quick\s*chain|quick\s*tension/i;
-const COVER = /スプロケット\s*カバー|クラッチ\s*カバー|チェ-?ン\s*カバー|サイド\s*カバー|sprocket\s*cover|clutch\s*cover/i;
-const MODEL_C = /(?:MS\s*)?(?:260|270|280)\s*-?\s*C(?![a-z])|(?<!\d)026\s*-?\s*C(?![a-z])/i;
+const PART_NO = /1121\s*[ー-]?\s*640\s*[ー-]?\s*1700|11216401700/;
+const GEAR_NO = /1135\s*[ー-]?\s*660\s*[ー-]?\s*3000|11356603000/;
+const TENSIONER = /クイック\s*(?:チェ[ー-]?ン|チェーン)?\s*テンショナ|クイックチェ.?ンアジャスタ|quick\s*chain|quick\s*tension/i;
+const COVER = /スプロケット\s*カバー|クラッチ\s*カバー|チェ[ー-]?ン\s*カバー|サイド\s*カバー|sprocket\s*cover|clutch\s*cover/i;
+const MODEL_C = /(?:MS\s*)?(?:260|270|280)\s*[ー-]?\s*C(?![a-z])|(?<!\d)026\s*[ー-]?\s*C(?![a-z])/i;
 const MODEL_ANY = /(?:MS\s*)?(?:260|270|280)(?!\d)|(?<!\d)026(?!\d)/i;
-const STIHL = /STIHL|スチール|スチ-ル/i;
-const BODY = /部品取り|ジャンク|本体|チェ-?ンソ-|チェーンソー|チェンソー/;
-const NOT_PART = /ソ-?チェ-?ン|ソーチェーン|目立て|ヤスリ|やすり|オイル(?!ポンプ)|プラグ|ガソリン|混合|ヘルメット|手袋|ズボン|チャップス|防護/;
+const STIHL = /STIHL|スチール|スチ[ー-]ル/i;
+const BODY = /部品取り|ジャンク|本体|チェ[ー-]?ンソ-|チェーンソー|チェンソー/;
+const NOT_PART = /ソ[ー-]?チェ[ー-]?ン|ソーチェーン|目立て|ヤスリ|やすり|オイル(?!ポンプ)|プラグ|ガソリン|混合|ヘルメット|手袋|ズボン|チャップス|防護/;
+
+// 対象外の機種（カバーの形が違う）
+const OTHER_MODEL = /(?<!\d)0(?:1[0-9]|2[1-5]|29|3[0-9]|4[0-9])\s*[ー-]?\s*C?(?![\d])|MS\s*(?:1[0-9]{2}|2[0-5]\d|26[1-9]|27[1-9]|28[1-9]|29\d|[3-9]\d{2})(?!\d)/i;
+// 本体ではなく個別部品を表す言葉
+const PART_WORD = /ブレーキ|キャブ|エア[ー-]?\s*フィルタ|エアクリーナ|エア[ー-]?クリーナ|プレート|スパイク|ナット|ネジ|ねじ|ボルト|マフラ|燃料|タンク|リコイル|スタータ|ハンドル|シリンダ|ピストン|クランク|点火|イグニッション|コイル|互換|社外|ガイドバ|オイルポンプ|ホース|グロメット|ガスケット|スプリング|ワッシャ|クラッチ(?!カバ)|ドラム|ベアリング|シ[ー-]ル|ダイヤフラム|プラグ|スイッチ|レバ/;
 
 function classify(title) {
   const t = norm(title);
   if (PART_NO.test(t)) return 'cover';
   if (GEAR_NO.test(t)) return 'gear';
-  const stihl = STIHL.test(t);
-  if (!stihl) return null;
-  if ((COVER.test(t) || TENSIONER.test(t)) && (MODEL_ANY.test(t) || TENSIONER.test(t))) return 'cover';
-  if (MODEL_C.test(t) && BODY.test(t) && !NOT_PART.test(t)) return 'body';
-  if (MODEL_ANY.test(t) && TENSIONER.test(t) && BODY.test(t)) return 'body';
+  if (!STIHL.test(t)) return null;
+  const ours = MODEL_ANY.test(t);
+  // 対象機種の記載がなく、別機種だけ書かれているものは除外
+  if (!ours && OTHER_MODEL.test(t)) return null;
+  if (/ナット|ネジ|ねじ|ボルト/.test(t) && !COVER.test(t.replace(/(?:ナット|ネジ|ねじ|ボルト).*/, ''))) return null;
+  if ((COVER.test(t) || TENSIONER.test(t)) && (ours || TENSIONER.test(t))) {
+    if (/ナット|ネジ|ねじ|ボルト/.test(t) && !/カバ[ー-]?\s*(?:のみ|単品|一式|セット|付)/.test(t)) return null;
+    return 'cover';
+  }
+  // 部品取り本体: 対象機種のC型（またはクイックテンショナー記載）で、個別部品の出品ではないもの
+  if ((MODEL_C.test(t) || (ours && TENSIONER.test(t))) && /部品取り|ジャンク|本体|チェ[ー-]?ンソ-|チェーンソー|チェンソー/.test(t) && !PART_WORD.test(t) && !/目立て|ヤスリ|やすり|ヘルメット|手袋|ズボン|チャップス|防護|(?:ソ[ー-]?チェ[ー-]?ン|ソーチェーン)(?!付)/.test(t)) return 'body';
   return null;
 }
 
@@ -92,7 +103,7 @@ async function jimoty() {
           const pm = after.match(/([\d,]+)\s*円/);
           out.set(id, { site: 'ジモティー', id: 'j:' + id, title: norm(title).trim(), url: link, price: pm ? +pm[1].replace(/,/g, '') : null, hokkaido: pref === 'hokkaido', pref });
         }
-      } catch (e) { console.error('jimoty', q, e.message); }
+      } catch (e) { if (!/\b404\b|error: 22/.test(e.message)) console.error('jimoty', q, e.message); }
     }
   }
   return [...out.values()];
