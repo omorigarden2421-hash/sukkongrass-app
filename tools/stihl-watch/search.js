@@ -60,7 +60,7 @@ function get(url) {
   return new Promise((resolve, reject) => {
     execFile('curl', ['-sSL', '--fail', '--max-time', '40', '-A', UA, '-H', 'Accept-Language: ja-JP', url],
       { maxBuffer: 64 * 1024 * 1024, encoding: 'utf8' },
-      (err, out) => (err ? reject(new Error(`${err.message.split('\n')[0]}`)) : resolve(out)));
+      (err, out) => (err ? reject(new Error(`curl exit ${err.code}`)) : resolve(out)));
   });
 }
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -103,7 +103,7 @@ async function jimoty() {
           const pm = after.match(/([\d,]+)\s*円/);
           out.set(id, { site: 'ジモティー', id: 'j:' + id, title: norm(title).trim(), url: link, price: pm ? +pm[1].replace(/,/g, '') : null, hokkaido: pref === 'hokkaido', pref });
         }
-      } catch (e) { if (!/\b404\b|error: 22/.test(e.message)) console.error('jimoty', q, e.message); }
+      } catch (e) { if (!/exit 22/.test(e.message)) console.error('jimoty', q, e.message); }
     }
   }
   return [...out.values()];
